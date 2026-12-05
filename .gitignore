@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+frontend/dist/
+backend/dist/
+mobile/dist/
+mobile/web-build/
+mobile/.expo/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Native signing and certificates
+*.jks
+*.keystore
+key.properties
+mobile/android/key.properties
+*.p8
+*.p12
+*.mobileprovision
+*.pem
+
+# Android and Expo generated/local build data
+mobile/android/.gradle/
+mobile/android/app/build/
+mobile/android/build/
+mobile/ios/
+
+# Logs and editor files
+*.log
+npm-debug.log*
+yarn-debug.log*
+.vscode/
+.idea/
+.DS_Store
