@@ -44,7 +44,7 @@ function WinnersPage() {
           description={meta.description}
           canonical={meta.canonical}
         />
-        <main className="min-h-screen bg-[#f9f2ee] text-ink">
+        <main className="min-h-screen bg-[#FAFAF9] text-ink">
           <SiteHeader
             brand={
               <>
@@ -54,11 +54,11 @@ function WinnersPage() {
           />
 
           <section className="mx-auto max-w-4xl px-4 py-16 sm:px-6 lg:px-8">
-            <div className="rounded-[28px] border-[3px] border-ink bg-[#fffaf2] p-8 text-center shadow-[6px_6px_0_#171310] sm:p-12">
-              <span className="mb-4 inline-flex border-[3px] border-ink bg-[#f8d95b] px-3 py-1 font-display text-sm uppercase tracking-[0.12em] text-ink shadow-[3px_3px_0_#171310]">
+            <div className="rounded-[28px] border border-[#E4E4E7] bg-[#FAFAF9] p-8 text-center shadow-[0_8px_24px_rgba(24,24,27,0.08)] sm:p-12">
+              <span className="mb-4 inline-flex border border-[#E4E4E7] bg-[#CCFBF1] px-3 py-1 font-display text-sm tracking-tight text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
                 Hall of fame
               </span>
-              <h1 className="font-display text-4xl uppercase leading-none tracking-[-0.06em] text-ink sm:text-5xl">
+              <h1 className="font-display text-4xl leading-none tracking-tight text-ink sm:text-5xl">
                 No winners yet
               </h1>
               <p className="mt-4 text-base font-medium text-ink/70 sm:text-lg">
@@ -79,7 +79,7 @@ function WinnersPage() {
         description={meta.description}
         canonical={meta.canonical}
       />
-      <main className="min-h-screen bg-[#f9f2ee] text-ink">
+      <main className="min-h-screen bg-[#FAFAF9] text-ink">
         <SiteHeader
           brand={
             <>
@@ -91,10 +91,10 @@ function WinnersPage() {
         <section className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8 lg:py-12">
           <div className="mb-8 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <span className="mb-3 inline-flex border-[3px] border-ink bg-[#f8d95b] px-3 py-1 font-display text-sm uppercase tracking-[0.12em] text-ink shadow-[3px_3px_0_#171310]">
+              <span className="mb-3 inline-flex border border-[#E4E4E7] bg-[#CCFBF1] px-3 py-1 font-display text-sm tracking-tight text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
                 Hall of fame
               </span>
-              <h1 className="font-display text-4xl uppercase leading-none tracking-[-0.06em] text-ink sm:text-5xl lg:text-6xl">
+              <h1 className="font-display text-4xl leading-none tracking-tight text-ink sm:text-5xl lg:text-6xl">
                 Winners
               </h1>
             </div>
