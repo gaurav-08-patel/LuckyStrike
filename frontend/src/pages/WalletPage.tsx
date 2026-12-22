@@ -250,7 +250,7 @@ function WalletPage() {
         description="Top up your Lucky Strike wallet, check your balance, and review your transaction history."
         canonical="/wallet"
       />
-      <main className="min-h-screen bg-[#FFF8EC] text-ink">
+      <main className="min-h-screen bg-[#eae7e5] text-ink">
         <SiteHeader
           brand={
             <>
@@ -261,11 +261,11 @@ function WalletPage() {
 
       <section className="mx-auto max-w-[1400px] px-3 py-6 sm:px-6 lg:px-8 lg:py-10">
         <div className="mb-5 flex flex-col gap-4 xl:flex-row xl:items-center xl:justify-between">
-          <h1 className="font-display text-[2.7rem] leading-[0.9] tracking-tight text-ink sm:text-5xl lg:text-6xl">
+          <h1 className="font-display text-[2.7rem] uppercase leading-[0.9] tracking-[-0.04em] text-ink sm:text-5xl lg:text-6xl">
             Wallet
           </h1>
 
-          <div className="flex w-full max-w-xl gap-2 rounded-[18px] border-[1.5px] border-[#2A211C] bg-[#FFFFFF] p-2 shadow-[0_1px_3px_rgba(23,19,16,0.16)]">
+          <div className="flex w-full max-w-xl gap-2 rounded-[18px] border border-ink bg-[#f5f3f1] p-2 shadow-[0_16px_36px_rgba(18,51,50,0.14)]">
             {[
               { key: "topup", label: "Top up" },
               { key: "history", label: "Wallet History" },
@@ -274,10 +274,10 @@ function WalletPage() {
                 key={tab.key}
                 type="button"
                 onClick={() => setActiveTab(tab.key as WalletTab)}
-                className={`flex-1 rounded-[12px] border-[1.5px] border-[#2A211C] px-4 py-3 text-center font-display text-base tracking-tight transition-all duration-150 ${
+                className={`flex-1 rounded-[12px] border border-ink px-4 py-3 text-center font-display text-base uppercase tracking-[0.08em] transition-all duration-150 ${
                   activeTab === tab.key
-                    ? "bg-[#FF2D78] text-white shadow-[0_1px_3px_rgba(23,19,16,0.16)]"
-                    : "bg-[#FFFFFF] text-ink shadow-[0_1px_3px_rgba(23,19,16,0.16)]"
+                    ? "bg-[#123332] text-white shadow-[0_16px_36px_rgba(18,51,50,0.14)]"
+                    : "bg-[#FFFFFF] text-ink shadow-[0_16px_36px_rgba(18,51,50,0.14)]"
                 }`}
               >
                 {tab.label}
@@ -286,17 +286,17 @@ function WalletPage() {
           </div>
         </div>
 
-        <div className="relative overflow-hidden rounded-[28px] border-[1.5px] border-[#2A211C] bg-[#FF2D78] p-4 shadow-[0_8px_24px_rgba(23,19,16,0.16)] sm:rounded-[34px] sm:p-8 lg:p-10">
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(23,19,16,0.28),_transparent_26%)]" />
+        <div className="relative overflow-hidden rounded-[28px] border border-[#C9A227] bg-[#123332] text-[#FAF6EF] p-4 shadow-[0_16px_36px_rgba(18,51,50,0.14)] sm:rounded-[34px] sm:p-8 lg:p-10">
+          <div className="absolute inset-0 bg-white" />
           <div className="relative">
             <p className="text-[0.72rem] font-semibold uppercase tracking-[0.12em] text-white/80 sm:text-base">
               Wallet balance
             </p>
             <div className="mt-3 flex items-end gap-2 text-3xl font-bold text-white sm:gap-3 sm:text-5xl lg:text-[4rem]">
-              <span className="font-display tracking-tight">
+              <span className="font-display tracking-[0.02em]">
                 {walletCurrencyCode}
               </span>
-              <span className="font-display tracking-tight">
+              <span className="font-display tracking-[-0.02em]">
                 {formatCurrency(walletBalance)
                   .replace(walletCurrencyCode, "")
                   .trim()}
@@ -306,7 +306,7 @@ function WalletPage() {
         </div>
 
         <div className="mt-5 grid grid-cols-3 gap-2 sm:gap-3">
-          <div className="rounded-[14px] border-[1.5px] border-[#2A211C] bg-white p-2 shadow-[0_1px_3px_rgba(23,19,16,0.16)] sm:rounded-[18px] sm:p-4 sm:shadow-[0_1px_3px_rgba(23,19,16,0.16)]">
+          <div className="rounded-[14px] border border-ink bg-white p-2 shadow-[0_16px_36px_rgba(18,51,50,0.14)] sm:rounded-[18px] sm:p-4 sm:shadow-[0_16px_36px_rgba(18,51,50,0.14)]">
             <p className="text-[0.46rem] font-bold uppercase tracking-[0.12em] text-ink/60 sm:text-[0.62rem]">
               Total balance
             </p>
@@ -315,7 +315,7 @@ function WalletPage() {
             </p>
           </div>
 
-          <div className="rounded-[14px] border-[1.5px] border-[#2A211C] bg-[#FFFFFF] p-2 shadow-[0_1px_3px_rgba(23,19,16,0.16)] sm:rounded-[18px] sm:p-4 sm:shadow-[0_1px_3px_rgba(23,19,16,0.16)]">
+          <div className="rounded-[14px] border border-ink bg-[#F6EBC8] p-2 shadow-[0_16px_36px_rgba(18,51,50,0.14)] sm:rounded-[18px] sm:p-4 sm:shadow-[0_16px_36px_rgba(18,51,50,0.14)]">
             <p className="text-[0.46rem] font-bold uppercase tracking-[0.12em] text-ink/60 sm:text-[0.62rem]">
               Pending
             </p>
@@ -324,7 +324,7 @@ function WalletPage() {
             </p>
           </div>
 
-          <div className="rounded-[14px] border-[1.5px] border-[#2A211C] bg-[#FFE7F0] p-2 shadow-[0_1px_3px_rgba(23,19,16,0.16)] sm:rounded-[18px] sm:p-4 sm:shadow-[0_1px_3px_rgba(23,19,16,0.16)]">
+          <div className="rounded-[14px] border border-ink bg-[#eafaf3] p-2 shadow-[0_16px_36px_rgba(18,51,50,0.14)] sm:rounded-[18px] sm:p-4 sm:shadow-[0_16px_36px_rgba(18,51,50,0.14)]">
             <p className="text-[0.46rem] font-bold uppercase tracking-[0.12em] text-ink/60 sm:text-[0.62rem]">
               Available
             </p>
@@ -334,12 +334,12 @@ function WalletPage() {
           </div>
         </div>
 
-        <div className="mt-6 min-h-[460px] overflow-hidden rounded-[22px] border-[1.5px] border-[#2A211C] bg-[#FFFFFF] shadow-[0_8px_24px_rgba(23,19,16,0.16)] sm:mt-8 sm:min-h-[520px] sm:rounded-[26px]">
+        <div className="mt-6 min-h-[460px] overflow-hidden rounded-[22px] border border-ink bg-[#f5f3f1] shadow-[0_16px_36px_rgba(18,51,50,0.14)] sm:mt-8 sm:min-h-[520px] sm:rounded-[26px]">
           {activeTab === "topup" ? (
             <div className="grid min-h-[460px] gap-4 p-3 sm:min-h-[520px] sm:gap-6 sm:p-6 lg:grid-cols-2">
-              <div className="rounded-[20px] border-[1.5px] border-[#2A211C] bg-[#FFFFFF] p-3 sm:rounded-[26px] sm:p-5">
+              <div className="rounded-[20px] border border-ink bg-[#FFFFFF] p-3 sm:rounded-[26px] sm:p-5">
                 <div className="mb-4 sm:mb-5">
-                  <h2 className="font-display text-[1.4rem] leading-[0.95] tracking-tight text-ink sm:text-[1.9rem]">
+                  <h2 className="font-display text-[1.4rem] uppercase leading-[0.95] tracking-[-0.02em] text-ink sm:text-[1.9rem]">
                     Select top-up amount
                   </h2>
                 </div>
@@ -356,10 +356,10 @@ function WalletPage() {
                           setSelectedAmount(amount);
                           setCustomAmount("");
                         }}
-                        className={`rounded-[16px] border p-3 text-center font-display text-[0.9rem] tracking-tight transition-all duration-150 sm:rounded-[18px] sm:p-4 sm:text-[1.1rem] ${
+                        className={`rounded-[16px] border p-3 text-center font-display text-[0.9rem] uppercase tracking-[-0.04em] transition-all duration-150 sm:rounded-[18px] sm:p-4 sm:text-[1.1rem] ${
                           isSelected
-                            ? "border-[#FF2D78] bg-[#FFFFFF] text-ink shadow-[0_1px_3px_rgba(23,19,16,0.16)]"
-                            : "border-[#E5D9C3] bg-white text-ink/80 shadow-[0_1px_3px_rgba(23,19,16,0.16)] hover:border-[#FF2D78]"
+                            ? "border-[#123332] bg-white text-ink shadow-[0_16px_36px_rgba(18,51,50,0.14)]"
+                            : "border-[#D8CDB4] bg-white text-ink/80 shadow-[0_16px_36px_rgba(18,51,50,0.14)] hover:border-[#123332]"
                         }`}
                       >
                         {walletCurrencyCode} {amount.toLocaleString("en-IN")}
@@ -383,14 +383,14 @@ function WalletPage() {
                       }
                     }}
                     placeholder="Enter amount"
-                    className="h-[52px] w-full rounded-[16px] border-[1.5px] border-[#2A211C] bg-white px-4 text-base font-medium text-ink outline-none transition-colors placeholder:text-ink/40 focus:border-[#FF2D78] focus:bg-[#FFFFFF] sm:h-[60px] sm:rounded-[18px] sm:text-lg"
+                    className="h-[52px] w-full rounded-[16px] border border-ink bg-white px-4 text-base font-medium text-ink outline-none transition-colors placeholder:text-ink/40 focus:border-[#FF5A3C] focus:bg-[#fffdfd] sm:h-[60px] sm:rounded-[18px] sm:text-lg"
                   />
                 </label>
               </div>
 
-              <div className="rounded-[20px] border-[1.5px] border-[#2A211C] bg-[#FFFFFF] p-3 sm:rounded-[26px] sm:p-5">
+              <div className="rounded-[20px] border border-ink bg-[#FFFFFF] p-3 sm:rounded-[26px] sm:p-5">
                 <div className="mb-4 sm:mb-5">
-                  <h2 className="font-display text-[1.4rem] leading-[0.95] tracking-tight text-ink sm:text-[1.9rem]">
+                  <h2 className="font-display text-[1.4rem] uppercase leading-[0.95] tracking-[-0.02em] text-ink sm:text-[1.9rem]">
                     Payment method
                   </h2>
                 </div>
@@ -401,8 +401,8 @@ function WalletPage() {
                     onClick={() => setPaymentMethod("netbanking")}
                     className={`flex w-full items-center justify-between gap-3 rounded-[16px] border p-3 text-left transition-all sm:rounded-[18px] sm:p-4 ${
                       paymentMethod === "netbanking"
-                        ? "border-[#FF2D78] bg-[#FFFFFF] shadow-[0_1px_3px_rgba(23,19,16,0.16)]"
-                        : "border-[#E5D9C3] bg-white hover:border-[#FF2D78]"
+                        ? "border-[#123332] bg-white shadow-[0_16px_36px_rgba(18,51,50,0.14)]"
+                        : "border-[#D8CDB4] bg-white hover:border-[#123332]"
                     }`}
                   >
                     <div>
@@ -413,12 +413,12 @@ function WalletPage() {
                         Bank transfer, UPI and secure online payment gateway
                       </div>
                     </div>
-                    <span className="flex h-9 w-9 items-center justify-center rounded-full border-[1.5px] border-[#2A211C] bg-[#FFFFFF] text-lg font-bold text-ink sm:h-10 sm:w-10 sm:text-xl">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-full border border-ink bg-[#fff] text-lg font-bold text-ink sm:h-10 sm:w-10 sm:text-xl">
                       {paymentMethod === "netbanking" ? "✓" : "+"}
                     </span>
                   </button>
 
-                  <div className="mt-5 rounded-[16px] border-[1.5px] border-[#2A211C] bg-[#FFFFFF] px-3 py-3 shadow-[0_1px_3px_rgba(23,19,16,0.16)] sm:mt-6 sm:px-4 sm:py-4">
+                  <div className="mt-5 rounded-[16px] border border-ink bg-[#F6EBC8] px-3 py-3 shadow-[0_16px_36px_rgba(18,51,50,0.14)] sm:mt-6 sm:px-4 sm:py-4">
                     <div className="flex items-center justify-between gap-3 text-xs font-bold uppercase tracking-[0.08em] text-ink/70 sm:text-sm">
                       <span>Available balance</span>
                       <span>{formatCurrency(availableBalance)}</span>
@@ -439,7 +439,7 @@ function WalletPage() {
                       setTopupError("");
                       setIsTopupModalOpen(true);
                     }}
-                    className="mt-4 flex h-[58px] w-full items-center justify-center rounded-[16px] border-[1.5px] border-[#2A211C] bg-[#FF2D78] text-center font-display text-[1.3rem] tracking-tight text-white shadow-[0_1px_3px_rgba(23,19,16,0.16)] transition-all duration-200 hover:-translate-y-0.5 hover:scale-[1.01] hover:bg-[#FF2D78] hover:shadow-[0_8px_24px_rgba(23,19,16,0.16)] active:translate-y-0 active:shadow-[0_1px_3px_rgba(23,19,16,0.16)] sm:h-[72px] sm:rounded-[18px] sm:text-[1.7rem]"
+                    className="mt-4 flex h-[58px] w-full items-center justify-center rounded-[16px] border border-ink bg-white text-center font-display text-[1.3rem] uppercase tracking-[0.08em] text-white shadow-[0_16px_36px_rgba(18,51,50,0.14)] transition-all duration-200 hover:-translate-y-0.5 hover:scale-[1.01] hover:bg-white hover:shadow-[0_16px_36px_rgba(18,51,50,0.14)] active:translate-y-0 active:shadow-[0_16px_36px_rgba(18,51,50,0.14)] sm:h-[72px] sm:rounded-[18px] sm:text-[1.7rem]"
                   >
                     Pay Now
                   </button>
@@ -449,10 +449,10 @@ function WalletPage() {
           ) : (
             <div className="min-h-[460px] p-3 sm:min-h-[520px] sm:p-6">
               <div className="mb-4 flex items-center justify-between gap-3 sm:mb-5">
-                <h2 className="font-display text-[1.4rem] leading-[0.95] tracking-tight text-ink sm:text-[1.9rem]">
+                <h2 className="font-display text-[1.4rem] uppercase leading-[0.95] tracking-[-0.02em] text-ink sm:text-[1.9rem]">
                   Wallet history
                 </h2>
-                <span className="rounded-full border-[1.5px] border-[#2A211C] bg-[#FFE7F0] px-2 py-1 text-[0.55rem] font-bold uppercase tracking-[0.18em] text-ink sm:px-3 sm:text-[0.65rem]">
+                <span className="rounded-full border border-ink bg-[#f6d857] px-2 py-1 text-[0.55rem] font-bold uppercase tracking-[0.18em] text-ink sm:px-3 sm:text-[0.65rem]">
                   {loadingHistory
                     ? "Loading..."
                     : `${walletHistory.length} entries`}
@@ -460,16 +460,16 @@ function WalletPage() {
               </div>
 
               {loadingHistory ? (
-                <div className="flex min-h-[300px] items-center justify-center rounded-[18px] border-[1.5px] border-[#2A211C] bg-white p-6 text-center text-xs font-bold uppercase tracking-[0.12em] text-ink/70 sm:min-h-[360px] sm:text-sm">
+                <div className="flex min-h-[300px] items-center justify-center rounded-[18px] border border-ink bg-white p-6 text-center text-xs font-bold uppercase tracking-[0.12em] text-ink/70 sm:min-h-[360px] sm:text-sm">
                   Loading wallet history...
                 </div>
               ) : walletHistory.length === 0 ? (
-                <div className="flex min-h-[300px] items-center justify-center rounded-[18px] border-[1.5px] border-[#2A211C] bg-white p-6 text-center text-xs font-bold uppercase tracking-[0.12em] text-ink/70 sm:min-h-[360px] sm:text-sm">
+                <div className="flex min-h-[300px] items-center justify-center rounded-[18px] border border-ink bg-white p-6 text-center text-xs font-bold uppercase tracking-[0.12em] text-ink/70 sm:min-h-[360px] sm:text-sm">
                   No transactions yet
                 </div>
               ) : (
-                <div className="overflow-hidden rounded-[22px] border-[1.5px] border-[#2A211C] bg-white">
-                  <div className="hidden grid-cols-[1.2fr_0.9fr_1fr_0.9fr_0.9fr] gap-3 border-b border-[#2A211C] bg-[#FFFFFF] px-4 py-3 text-[0.7rem] font-bold uppercase tracking-[0.12em] text-ink/70 sm:grid">
+                <div className="overflow-hidden rounded-[22px] border border-ink bg-white">
+                  <div className="hidden grid-cols-[1.2fr_0.9fr_1fr_0.9fr_0.9fr] gap-3 border-b border-ink bg-[#f3f0ef] px-4 py-3 text-[0.7rem] font-bold uppercase tracking-[0.12em] text-ink/70 sm:grid">
                     <span>Date</span>
                     <span>Type</span>
                     <span>Reference</span>
@@ -477,7 +477,7 @@ function WalletPage() {
                     <span className="text-right">Amount</span>
                   </div>
 
-                  <div className="divide-y divide-[#2A211C]/10">
+                  <div className="divide-y-[3px] divide-ink/10">
                     {visibleHistory.map((transaction) => {
                       const amountValue = Number(transaction.amount || 0);
                       const balanceAfterValue = Number(
@@ -521,8 +521,8 @@ function WalletPage() {
                           <div
                             className={`text-right text-base font-bold ${
                               amountValue >= 0
-                                ? "text-[#1E9E6A]"
-                                : "text-[#FF2D78]"
+                                ? "text-[#1b9d61]"
+                                : "text-[#d03552]"
                             }`}
                           >
                             {amountValue >= 0 ? "+" : "-"}
@@ -535,7 +535,7 @@ function WalletPage() {
 
                   {(hasMoreHistory ||
                     walletHistory.length > visibleHistoryCount) && (
-                    <div className="border-t border-[#2A211C] bg-[#FFFFFF] p-3 sm:p-4">
+                    <div className="border-t-[3px] border-ink bg-[#f3f0ef] p-3 sm:p-4">
                       <button
                         type="button"
                         onClick={async () => {
@@ -598,7 +598,7 @@ function WalletPage() {
                             setLoadingHistory(false);
                           }
                         }}
-                        className="w-full rounded-[14px] border-[1.5px] border-[#2A211C] bg-white px-4 py-3 text-center font-display text-base tracking-tight text-ink shadow-[0_1px_3px_rgba(23,19,16,0.16)] transition-all duration-150 hover:-translate-y-0.5 hover:bg-[#FFFFFF] disabled:cursor-not-allowed disabled:opacity-60"
+                        className="w-full rounded-[14px] border border-ink bg-white px-4 py-3 text-center font-display text-base uppercase tracking-[0.08em] text-ink shadow-[0_16px_36px_rgba(18,51,50,0.14)] transition-all duration-150 hover:-translate-y-0.5 hover:bg-[#F6EBC8] disabled:cursor-not-allowed disabled:opacity-60"
                         disabled={loadingHistory}
                       >
                         {loadingHistory ? "Loading..." : "Show more"}
@@ -613,14 +613,14 @@ function WalletPage() {
       </section>
 
       {isTopupModalOpen && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#171310]/60 p-4 backdrop-blur-[2px]">
-          <div className="w-full max-w-md rounded-[24px] border-[1.5px] border-[#2A211C] bg-[#FFFFFF] p-5 shadow-[0_8px_24px_rgba(23,19,16,0.16)] sm:p-6">
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#123332]/60 p-4 backdrop-blur-[2px]">
+          <div className="w-full max-w-md rounded-[24px] border border-ink bg-[#FAF6EF] p-5 shadow-[0_16px_36px_rgba(18,51,50,0.14)] sm:p-6">
             <div className="mb-4 flex items-start justify-between gap-3">
               <div>
                 <p className="text-[0.62rem] font-bold uppercase tracking-[0.14em] text-ink/60">
                   Confirm top-up
                 </p>
-                <h3 className="mt-2 font-display text-[2rem] leading-none tracking-tight text-ink">
+                <h3 className="mt-2 font-display text-[2rem] uppercase leading-none tracking-[-0.05em] text-ink">
                   {formattedAmount}
                 </h3>
               </div>
@@ -631,20 +631,20 @@ function WalletPage() {
                   setIsTopupModalOpen(false);
                   setTopupError("");
                 }}
-                className="flex h-10 w-10 items-center justify-center rounded-full border-[1.5px] border-[#2A211C] bg-white text-lg font-bold text-ink shadow-[0_1px_3px_rgba(23,19,16,0.16)]"
+                className="flex h-10 w-10 items-center justify-center rounded-full border border-ink bg-white text-lg font-bold text-ink shadow-[0_16px_36px_rgba(18,51,50,0.14)]"
                 aria-label="Close modal"
               >
                 ×
               </button>
             </div>
 
-            <div className="rounded-[18px] border-[1.5px] border-[#2A211C] bg-[#FFFFFF] p-3 text-sm font-medium text-ink/80 shadow-[0_1px_3px_rgba(23,19,16,0.16)]">
+            <div className="rounded-[18px] border border-ink bg-[#F6EBC8] p-3 text-sm font-medium text-ink/80 shadow-[0_16px_36px_rgba(18,51,50,0.14)]">
               This top-up is only for development purposes. It will be replaced
               later with a real payment gateway integration.
             </div>
 
             {topupError && (
-              <div className="mt-3 rounded-[12px] border border-[#FF2D78] bg-[#FFFFFF] px-3 py-2 text-sm font-medium text-[#FF3B30]">
+              <div className="mt-3 rounded-[12px] border border-[#d03552] bg-[#ffe8ec] px-3 py-2 text-sm font-medium text-[#8d1d2f]">
                 {topupError}
               </div>
             )}
@@ -656,7 +656,7 @@ function WalletPage() {
                   setIsTopupModalOpen(false);
                   setTopupError("");
                 }}
-                className="flex-1 rounded-[14px] border-[1.5px] border-[#2A211C] bg-white px-4 py-3 text-center font-display text-base tracking-tight text-ink shadow-[0_1px_3px_rgba(23,19,16,0.16)] transition-all hover:-translate-y-0.5"
+                className="flex-1 rounded-[14px] border border-ink bg-white px-4 py-3 text-center font-display text-base uppercase tracking-[0.08em] text-ink shadow-[0_16px_36px_rgba(18,51,50,0.14)] transition-all hover:-translate-y-0.5"
               >
                 Cancel
               </button>
@@ -665,7 +665,7 @@ function WalletPage() {
                 type="button"
                 onClick={handleConfirmTopup}
                 disabled={isProcessingTopup}
-                className="flex-1 rounded-[14px] border-[1.5px] border-[#2A211C] bg-[#FF2D78] px-4 py-3 text-center font-display text-base tracking-tight text-white shadow-[0_1px_3px_rgba(23,19,16,0.16)] transition-all hover:-translate-y-0.5 disabled:cursor-not-allowed disabled:opacity-70"
+                className="flex-1 rounded-[14px] border border-ink bg-white px-4 py-3 text-center font-display text-base uppercase tracking-[0.08em] text-white shadow-[0_16px_36px_rgba(18,51,50,0.14)] transition-all hover:-translate-y-0.5 disabled:cursor-not-allowed disabled:opacity-70"
               >
                 {isProcessingTopup ? "Processing..." : "Confirm"}
               </button>

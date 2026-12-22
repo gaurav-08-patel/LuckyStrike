@@ -78,8 +78,8 @@ function AccountPage({ role }: AccountPageProps) {
           onClick={() => navigate(item.link)}
           className={`flex w-full items-center justify-between rounded-[14px] border px-3 py-3 text-left text-sm font-bold uppercase tracking-[0.08em] transition-all ${
             currentTab === item.key
-              ? "border-[#2A211C] bg-[#FF2D78] text-white shadow-[0_1px_3px_rgba(23,19,16,0.16)]"
-              : "border-[#2A211C] bg-white text-ink shadow-[0_1px_3px_rgba(23,19,16,0.16)]"
+              ? "border-ink bg-[#FF5A3C] text-white shadow-[0_16px_36px_rgba(18,51,50,0.14)]"
+              : "border-ink bg-white text-ink shadow-[0_16px_36px_rgba(18,51,50,0.14)]"
           }`}
         >
           <span>{item.label}</span>
@@ -104,8 +104,8 @@ function AccountPage({ role }: AccountPageProps) {
           return <AdminSupportTab />;
         case "payments":
           return (
-            <div className="rounded-[24px] border-[1.5px] border-[#2A211C] bg-[#FFFFFF] p-6 shadow-[0_1px_3px_rgba(23,19,16,0.16)]">
-              <h2 className="font-display text-[2rem] leading-none tracking-tight text-ink">
+            <div className="rounded-[24px] border border-ink bg-[#F6EBC8] p-6 shadow-[0_16px_36px_rgba(18,51,50,0.14)]">
+              <h2 className="font-display text-[2rem] uppercase leading-none tracking-[-0.05em] text-ink">
                 Payments
               </h2>
               <p className="mt-3 text-sm text-ink/70">
@@ -115,8 +115,8 @@ function AccountPage({ role }: AccountPageProps) {
           );
         case "settings":
           return (
-            <div className="rounded-[24px] border-[1.5px] border-[#2A211C] bg-[#FFFFFF] p-6 shadow-[0_1px_3px_rgba(23,19,16,0.16)]">
-              <h2 className="font-display text-[2rem] leading-none tracking-tight text-ink">
+            <div className="rounded-[24px] border border-ink bg-[#FFFFFF] p-6 shadow-[0_16px_36px_rgba(18,51,50,0.14)]">
+              <h2 className="font-display text-[2rem] uppercase leading-none tracking-[-0.05em] text-ink">
                 Settings
               </h2>
               <p className="mt-3 text-sm text-ink/70">
