@@ -171,28 +171,28 @@ function Home() {
         description="Discover live Lucky Strike prize draws, top campaigns, and the latest winner updates."
         canonical="/"
       />
-      <main className="min-h-screen bg-[#F4F5FB] text-ink">
+      <main className="min-h-screen bg-[#FFF8EC] text-ink">
         <style>{`
         @keyframes adminHeartbeat {
           0%, 100% {
             transform: translateY(0) scale(1);
-            box-shadow: 0 10px 24px rgba(109,40,217,0.25), 0 0 0 0 rgba(109,40,217,0.35);
+            box-shadow: 0 10px 24px rgba(255,45,120,0.25), 0 0 0 0 rgba(255,45,120,0.35);
           }
           12% {
             transform: translateY(-2px) scale(1.02);
-            box-shadow: 0 16px 30px rgba(109,40,217,0.3), 0 0 0 8px rgba(109,40,217,0.12);
+            box-shadow: 0 16px 30px rgba(255,45,120,0.3), 0 0 0 8px rgba(255,45,120,0.12);
           }
           22% {
             transform: translateY(0) scale(0.98);
-            box-shadow: 0 12px 26px rgba(109,40,217,0.28), 0 0 0 0 rgba(109,40,217,0);
+            box-shadow: 0 12px 26px rgba(255,45,120,0.28), 0 0 0 0 rgba(255,45,120,0);
           }
           35% {
             transform: translateY(-1px) scale(1.04);
-            box-shadow: 0 18px 36px rgba(109,40,217,0.32), 0 0 0 10px rgba(109,40,217,0.1);
+            box-shadow: 0 18px 36px rgba(255,45,120,0.32), 0 0 0 10px rgba(255,45,120,0.1);
           }
           55% {
             transform: translateY(0) scale(1);
-            box-shadow: 0 12px 24px rgba(109,40,217,0.26), 0 0 0 0 rgba(109,40,217,0);
+            box-shadow: 0 12px 24px rgba(255,45,120,0.26), 0 0 0 0 rgba(255,45,120,0);
           }
         }
 
@@ -224,7 +224,7 @@ function Home() {
       {isAdmin ? (
         <Link
           to="/admin/overview"
-          className="admin-floating-button fixed right-4 top-[5.5rem] z-50 inline-flex items-center gap-2 rounded-full border border-[#6D28D9] bg-gradient-to-r from-[#6D28D9] to-[#4F46E5] px-4 py-2.5 text-[0.62rem] font-bold uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(21,21,43,0.08)] md:right-6"
+          className="admin-floating-button fixed right-4 top-[5.5rem] z-50 inline-flex items-center gap-2 rounded-full border border-[#FF2D78] bg-[#FF2D78] px-4 py-2.5 text-[0.62rem] font-bold uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(23,19,16,0.08)] md:right-6"
         >
           Admin Panel
         </Link>
@@ -232,7 +232,7 @@ function Home() {
 
       <section
         id="hero"
-        className="relative overflow-hidden border-b border-[#E0E3F0] bg-warm"
+        className="relative overflow-hidden border-b border-[#E5D9C3] bg-warm"
       >
         <div className="absolute inset-0 overflow-hidden">
           {heroSlides.map((slide, index) => (
@@ -249,7 +249,7 @@ function Home() {
                 alt={slide.alt}
                 className="h-full w-full object-cover"
               />
-              <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(21,21,43,0.9)_0%,rgba(21,21,43,0.72)_34%,rgba(21,21,43,0.26)_100%)]" />
+              <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(23,19,16,0.9)_0%,rgba(23,19,16,0.72)_34%,rgba(23,19,16,0.26)_100%)]" />
             </div>
           ))}
 
@@ -301,13 +301,13 @@ function Home() {
         </div>
 
         <div className="absolute bottom-6 left-1/2 z-20 -translate-x-1/2">
-          <div className="flex items-center gap-3 rounded-full border border-[#E0E3F0] bg-paper/90 px-3 py-2 shadow-[0_1px_3px_rgba(21,21,43,0.08)] backdrop-blur-[1px]">
+          <div className="flex items-center gap-3 rounded-full border border-[#E5D9C3] bg-paper/90 px-3 py-2 shadow-[0_1px_3px_rgba(23,19,16,0.08)] backdrop-blur-[1px]">
             {heroSlides.map((slide, index) => (
               <button
                 key={slide.alt}
                 type="button"
                 aria-label={`View slide ${index + 1}`}
-                className={`cursor-pointer h-2.5 rounded-full border border-[#E0E3F0] transition-all duration-300 ${
+                className={`cursor-pointer h-2.5 rounded-full border border-[#E5D9C3] transition-all duration-300 ${
                   index === activeSlide ? "w-12 bg-red" : "w-3 bg-yellow"
                 }`}
                 onClick={() => setActiveSlide(index)}
@@ -317,7 +317,7 @@ function Home() {
         </div>
       </section>
 
-      <section id="draw" className="bg-[#F4F5FB] py-14 sm:py-16">
+      <section id="draw" className="bg-[#FFF8EC] py-14 sm:py-16">
         <div className="page-wrap">
           <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div>
@@ -336,10 +336,10 @@ function Home() {
                     key={tab}
                     type="button"
                     onClick={() => setActiveTab(tab)}
-                    className={`shrink-0 cursor-pointer rounded-full border border-[#D8DCEF] px-4 py-2 text-xs font-bold whitespace-nowrap transition-all duration-150 sm:px-4 sm:text-sm ${
+                    className={`shrink-0 cursor-pointer rounded-full border-[1.5px] border-[#2A211C] px-4 py-2 text-xs font-bold whitespace-nowrap transition-all duration-150 sm:px-4 sm:text-sm ${
                       activeTab === tab
-                        ? "bg-[linear-gradient(135deg,#6D28D9,#FF5A5F)] text-white shadow-[0_6px_16px_rgba(109,40,217,0.35)]"
-                        : "bg-paper text-ink shadow-[0_1px_3px_rgba(21,21,43,0.08)] hover:-translate-y-0.5"
+                        ? "bg-[#FF2D78] text-white shadow-[0_6px_16px_rgba(255,45,120,0.35)]"
+                        : "bg-paper text-ink shadow-[0_1px_3px_rgba(23,19,16,0.08)] hover:-translate-y-0.5"
                     }`}
                   >
                     {tab}
@@ -352,7 +352,7 @@ function Home() {
           <div className="mb-5 flex justify-end">
             <Link
               to="/campaigns"
-              className="inline-flex items-center justify-center border border-[#E0E3F0] bg-[#DDD6FE] px-4 py-2 text-xs font-bold uppercase tracking-[0.12em] text-ink shadow-[0_1px_3px_rgba(21,21,43,0.08)] transition-transform duration-150 hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center border border-[#E5D9C3] bg-[#FFE7F0] px-4 py-2 text-xs font-bold uppercase tracking-[0.12em] text-ink shadow-[0_1px_3px_rgba(23,19,16,0.08)] transition-transform duration-150 hover:-translate-y-0.5"
             >
               Show All
             </Link>
@@ -360,7 +360,7 @@ function Home() {
 
           <div className="space-y-5">
             {filteredCampaigns.length === 0 ? (
-              <div className="rounded-[28px] border border-[#D8DCEF] bg-white p-8 text-center shadow-[0_2px_6px_rgba(76,29,149,0.10),0_16px_36px_rgba(76,29,149,0.14)]">
+              <div className="rounded-[28px] border-[1.5px] border-[#2A211C] bg-white p-8 text-center shadow-[4px_4px_0_rgba(23,19,16,0.90),0_16px_32px_rgba(23,19,16,0.12)]">
                 <p className="font-display text-2xl tracking-tight text-ink sm:text-3xl">
                   No campaigns available
                 </p>
@@ -384,16 +384,16 @@ function Home() {
                   ? "bg-ink text-paper"
                   : showCountdown
                     ? "bg-red text-white"
-                    : "bg-[#16A34A] text-[#14532D]";
+                    : "bg-[#1E9E6A] text-[#0F5132]";
 
                 const routeId = campaign.draw_code || campaign.id;
 
                 return (
                   <Link to={`/${routeId}`} key={routeId}>
-                    <article className="relative mt-12 overflow-visible rounded-3xl border border-[#D8DCEF] bg-white shadow-[0_2px_6px_rgba(76,29,149,0.10),0_16px_36px_rgba(76,29,149,0.14)] transition-transform duration-150 hover:-translate-y-1 sm:mt-16">
+                    <article className="relative mt-12 overflow-visible rounded-3xl border-[1.5px] border-[#2A211C] bg-white shadow-[4px_4px_0_rgba(23,19,16,0.90),0_16px_32px_rgba(23,19,16,0.12)] transition-transform duration-150 hover:-translate-y-1 sm:mt-16">
                       <div className="absolute left-5 -top-7 z-10 -translate-y-1/2 max-sm:-top-6">
                         <div
-                          className={`inline-flex h-14 w-64 max-w-full items-center justify-center gap-2 rounded-t-2xl border border-[#E0E3F0] border-b-0 px-3 py-2 shadow-[0_1px_3px_rgba(21,21,43,0.08)] max-sm:h-10 max-sm:w-48 ${productTone}`}
+                          className={`inline-flex h-14 w-64 max-w-full items-center justify-center gap-2 rounded-t-2xl border border-[#E5D9C3] border-b-0 px-3 py-2 shadow-[0_1px_3px_rgba(23,19,16,0.08)] max-sm:h-10 max-sm:w-48 ${productTone}`}
                         >
                           {isExpired ? (
                             <span className="text-[0.8rem] max-sm:text-[0.6rem] font-bold uppercase tracking-[0.12em]">
@@ -421,10 +421,10 @@ function Home() {
                       </div>
 
                       <div className="grid gap-3 p-2 pt-6 sm:gap-4 sm:p-3 sm:pt-7 md:grid-cols-[0.95fr_1.35fr] md:p-4 md:pt-8">
-                        <div className="relative overflow-hidden rounded-3xl border border-[#E0E3F0] bg-paper p-2 sm:p-3">
+                        <div className="relative overflow-hidden rounded-3xl border border-[#E5D9C3] bg-paper p-2 sm:p-3">
                           <div className="absolute left-3 top-3 z-10 flex items-center gap-2">
                             {campaign.entriesMultiplier ? (
-                              <span className="border border-[#E0E3F0] bg-yellow px-2 py-1 text-[0.62rem] font-bold uppercase text-ink">
+                              <span className="border border-[#E5D9C3] bg-yellow px-2 py-1 text-[0.62rem] font-bold uppercase text-ink">
                                 {campaign.entriesMultiplier}
                               </span>
                             ) : null}
@@ -455,13 +455,13 @@ function Home() {
 
                             <button
                               type="button"
-                              className="mt-1 inline-flex cursor-pointer items-center justify-center border border-[#E0E3F0] bg-gradient-to-r from-[#6D28D9] to-[#4F46E5] px-3 py-2 text-[0.65rem] font-bold uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(21,21,43,0.08)] transition-transform duration-150 hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-[0_1px_3px_rgba(21,21,43,0.08)] sm:px-4 sm:py-3 sm:text-[0.7rem]"
+                              className="mt-1 inline-flex cursor-pointer items-center justify-center border border-[#E5D9C3] bg-[#FF2D78] px-3 py-2 text-[0.65rem] font-bold uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(23,19,16,0.08)] transition-transform duration-150 hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-[0_1px_3px_rgba(23,19,16,0.08)] sm:px-4 sm:py-3 sm:text-[0.7rem]"
                             >
                               Entry from {campaign.entryFrom}
                             </button>
                           </div>
 
-                          <div className="mt-4 flex items-center justify-between gap-3 border-t border-dashed border-[#E0E3F0] pt-3 text-[0.78rem] font-bold text-ink/80">
+                          <div className="mt-4 flex items-center justify-between gap-3 border-t border-dashed border-[#E5D9C3] pt-3 text-[0.78rem] font-bold text-ink/80">
                             <span>
                               Draw date: {formatDrawDateTime(campaign.drawDate)}{" "}
                               or earlier
@@ -474,11 +474,11 @@ function Home() {
                           <div className="mt-4 flex items-center justify-between gap-3 text-[0.8rem] font-bold text-ink">
                             <span>
                               {isExpired ? (
-                                <span className="inline-flex items-center border border-[#E0E3F0] bg-ink px-3 py-2 text-[1.05rem] font-bold leading-none text-paper shadow-[0_1px_3px_rgba(21,21,43,0.08)]">
+                                <span className="inline-flex items-center border border-[#E5D9C3] bg-ink px-3 py-2 text-[1.05rem] font-bold leading-none text-paper shadow-[0_1px_3px_rgba(23,19,16,0.08)]">
                                   Closed
                                 </span>
                               ) : showCountdown ? (
-                                <span className="inline-flex items-center border border-[#E0E3F0] bg-red px-3 py-2 text-[1.05rem] font-bold leading-none text-white shadow-[0_1px_3px_rgba(21,21,43,0.08)]">
+                                <span className="inline-flex items-center border border-[#E5D9C3] bg-red px-3 py-2 text-[1.05rem] font-bold leading-none text-white shadow-[0_1px_3px_rgba(23,19,16,0.08)]">
                                   {formatCountdown(deadline, now)}
                                 </span>
                               ) : (

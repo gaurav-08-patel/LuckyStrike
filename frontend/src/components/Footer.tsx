@@ -122,7 +122,7 @@ export default function Footer({
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-paper border-t-3 border-[#E0E3F0]">
+    <footer className="bg-paper border-t-3 border-[#E5D9C3]">
       <div className="max-w-[1180px] mx-auto px-6 md:px-8 py-14">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-6">
           {/* Logo */}
@@ -194,7 +194,7 @@ export default function Footer({
         </div>
 
         {/* Social row */}
-        <div className="mt-12 pt-8 border-t border-[#E0E3F0]/10 flex flex-wrap gap-3">
+        <div className="mt-12 pt-8 border-t border-[#E5D9C3]/10 flex flex-wrap gap-3">
           {socialLinks.map((social) => (
             <a
               key={social.label}

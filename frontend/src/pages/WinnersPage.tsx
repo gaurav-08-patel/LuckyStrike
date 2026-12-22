@@ -44,7 +44,7 @@ function WinnersPage() {
           description={meta.description}
           canonical={meta.canonical}
         />
-        <main className="min-h-screen bg-[#F4F5FB] text-ink">
+        <main className="min-h-screen bg-[#FFF8EC] text-ink">
           <SiteHeader
             brand={
               <>
@@ -54,8 +54,8 @@ function WinnersPage() {
           />
 
           <section className="mx-auto max-w-4xl px-4 py-16 sm:px-6 lg:px-8">
-            <div className="rounded-[28px] border border-[#E0E3F0] bg-[#F4F5FB] p-8 text-center shadow-[0_2px_6px_rgba(76,29,149,0.10),0_16px_36px_rgba(76,29,149,0.14)] sm:p-12">
-              <span className="mb-4 inline-flex border border-[#E0E3F0] bg-[#DDD6FE] px-3 py-1 font-display text-sm tracking-tight text-ink shadow-[0_1px_3px_rgba(21,21,43,0.08)]">
+            <div className="rounded-[28px] border border-[#E5D9C3] bg-[#FFF8EC] p-8 text-center shadow-[4px_4px_0_rgba(23,19,16,0.90),0_16px_32px_rgba(23,19,16,0.12)] sm:p-12">
+              <span className="mb-4 inline-flex border border-[#E5D9C3] bg-[#FFE7F0] px-3 py-1 font-display text-sm tracking-tight text-ink shadow-[0_1px_3px_rgba(23,19,16,0.08)]">
                 Hall of fame
               </span>
               <h1 className="font-display text-4xl leading-none tracking-tight text-ink sm:text-5xl">
@@ -79,7 +79,7 @@ function WinnersPage() {
         description={meta.description}
         canonical={meta.canonical}
       />
-      <main className="min-h-screen bg-[#F4F5FB] text-ink">
+      <main className="min-h-screen bg-[#FFF8EC] text-ink">
         <SiteHeader
           brand={
             <>
@@ -91,7 +91,7 @@ function WinnersPage() {
         <section className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8 lg:py-12">
           <div className="mb-8 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <span className="mb-3 inline-flex border border-[#E0E3F0] bg-[#DDD6FE] px-3 py-1 font-display text-sm tracking-tight text-ink shadow-[0_1px_3px_rgba(21,21,43,0.08)]">
+              <span className="mb-3 inline-flex border border-[#E5D9C3] bg-[#FFE7F0] px-3 py-1 font-display text-sm tracking-tight text-ink shadow-[0_1px_3px_rgba(23,19,16,0.08)]">
                 Hall of fame
               </span>
               <h1 className="font-display text-4xl leading-none tracking-tight text-ink sm:text-5xl lg:text-6xl">
