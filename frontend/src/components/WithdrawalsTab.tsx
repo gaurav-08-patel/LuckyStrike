@@ -47,15 +47,15 @@ const initialForm: WithdrawalForm = {
 const getStatusClasses = (status: string) => {
   switch (status?.toLowerCase()) {
     case "pending":
-      return "bg-[#EEF2FF] text-[#6D28D9] border border-[#DDD6FE]";
+      return "bg-[#FFE7F0] text-[#FF2D78] border border-[#FFE7F0]";
     case "approved":
-      return "bg-[#EEF2FF] text-[#15803D] border border-[#86EFAC]";
+      return "bg-[#FFE7F0] text-[#1E9E6A] border border-[#8FE3C0]";
     case "rejected":
-      return "bg-[#FFFFFF] text-[#DC2626] border border-[#C4B5FD]";
+      return "bg-[#FFFFFF] text-[#FF3B30] border border-[#FF8FB8]";
     case "paid":
-      return "bg-[#FFFFFF] text-[#6D28D9] border border-[#A5B4FC]";
+      return "bg-[#FFFFFF] text-[#FF2D78] border border-[#8ED8F8]";
     default:
-      return "bg-[#FFFFFF] text-[#3F3F46] border border-[#D4D4D8]";
+      return "bg-[#FFFFFF] text-[#3A2E28] border border-[#E5D9C3]";
   }
 };
 
@@ -217,9 +217,9 @@ export default function WithdrawalsTab() {
   );
 
   return (
-    <div className="max-w-full space-y-6 overflow-hidden rounded-[24px] border border-[#FFFFFF] bg-gradient-to-br from-[#FFFFFF] to-[#FFFFFF] p-4 shadow-[0_10px_30px_rgba(109,40,217,0.08)] sm:p-6">
+    <div className="max-w-full space-y-6 overflow-hidden rounded-[24px] border-[1.5px] border-[#2A211C] bg-[#FFFFFF] p-4 shadow-[0_10px_30px_rgba(255,45,120,0.08)] sm:p-6">
       <div className="flex flex-col gap-2">
-        <h2 className="font-display text-[1.7rem] font-bold text-violet-600 sm:text-[2rem]">
+        <h2 className="font-display text-[1.7rem] font-bold text-pink-500 sm:text-[2rem]">
           Withdrawals
         </h2>
         <p className="text-sm text-ink/70">
@@ -228,8 +228,8 @@ export default function WithdrawalsTab() {
       </div>
 
       <div className="grid gap-4 xl:grid-cols-[0.95fr_1.4fr] xl:gap-6">
-        <div className="min-w-0 rounded-[20px] border border-[#FFFFFF] bg-white p-4 shadow-[0_8px_18px_rgba(109,40,217,0.06)] sm:p-5">
-          <h3 className="mb-4 font-display text-[1.3rem] font-bold text-violet-600 sm:text-[1.5rem]">
+        <div className="min-w-0 rounded-[20px] border-[1.5px] border-[#2A211C] bg-white p-4 shadow-[0_8px_18px_rgba(255,45,120,0.06)] sm:p-5">
+          <h3 className="mb-4 font-display text-[1.3rem] font-bold text-pink-500 sm:text-[1.5rem]">
             New withdrawal
           </h3>
 
@@ -240,13 +240,13 @@ export default function WithdrawalsTab() {
           ) : null}
 
           {bankAccounts.length === 0 ? (
-            <div className="rounded-[18px] border border-dashed border-violet-200 bg-[#FFFFFF] p-4 text-sm text-ink/70">
+            <div className="rounded-[18px] border border-dashed border-pink-100 bg-[#FFFFFF] p-4 text-sm text-ink/70">
               No saved bank accounts yet. Add one in the Bank Accounts tab
               first.
             </div>
           ) : (
             <div className="space-y-4">
-              <label className="block space-y-2 text-[10px] font-bold uppercase tracking-[0.08em] text-violet-600 sm:text-xs">
+              <label className="block space-y-2 text-[10px] font-bold uppercase tracking-[0.08em] text-pink-500 sm:text-xs">
                 <span>Bank account</span>
                 <select
                   value={form.bankAccountId}
@@ -256,7 +256,7 @@ export default function WithdrawalsTab() {
                       bankAccountId: event.target.value,
                     }))
                   }
-                  className="mt-1 w-full rounded-md border border-violet-200 bg-[#FFFFFF] px-3 py-2.5 text-sm font-medium text-ink outline-none transition-all focus:border-violet-400 focus:ring-2 focus:ring-violet-100"
+                  className="mt-1 w-full rounded-md border border-pink-100 bg-[#FFFFFF] px-3 py-2.5 text-sm font-medium text-ink outline-none transition-all focus:border-pink-500 focus:ring-2 focus:ring-pink-100"
                 >
                   <option value="">Select a saved account</option>
                   {bankAccounts.map((account) => (
@@ -269,8 +269,8 @@ export default function WithdrawalsTab() {
               </label>
 
               {selectedBankAccount ? (
-                <div className="rounded-[18px] border border-[#FFFFFF] bg-[#FFFFFF] p-3 text-sm text-ink/70">
-                  <div className="font-bold uppercase tracking-[0.06em] text-violet-600">
+                <div className="rounded-[18px] border-[1.5px] border-[#2A211C] bg-[#FFFFFF] p-3 text-sm text-ink/70">
+                  <div className="font-bold uppercase tracking-[0.06em] text-pink-500">
                     {selectedBankAccount.accountHolderName}
                   </div>
                   <div>{selectedBankAccount.bankName}</div>
@@ -278,7 +278,7 @@ export default function WithdrawalsTab() {
                 </div>
               ) : null}
 
-              <label className="block space-y-2 text-[10px] font-bold uppercase tracking-[0.08em] text-violet-600 sm:text-xs">
+              <label className="block space-y-2 text-[10px] font-bold uppercase tracking-[0.08em] text-pink-500 sm:text-xs">
                 <span>Amount</span>
                 <input
                   type="number"
@@ -292,11 +292,11 @@ export default function WithdrawalsTab() {
                     }))
                   }
                   placeholder="Enter amount"
-                  className="mt-1 w-full rounded-md border border-violet-200 bg-[#FFFFFF] px-3 py-2.5 text-sm font-medium text-ink outline-none transition-all focus:border-violet-400 focus:ring-2 focus:ring-violet-100"
+                  className="mt-1 w-full rounded-md border border-pink-100 bg-[#FFFFFF] px-3 py-2.5 text-sm font-medium text-ink outline-none transition-all focus:border-pink-500 focus:ring-2 focus:ring-pink-100"
                 />
               </label>
 
-              <label className="block space-y-2 text-[10px] font-bold uppercase tracking-[0.08em] text-violet-600 sm:text-xs">
+              <label className="block space-y-2 text-[10px] font-bold uppercase tracking-[0.08em] text-pink-500 sm:text-xs">
                 <span>Note (optional)</span>
                 <textarea
                   value={form.note}
@@ -308,7 +308,7 @@ export default function WithdrawalsTab() {
                   }
                   rows={4}
                   placeholder="Add an optional note for the admin"
-                  className="mt-1 w-full rounded-md border border-violet-200 bg-[#FFFFFF] px-3 py-2.5 text-sm font-medium text-ink outline-none transition-all focus:border-violet-400 focus:ring-2 focus:ring-violet-100"
+                  className="mt-1 w-full rounded-md border border-pink-100 bg-[#FFFFFF] px-3 py-2.5 text-sm font-medium text-ink outline-none transition-all focus:border-pink-500 focus:ring-2 focus:ring-pink-100"
                 />
               </label>
 
@@ -316,7 +316,7 @@ export default function WithdrawalsTab() {
                 type="button"
                 onClick={handleSubmit}
                 disabled={submitting || bankAccounts.length === 0}
-                className="w-full rounded-[12px] bg-gradient-to-r from-[#6D28D9] to-[#4F46E5] px-4 py-3 text-sm font-bold uppercase tracking-[0.08em] text-white shadow-sm disabled:cursor-not-allowed disabled:opacity-60"
+                className="w-full rounded-[12px] bg-[#FF2D78] px-4 py-3 text-sm font-bold uppercase tracking-[0.08em] text-white shadow-sm disabled:cursor-not-allowed disabled:opacity-60"
               >
                 {submitting ? "Submitting..." : "Submit withdrawal request"}
               </button>
@@ -324,15 +324,15 @@ export default function WithdrawalsTab() {
           )}
         </div>
 
-        <div className="min-w-0 rounded-[20px] border border-[#FFFFFF] bg-white p-4 shadow-[0_8px_18px_rgba(109,40,217,0.06)] sm:p-5">
+        <div className="min-w-0 rounded-[20px] border-[1.5px] border-[#2A211C] bg-white p-4 shadow-[0_8px_18px_rgba(255,45,120,0.06)] sm:p-5">
           <div className="mb-4 flex items-center justify-between gap-3">
-            <h3 className="font-display text-[1.3rem] font-bold text-violet-600 sm:text-[1.5rem]">
+            <h3 className="font-display text-[1.3rem] font-bold text-pink-500 sm:text-[1.5rem]">
               History
             </h3>
             <button
               type="button"
               onClick={loadData}
-              className="rounded-md border border-violet-200 bg-violet-50 px-3 py-2 text-[10px] font-bold uppercase tracking-[0.08em] text-violet-700 sm:text-xs"
+              className="rounded-md border border-pink-100 bg-pink-100 px-3 py-2 text-[10px] font-bold uppercase tracking-[0.08em] text-pink-600 sm:text-xs"
             >
               Refresh
             </button>
@@ -343,12 +343,12 @@ export default function WithdrawalsTab() {
               Loading withdrawal history...
             </div>
           ) : requests.length === 0 ? (
-            <div className="rounded-[18px] border border-dashed border-violet-200 bg-[#FFFFFF] p-4 text-sm text-ink/70">
+            <div className="rounded-[18px] border border-dashed border-pink-100 bg-[#FFFFFF] p-4 text-sm text-ink/70">
               No withdrawal requests yet.
             </div>
           ) : (
             <>
-              <div className="block overflow-x-auto rounded-[18px] border border-[#FFFFFF] md:hidden">
+              <div className="block overflow-x-auto rounded-[18px] border-[1.5px] border-[#2A211C] md:hidden">
                 <div className="divide-y divide-[#FFFFFF] bg-white">
                   {requests.map((request) => (
                     <div key={request.id} className="p-3 text-sm text-ink/80">
@@ -399,9 +399,9 @@ export default function WithdrawalsTab() {
                 </div>
               </div>
 
-              <div className="hidden overflow-x-auto rounded-[18px] border border-[#FFFFFF] md:block">
+              <div className="hidden overflow-x-auto rounded-[18px] border-[1.5px] border-[#2A211C] md:block">
                 <table className="min-w-full divide-y divide-[#FFFFFF] text-left text-sm">
-                  <thead className="bg-[#FFFFFF] text-violet-700">
+                  <thead className="bg-[#FFFFFF] text-pink-600">
                     <tr>
                       <th className="px-3 py-3 font-bold uppercase tracking-[0.08em]">
                         ID
@@ -474,7 +474,7 @@ export default function WithdrawalsTab() {
                     type="button"
                     onClick={() => void fetchRequests(requests.length, true)}
                     disabled={loadingMore}
-                    className="rounded-full border border-violet-200 bg-violet-50 px-4 py-2 text-[10px] font-bold uppercase tracking-[0.08em] text-violet-700 transition hover:bg-violet-100 disabled:cursor-not-allowed disabled:opacity-60 sm:text-xs"
+                    className="rounded-full border border-pink-100 bg-pink-100 px-4 py-2 text-[10px] font-bold uppercase tracking-[0.08em] text-pink-600 transition hover:bg-pink-100 disabled:cursor-not-allowed disabled:opacity-60 sm:text-xs"
                   >
                     {loadingMore ? "Loading..." : "Show more"}
                   </button>
