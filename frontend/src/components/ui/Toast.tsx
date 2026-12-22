@@ -88,13 +88,13 @@ export function ToastProvider({ children }: { children: ReactNode }) {
           <div
             key={item.id}
             className={[
-              "pointer-events-auto transform rounded-[18px] border border-[#E4E4E7] bg-paper p-3 shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-all duration-180 ease-out",
+              "pointer-events-auto transform rounded-[18px] border border-[#D8DCEF] bg-paper p-3 shadow-[0_1px_3px_rgba(76,29,149,0.16)] transition-all duration-180 ease-out",
               item.closing
                 ? "-translate-y-3 scale-[0.97] opacity-0"
                 : "translate-y-0 scale-100 opacity-100",
-              item.variant === "success" ? "bg-[#F0FDF9]" : "",
-              item.variant === "error" ? "bg-[#FAFAF9]" : "",
-              item.variant === "info" ? "bg-[#FAFAF9]" : "",
+              item.variant === "success" ? "bg-[#EEF2FF]" : "",
+              item.variant === "error" ? "bg-[#FFFFFF]" : "",
+              item.variant === "info" ? "bg-[#FFFFFF]" : "",
             ].join(" ")}
             style={{
               animation: item.closing ? "none" : "toast-in-top 0.22s ease-out",
@@ -114,10 +114,10 @@ export function ToastProvider({ children }: { children: ReactNode }) {
 
               <div
                 className={[
-                  "mt-0.5 h-3 w-3 shrink-0 rounded-full border border-[#E4E4E7]",
+                  "mt-0.5 h-3 w-3 shrink-0 rounded-full border border-[#D8DCEF]",
                   item.variant === "success" ? "bg-[#16A34A]" : "",
-                  item.variant === "error" ? "bg-[#0F766E]" : "",
-                  item.variant === "info" ? "bg-[#CCFBF1]" : "",
+                  item.variant === "error" ? "bg-[#6D28D9]" : "",
+                  item.variant === "info" ? "bg-[#DDD6FE]" : "",
                 ].join(" ")}
               />
             </div>

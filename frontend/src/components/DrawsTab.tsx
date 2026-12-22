@@ -63,18 +63,18 @@ function getStatusBadgeClass(status: string) {
   const normalized = status.trim().toLowerCase();
 
   if (["active", "scheduled"].includes(normalized)) {
-    return "border border-[#E4E4E7] bg-yellow text-ink";
+    return "border border-[#D8DCEF] bg-yellow text-ink";
   }
 
   if (["completed", "resolved", "closed"].includes(normalized)) {
-    return "border border-[#E4E4E7] bg-pink text-white";
+    return "border border-[#D8DCEF] bg-pink text-white";
   }
 
   if (["expired", "cancelled", "lost"].includes(normalized)) {
-    return "border border-[#E4E4E7] bg-red text-white";
+    return "border border-[#D8DCEF] bg-red text-white";
   }
 
-  return "border border-[#E4E4E7] bg-paper text-ink";
+  return "border border-[#D8DCEF] bg-paper text-ink";
 }
 
 function getFriendlyCreateError(message: string) {
@@ -357,8 +357,8 @@ export default function DrawsTab() {
 
   return (
     <div className="space-y-5">
-      <div className="rounded-[28px] border border-[#E4E4E7] bg-[radial-gradient(circle_at_top_left,#FAFAF9_0%,#FAFAF9_35%,#FFFFFF_100%)] p-4 shadow-[0_8px_24px_rgba(24,24,27,0.08)] sm:p-6">
-        <div className="flex flex-col gap-4 rounded-[22px] border border-[#E4E4E7] bg-[linear-gradient(135deg,#FAFAF9_0%,#FAFAF9_100%)] p-4 shadow-[0_1px_3px_rgba(24,24,27,0.08)] sm:flex-row sm:items-end sm:justify-between sm:p-5">
+      <div className="rounded-[28px] border border-[#D8DCEF] bg-[radial-gradient(circle_at_top_left,#FFFFFF_0%,#FFFFFF_35%,#FFFFFF_100%)] p-4 shadow-[0_8px_24px_rgba(76,29,149,0.16)] sm:p-6">
+        <div className="flex flex-col gap-4 rounded-[22px] border border-[#D8DCEF] bg-[linear-gradient(135deg,#FFFFFF_0%,#FFFFFF_100%)] p-4 shadow-[0_1px_3px_rgba(76,29,149,0.16)] sm:flex-row sm:items-end sm:justify-between sm:p-5">
           <div className="max-w-xl">
             <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-pink">Admin tools</p>
             <h2 className="mt-2 font-display text-[2.1rem] leading-none tracking-tight text-ink sm:text-[2.7rem]">
@@ -368,14 +368,14 @@ export default function DrawsTab() {
               Create new raffles and settle active draws when the time is complete.
             </p>
           </div>
-          <div className="rounded-full border border-[#E4E4E7] bg-[#FFFFFF] px-3 py-2 text-[10px] font-bold uppercase tracking-[0.12em] text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
+          <div className="rounded-full border border-[#D8DCEF] bg-[#FFFFFF] px-3 py-2 text-[10px] font-bold uppercase tracking-[0.12em] text-ink shadow-[0_1px_3px_rgba(76,29,149,0.16)]">
             Live setup
           </div>
         </div>
 
         <form
           onSubmit={handleCreateDraw}
-          className="mt-5 rounded-[24px] border border-[#E4E4E7] bg-[#FFFFFF] p-4 shadow-[0_8px_24px_rgba(24,24,27,0.08)] sm:p-5"
+          className="mt-5 rounded-[24px] border border-[#D8DCEF] bg-[#FFFFFF] p-4 shadow-[0_8px_24px_rgba(76,29,149,0.16)] sm:p-5"
         >
           <div className="mb-5">
             <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-pink">Create new draw</p>
@@ -385,7 +385,7 @@ export default function DrawsTab() {
           </div>
 
           <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
-            <label className="group rounded-[18px] border border-[#E4E4E7] bg-[linear-gradient(180deg,#FFFFFF_0%,#FFFFFF_100%)] p-3 text-sm font-bold text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_1px_3px_rgba(24,24,27,0.08)] focus-within:-translate-y-0.5 focus-within:shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
+            <label className="group rounded-[18px] border border-[#D8DCEF] bg-[linear-gradient(180deg,#FFFFFF_0%,#FFFFFF_100%)] p-3 text-sm font-bold text-ink shadow-[0_1px_3px_rgba(76,29,149,0.16)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_1px_3px_rgba(76,29,149,0.16)] focus-within:-translate-y-0.5 focus-within:shadow-[0_1px_3px_rgba(76,29,149,0.16)]">
               <span className="block text-[10px] uppercase tracking-[0.08em] text-ink/70">
                 Title
               </span>
@@ -398,7 +398,7 @@ export default function DrawsTab() {
               />
             </label>
 
-            <label className="group rounded-[18px] border border-[#E4E4E7] bg-[linear-gradient(180deg,#FFFFFF_0%,#FAFAF9_100%)] p-3 text-sm font-bold text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_1px_3px_rgba(24,24,27,0.08)] focus-within:-translate-y-0.5 focus-within:shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
+            <label className="group rounded-[18px] border border-[#D8DCEF] bg-[linear-gradient(180deg,#FFFFFF_0%,#FFFFFF_100%)] p-3 text-sm font-bold text-ink shadow-[0_1px_3px_rgba(76,29,149,0.16)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_1px_3px_rgba(76,29,149,0.16)] focus-within:-translate-y-0.5 focus-within:shadow-[0_1px_3px_rgba(76,29,149,0.16)]">
               <span className="block text-[10px] uppercase tracking-[0.08em] text-ink/70">
                 Prize title
               </span>
@@ -411,7 +411,7 @@ export default function DrawsTab() {
               />
             </label>
 
-            <label className="group rounded-[18px] border border-[#E4E4E7] bg-[linear-gradient(180deg,#FFFFFF_0%,#FAFAF9_100%)] p-3 text-sm font-bold text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_1px_3px_rgba(24,24,27,0.08)] focus-within:-translate-y-0.5 focus-within:shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
+            <label className="group rounded-[18px] border border-[#D8DCEF] bg-[linear-gradient(180deg,#FFFFFF_0%,#FFFFFF_100%)] p-3 text-sm font-bold text-ink shadow-[0_1px_3px_rgba(76,29,149,0.16)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_1px_3px_rgba(76,29,149,0.16)] focus-within:-translate-y-0.5 focus-within:shadow-[0_1px_3px_rgba(76,29,149,0.16)]">
               <span className="block text-[10px] uppercase tracking-[0.08em] text-ink/70">
                 Prize amount
               </span>
@@ -426,7 +426,7 @@ export default function DrawsTab() {
               />
             </label>
 
-            <label className="group rounded-[18px] border border-[#E4E4E7] bg-[linear-gradient(180deg,#FFFFFF_0%,#FAFAF9_100%)] p-3 text-sm font-bold text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_1px_3px_rgba(24,24,27,0.08)] focus-within:-translate-y-0.5 focus-within:shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
+            <label className="group rounded-[18px] border border-[#D8DCEF] bg-[linear-gradient(180deg,#FFFFFF_0%,#FFFFFF_100%)] p-3 text-sm font-bold text-ink shadow-[0_1px_3px_rgba(76,29,149,0.16)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_1px_3px_rgba(76,29,149,0.16)] focus-within:-translate-y-0.5 focus-within:shadow-[0_1px_3px_rgba(76,29,149,0.16)]">
               <span className="block text-[10px] uppercase tracking-[0.08em] text-ink/70">
                 Ticket price
               </span>
@@ -441,7 +441,7 @@ export default function DrawsTab() {
               />
             </label>
 
-            <label className="group rounded-[18px] border border-[#E4E4E7] bg-[linear-gradient(180deg,#FFFFFF_0%,#FFFFFF_100%)] p-3 text-sm font-bold text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_1px_3px_rgba(24,24,27,0.08)] focus-within:-translate-y-0.5 focus-within:shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
+            <label className="group rounded-[18px] border border-[#D8DCEF] bg-[linear-gradient(180deg,#FFFFFF_0%,#FFFFFF_100%)] p-3 text-sm font-bold text-ink shadow-[0_1px_3px_rgba(76,29,149,0.16)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_1px_3px_rgba(76,29,149,0.16)] focus-within:-translate-y-0.5 focus-within:shadow-[0_1px_3px_rgba(76,29,149,0.16)]">
               <span className="block text-[10px] uppercase tracking-[0.08em] text-ink/70">
                 Max tickets
               </span>
@@ -456,7 +456,7 @@ export default function DrawsTab() {
               />
             </label>
 
-            <label className="group rounded-[18px] border border-[#E4E4E7] bg-[linear-gradient(180deg,#FFFFFF_0%,#FAFAF9_100%)] p-3 text-sm font-bold text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_1px_3px_rgba(24,24,27,0.08)] focus-within:-translate-y-0.5 focus-within:shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
+            <label className="group rounded-[18px] border border-[#D8DCEF] bg-[linear-gradient(180deg,#FFFFFF_0%,#FFFFFF_100%)] p-3 text-sm font-bold text-ink shadow-[0_1px_3px_rgba(76,29,149,0.16)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_1px_3px_rgba(76,29,149,0.16)] focus-within:-translate-y-0.5 focus-within:shadow-[0_1px_3px_rgba(76,29,149,0.16)]">
               <span className="block text-[10px] uppercase tracking-[0.08em] text-ink/70">
                 Draw type
               </span>
@@ -471,7 +471,7 @@ export default function DrawsTab() {
               </select>
             </label>
 
-            <label className="group rounded-[18px] border border-[#E4E4E7] bg-[linear-gradient(180deg,#FFFFFF_0%,#FAFAF9_100%)] p-3 text-sm font-bold text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_1px_3px_rgba(24,24,27,0.08)] focus-within:-translate-y-0.5 focus-within:shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
+            <label className="group rounded-[18px] border border-[#D8DCEF] bg-[linear-gradient(180deg,#FFFFFF_0%,#FFFFFF_100%)] p-3 text-sm font-bold text-ink shadow-[0_1px_3px_rgba(76,29,149,0.16)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_1px_3px_rgba(76,29,149,0.16)] focus-within:-translate-y-0.5 focus-within:shadow-[0_1px_3px_rgba(76,29,149,0.16)]">
               <span className="block text-[10px] uppercase tracking-[0.08em] text-ink/70">
                 Draw at
               </span>
@@ -483,7 +483,7 @@ export default function DrawsTab() {
               />
             </label>
 
-            <label className="group rounded-[18px] border border-[#E4E4E7] bg-[linear-gradient(180deg,#FFFFFF_0%,#FFFFFF_100%)] p-3 text-sm font-bold text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_1px_3px_rgba(24,24,27,0.08)] focus-within:-translate-y-0.5 focus-within:shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
+            <label className="group rounded-[18px] border border-[#D8DCEF] bg-[linear-gradient(180deg,#FFFFFF_0%,#FFFFFF_100%)] p-3 text-sm font-bold text-ink shadow-[0_1px_3px_rgba(76,29,149,0.16)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_1px_3px_rgba(76,29,149,0.16)] focus-within:-translate-y-0.5 focus-within:shadow-[0_1px_3px_rgba(76,29,149,0.16)]">
               <span className="block text-[10px] uppercase tracking-[0.08em] text-ink/70">
                 Expires at
               </span>
@@ -500,7 +500,7 @@ export default function DrawsTab() {
             <button
               type="submit"
               disabled={creating}
-              className="cursor-pointer rounded-full border border-[#E4E4E7] bg-gradient-to-r from-[#0F766E] via-[#0F766E] to-[#115E59] px-5 py-2.5 text-sm font-bold uppercase tracking-[0.12em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_1px_3px_rgba(24,24,27,0.08)] disabled:cursor-not-allowed disabled:opacity-60"
+              className="cursor-pointer rounded-full border border-[#D8DCEF] bg-gradient-to-r from-[#6D28D9] via-[#6D28D9] to-[#4F46E5] px-5 py-2.5 text-sm font-bold uppercase tracking-[0.12em] text-white shadow-[0_1px_3px_rgba(76,29,149,0.16)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_1px_3px_rgba(76,29,149,0.16)] disabled:cursor-not-allowed disabled:opacity-60"
             >
               {creating ? "Creating..." : "Create draw"}
             </button>
@@ -508,30 +508,30 @@ export default function DrawsTab() {
         </form>
 
         {errorMessage ? (
-          <div className="mt-4 rounded-[14px] border border-[#E4E4E7] bg-[#FAFAF9] p-3 text-sm text-[#DC2626] shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
+          <div className="mt-4 rounded-[14px] border border-[#D8DCEF] bg-[#FFFFFF] p-3 text-sm text-[#DC2626] shadow-[0_1px_3px_rgba(76,29,149,0.16)]">
             {errorMessage}
           </div>
         ) : null}
 
         {successMessage ? (
-          <div className="mt-4 rounded-[14px] border border-[#E4E4E7] bg-[#F0FDF9] p-3 text-sm text-[#15803D] shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
+          <div className="mt-4 rounded-[14px] border border-[#D8DCEF] bg-[#EEF2FF] p-3 text-sm text-[#15803D] shadow-[0_1px_3px_rgba(76,29,149,0.16)]">
             {successMessage}
           </div>
         ) : null}
       </div>
 
-      <section className="rounded-[24px] border border-[#E4E4E7] bg-paper p-5 shadow-[0_8px_24px_rgba(24,24,27,0.08)]">
+      <section className="rounded-[24px] border border-[#D8DCEF] bg-paper p-5 shadow-[0_8px_24px_rgba(76,29,149,0.16)]">
         <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <h3 className="font-display text-[1.6rem] leading-none text-ink">
             All draws
           </h3>
-          <span className="rounded-full border border-[#E4E4E7] bg-yellow px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.08em] text-ink">
+          <span className="rounded-full border border-[#D8DCEF] bg-yellow px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.08em] text-ink">
             {draws.length} shown / {totalDraws} total
           </span>
         </div>
 
         <div className="mb-4">
-          <label className="block rounded-[18px] border border-pink bg-[#FAFAF9] p-3 shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
+          <label className="block rounded-[18px] border border-pink bg-[#FFFFFF] p-3 shadow-[0_1px_3px_rgba(76,29,149,0.16)]">
             <span className="mb-2 flex items-center gap-2 text-[10px] font-bold uppercase tracking-[0.08em] text-pink">
               <span className="text-base">⌕</span>
               Search draws
@@ -547,11 +547,11 @@ export default function DrawsTab() {
         </div>
 
         {isLoading ? (
-          <div className="rounded-[14px] border border-[#E4E4E7] bg-warm p-4 text-sm text-ink/60">
+          <div className="rounded-[14px] border border-[#D8DCEF] bg-warm p-4 text-sm text-ink/60">
             Loading draws...
           </div>
         ) : draws.length === 0 ? (
-          <div className="rounded-[14px] border border-[#E4E4E7] bg-[#FAFAF9] p-4 text-sm text-ink/60">
+          <div className="rounded-[14px] border border-[#D8DCEF] bg-[#FFFFFF] p-4 text-sm text-ink/60">
             {searchTerm.trim() ? "No draws match your search." : "No draws found."}
           </div>
         ) : (
@@ -559,7 +559,7 @@ export default function DrawsTab() {
             <div className="overflow-x-auto">
               <table className="min-w-full text-left text-sm">
                 <thead>
-                  <tr className="border-b border-[#E4E4E7] text-xs font-bold uppercase tracking-[0.08em] text-ink/70">
+                  <tr className="border-b border-[#D8DCEF] text-xs font-bold uppercase tracking-[0.08em] text-ink/70">
                     <th className="px-2 py-2">Code</th>
                     <th className="px-2 py-2">Title</th>
                     <th className="px-2 py-2">Type</th>
@@ -576,7 +576,7 @@ export default function DrawsTab() {
                     <tr
                       key={draw.id}
                       className={
-                        index === draws.length - 1 ? "" : "border-b border-[#E4E4E7]/20"
+                        index === draws.length - 1 ? "" : "border-b border-[#D8DCEF]/20"
                       }
                     >
                       <td className="px-2 py-2.5 font-bold text-ink">{draw.draw_code}</td>
@@ -611,7 +611,7 @@ export default function DrawsTab() {
                           type="button"
                           disabled={draw.status !== "active" || settlingId === draw.id}
                           onClick={() => setDrawToSettle(draw)}
-                          className="cursor-pointer rounded-full border border-[#E4E4E7] bg-yellow px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.08em] text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] disabled:cursor-not-allowed disabled:opacity-50"
+                          className="cursor-pointer rounded-full border border-[#D8DCEF] bg-yellow px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.08em] text-ink shadow-[0_1px_3px_rgba(76,29,149,0.16)] disabled:cursor-not-allowed disabled:opacity-50"
                         >
                           {settlingId === draw.id ? "Settling..." : "Settle"}
                         </button>
@@ -628,7 +628,7 @@ export default function DrawsTab() {
                   type="button"
                   onClick={() => void loadDraws(true, searchTerm)}
                   disabled={isLoadingMore}
-                  className="cursor-pointer rounded-full border border-[#E4E4E7] bg-pink px-4 py-2 text-xs font-bold uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] disabled:cursor-not-allowed disabled:opacity-60"
+                  className="cursor-pointer rounded-full border border-[#D8DCEF] bg-pink px-4 py-2 text-xs font-bold uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(76,29,149,0.16)] disabled:cursor-not-allowed disabled:opacity-60"
                 >
                   {isLoadingMore ? "Loading more..." : "Show more"}
                 </button>
@@ -668,7 +668,7 @@ export default function DrawsTab() {
                 onClick={() => {
                   void handleSettleDraw(drawToSettle.id);
                 }}
-                className="cursor-pointer rounded-md bg-gradient-to-r from-[#0F766E] to-[#115E59] px-4 py-2 text-sm font-bold text-white"
+                className="cursor-pointer rounded-md bg-gradient-to-r from-[#6D28D9] to-[#4F46E5] px-4 py-2 text-sm font-bold text-white"
               >
                 Settle draw
               </button>
