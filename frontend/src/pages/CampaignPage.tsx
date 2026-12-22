@@ -457,7 +457,7 @@ function CampaignPage() {
                     type="button"
                     disabled={isExpired}
                     onClick={openTicketModal}
-                    className={`campaign-cta relative overflow-hidden flex w-full items-center justify-center rounded-[18px] border border-[#E4E4E7] px-3 py-3 font-display text-[1rem] uppercase tracking-[0.06em] transition-all duration-200 sm:rounded-[22px] sm:px-5 sm:py-4 sm:text-[1.5rem] ${
+                    className={`campaign-cta relative overflow-hidden flex w-full items-center justify-center rounded-[18px] border border-[#E4E4E7] px-3 py-3 font-display text-[1rem] tracking-tight transition-all duration-200 sm:rounded-[22px] sm:px-5 sm:py-4 sm:text-[1.5rem] ${
                       isExpired
                         ? "cursor-not-allowed bg-[#E4E4E7] text-ink/50 opacity-80"
                         : "glow-entry-button text-white"

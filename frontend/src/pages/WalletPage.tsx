@@ -274,7 +274,7 @@ function WalletPage() {
                 key={tab.key}
                 type="button"
                 onClick={() => setActiveTab(tab.key as WalletTab)}
-                className={`flex-1 rounded-[12px] border border-[#E4E4E7] px-4 py-3 text-center font-display text-base uppercase tracking-[0.08em] transition-all duration-150 ${
+                className={`flex-1 rounded-[12px] border border-[#E4E4E7] px-4 py-3 text-center font-display text-base tracking-tight transition-all duration-150 ${
                   activeTab === tab.key
                     ? "bg-[#0F766E] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)]"
                     : "bg-[#FAFAF9] text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)]"
@@ -356,7 +356,7 @@ function WalletPage() {
                           setSelectedAmount(amount);
                           setCustomAmount("");
                         }}
-                        className={`rounded-[16px] border p-3 text-center font-display text-[0.9rem] uppercase tracking-[-0.04em] transition-all duration-150 sm:rounded-[18px] sm:p-4 sm:text-[1.1rem] ${
+                        className={`rounded-[16px] border p-3 text-center font-display text-[0.9rem] tracking-tight transition-all duration-150 sm:rounded-[18px] sm:p-4 sm:text-[1.1rem] ${
                           isSelected
                             ? "border-[#0F766E] bg-[linear-gradient(180deg,#FFFFFF_0%,#FAFAF9_100%)] text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)]"
                             : "border-[#D4D4D8] bg-white text-ink/80 shadow-[0_1px_3px_rgba(24,24,27,0.08)] hover:border-[#0F766E]"
