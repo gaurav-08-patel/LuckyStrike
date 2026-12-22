@@ -275,7 +275,7 @@ function MyTicketsPage() {
             </>
           }
         />
-        <section className="mx-auto max-w-[1100px] px-6 py-16 text-center text-sm font-black uppercase tracking-[0.12em] text-ink/70">
+        <section className="mx-auto max-w-[1100px] px-6 py-16 text-center text-sm font-bold uppercase tracking-[0.12em] text-ink/70">
           Loading your tickets...
         </section>
       </main>
@@ -306,7 +306,7 @@ function MyTicketsPage() {
         <div className="mb-3 rounded-[22px] border border-[#E4E4E7] bg-[#F0FDF9] p-3 shadow-[0_8px_24px_rgba(24,24,27,0.08)] sm:mb-6 sm:p-6 sm:rounded-[28px]">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
             <div>
-              <p className="text-[0.62rem] font-black uppercase tracking-[0.14em] text-ink/60 sm:text-[0.7rem]">
+              <p className="text-[0.62rem] font-bold uppercase tracking-[0.14em] text-ink/60 sm:text-[0.7rem]">
                 Account
               </p>
               <h1 className="font-display text-[1.9rem] tracking-tight text-ink sm:text-4xl lg:text-5xl">
@@ -317,7 +317,7 @@ function MyTicketsPage() {
             <button
               type="button"
               onClick={() => navigate("/campaigns")}
-              className="inline-flex items-center justify-center rounded-full border border-[#E4E4E7] bg-[#0F766E] px-3 py-1.5 text-[0.62rem] font-black uppercase tracking-[0.12em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-transform hover:-translate-y-0.5 sm:px-4 sm:py-2 sm:text-[0.7rem]"
+              className="inline-flex items-center justify-center rounded-full border border-[#E4E4E7] bg-[#0F766E] px-3 py-1.5 text-[0.62rem] font-bold uppercase tracking-[0.12em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-transform hover:-translate-y-0.5 sm:px-4 sm:py-2 sm:text-[0.7rem]"
             >
               Browse draws
             </button>
@@ -333,7 +333,7 @@ function MyTicketsPage() {
                 key={option.key}
                 type="button"
                 onClick={() => setSelectedStatus(option.key)}
-                className={`rounded-full border px-2.5 py-1.5 text-[0.58rem] font-black uppercase tracking-[0.12em] transition-all sm:px-3 sm:py-2 sm:text-[0.68rem] ${
+                className={`rounded-full border px-2.5 py-1.5 text-[0.58rem] font-bold uppercase tracking-[0.12em] transition-all sm:px-3 sm:py-2 sm:text-[0.68rem] ${
                   isActive
                     ? "border-[#E4E4E7] bg-[#0F766E] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)]"
                     : "border-[#E4E4E7] bg-white text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)]"
@@ -346,7 +346,7 @@ function MyTicketsPage() {
         </div>
 
         {loading ? (
-          <div className="rounded-[22px] border border-[#E4E4E7] bg-[linear-gradient(135deg,#FFFFFF_0%,#F0FDF9_100%)] p-8 text-center font-black uppercase tracking-[0.12em] text-ink/60 shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
+          <div className="rounded-[22px] border border-[#E4E4E7] bg-[linear-gradient(135deg,#FFFFFF_0%,#F0FDF9_100%)] p-8 text-center font-bold uppercase tracking-[0.12em] text-ink/60 shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
             Loading your tickets...
           </div>
         ) : groupedTickets.length === 0 ? (
@@ -374,7 +374,7 @@ function MyTicketsPage() {
                       className="group flex-1 rounded-[14px] transition-colors focus:outline-none focus:ring-2 focus:ring-[#115E59]/40"
                     >
                       <div className="flex flex-col gap-1">
-                        <p className="text-[0.58rem] font-black uppercase tracking-[0.12em] text-ink/60 sm:text-[0.68rem]">
+                        <p className="text-[0.58rem] font-bold uppercase tracking-[0.12em] text-ink/60 sm:text-[0.68rem]">
                           Draw: {group.drawCode}
                         </p>
                         <h2 className="mt-1 font-display text-[1.2rem] tracking-tight text-ink underline-offset-4 transition-colors group-hover:text-red group-hover:underline sm:text-[1.6rem] lg:text-[2.1rem]">
@@ -385,19 +385,19 @@ function MyTicketsPage() {
 
                     <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
                       <span
-                        className={`inline-flex items-center rounded-full border px-2 py-0.5 text-[0.52rem] font-black uppercase tracking-[0.12em] sm:px-2.5 sm:py-1 sm:text-[0.62rem] ${getDrawStatusClasses(
+                        className={`inline-flex items-center rounded-full border px-2 py-0.5 text-[0.52rem] font-bold uppercase tracking-[0.12em] sm:px-2.5 sm:py-1 sm:text-[0.62rem] ${getDrawStatusClasses(
                           group.drawStatus,
                         )}`}
                       >
                         {group.drawStatus}
                       </span>
-                      <span className="rounded-full border border-[#E4E4E7] bg-white px-2 py-0.5 text-[0.52rem] font-black uppercase tracking-[0.12em] text-ink sm:px-2.5 sm:py-1 sm:text-[0.62rem]">
+                      <span className="rounded-full border border-[#E4E4E7] bg-white px-2 py-0.5 text-[0.52rem] font-bold uppercase tracking-[0.12em] text-ink sm:px-2.5 sm:py-1 sm:text-[0.62rem]">
                         {group.tickets.length} ticket
                         {group.tickets.length > 1 ? "s" : ""}
                       </span>
                       <Link
                         to={`/${routeId}`}
-                        className="inline-flex items-center justify-center rounded-full border border-[#E4E4E7] bg-[#0F766E] px-2 py-1 text-[0.52rem] font-black uppercase tracking-[0.12em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-transform hover:-translate-y-0.5 sm:px-2.5 sm:py-1.5 sm:text-[0.62rem]"
+                        className="inline-flex items-center justify-center rounded-full border border-[#E4E4E7] bg-[#0F766E] px-2 py-1 text-[0.52rem] font-bold uppercase tracking-[0.12em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-transform hover:-translate-y-0.5 sm:px-2.5 sm:py-1.5 sm:text-[0.62rem]"
                       >
                         View draw
                       </Link>
@@ -406,7 +406,7 @@ function MyTicketsPage() {
 
                   <div className="mb-3 grid gap-1.5 text-[0.7rem] text-ink/80 sm:mb-4 sm:grid-cols-3 sm:gap-2 sm:text-sm">
                     <div className="rounded-[10px] border-[1px] border-[#E4E4E7]/30 bg-white/80 p-2 sm:rounded-[12px] sm:p-2.5">
-                      <div className="text-[0.52rem] font-black uppercase tracking-[0.12em] text-ink/60 sm:text-[0.62rem]">
+                      <div className="text-[0.52rem] font-bold uppercase tracking-[0.12em] text-ink/60 sm:text-[0.62rem]">
                         Prize
                       </div>
                       <div className="mt-1 font-bold text-ink">
@@ -415,7 +415,7 @@ function MyTicketsPage() {
                     </div>
 
                     <div className="rounded-[10px] border-[1px] border-[#E4E4E7]/30 bg-white/80 p-2 sm:rounded-[12px] sm:p-2.5">
-                      <div className="text-[0.52rem] font-black uppercase tracking-[0.12em] text-ink/60 sm:text-[0.62rem]">
+                      <div className="text-[0.52rem] font-bold uppercase tracking-[0.12em] text-ink/60 sm:text-[0.62rem]">
                         Draw time
                       </div>
                       <div className="mt-1 font-bold text-ink">
@@ -424,7 +424,7 @@ function MyTicketsPage() {
                     </div>
 
                     <div className="rounded-[10px] border-[1px] border-[#E4E4E7]/30 bg-white/80 p-2 sm:rounded-[12px] sm:p-2.5">
-                      <div className="text-[0.52rem] font-black uppercase tracking-[0.12em] text-ink/60 sm:text-[0.62rem]">
+                      <div className="text-[0.52rem] font-bold uppercase tracking-[0.12em] text-ink/60 sm:text-[0.62rem]">
                         Closes
                       </div>
                       <div className="mt-1 font-bold text-ink">
@@ -444,7 +444,7 @@ function MyTicketsPage() {
                         >
                           <div className="relative z-10 flex items-start justify-between gap-2">
                             <div>
-                              <p className="text-[0.52rem] font-black uppercase tracking-[0.12em] text-ink/60 sm:text-[0.62rem]">
+                              <p className="text-[0.52rem] font-bold uppercase tracking-[0.12em] text-ink/60 sm:text-[0.62rem]">
                                 Ticket
                               </p>
                               <p className="mt-1 font-display text-lg tracking-tight text-ink sm:text-xl">
@@ -453,7 +453,7 @@ function MyTicketsPage() {
                             </div>
 
                             <span
-                              className={`inline-flex items-center rounded-full border px-1.5 py-0.5 text-[0.48rem] font-black uppercase tracking-[0.12em] sm:px-2 sm:py-1 sm:text-[0.56rem] ${getTicketStatusClasses(
+                              className={`inline-flex items-center rounded-full border px-1.5 py-0.5 text-[0.48rem] font-bold uppercase tracking-[0.12em] sm:px-2 sm:py-1 sm:text-[0.56rem] ${getTicketStatusClasses(
                                 ticket.ticketStatus,
                               )}`}
                             >

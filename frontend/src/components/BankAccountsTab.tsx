@@ -196,7 +196,7 @@ export default function BankAccountsTab() {
               <button
                 type="button"
                 onClick={resetForm}
-                className="rounded-md border border-teal-200 bg-teal-50 px-3 py-2 text-xs font-black uppercase tracking-[0.08em] text-teal-700"
+                className="rounded-md border border-teal-200 bg-teal-50 px-3 py-2 text-xs font-bold uppercase tracking-[0.08em] text-teal-700"
               >
                 Cancel
               </button>
@@ -210,7 +210,7 @@ export default function BankAccountsTab() {
           ) : null}
 
           <div className="grid gap-4 md:grid-cols-2">
-            <label className="space-y-2 text-xs font-black uppercase tracking-[0.08em] text-teal-600 md:col-span-2">
+            <label className="space-y-2 text-xs font-bold uppercase tracking-[0.08em] text-teal-600 md:col-span-2">
               <span>Account holder name</span>
               <input
                 value={form.accountHolderName}
@@ -220,7 +220,7 @@ export default function BankAccountsTab() {
               />
             </label>
 
-            <label className="space-y-2 text-xs font-black uppercase tracking-[0.08em] text-teal-600">
+            <label className="space-y-2 text-xs font-bold uppercase tracking-[0.08em] text-teal-600">
               <span>Bank name</span>
               <input
                 value={form.bankName}
@@ -230,7 +230,7 @@ export default function BankAccountsTab() {
               />
             </label>
 
-            <label className="space-y-2 text-xs font-black uppercase tracking-[0.08em] text-teal-600">
+            <label className="space-y-2 text-xs font-bold uppercase tracking-[0.08em] text-teal-600">
               <span>Branch name</span>
               <input
                 value={form.branchName}
@@ -240,7 +240,7 @@ export default function BankAccountsTab() {
               />
             </label>
 
-            <label className="space-y-2 text-xs font-black uppercase tracking-[0.08em] text-teal-600 md:col-span-2">
+            <label className="space-y-2 text-xs font-bold uppercase tracking-[0.08em] text-teal-600 md:col-span-2">
               <span>Account number</span>
               <input
                 value={form.accountNumber}
@@ -250,7 +250,7 @@ export default function BankAccountsTab() {
               />
             </label>
 
-            <label className="space-y-2 text-xs font-black uppercase tracking-[0.08em] text-teal-600">
+            <label className="space-y-2 text-xs font-bold uppercase tracking-[0.08em] text-teal-600">
               <span>IFSC code</span>
               <input
                 value={form.ifscCode}
@@ -260,7 +260,7 @@ export default function BankAccountsTab() {
               />
             </label>
 
-            <label className="space-y-2 text-xs font-black uppercase tracking-[0.08em] text-teal-600">
+            <label className="space-y-2 text-xs font-bold uppercase tracking-[0.08em] text-teal-600">
               <span>SWIFT code</span>
               <input
                 value={form.swiftCode}
@@ -270,7 +270,7 @@ export default function BankAccountsTab() {
               />
             </label>
 
-            <label className="space-y-2 text-xs font-black uppercase tracking-[0.08em] text-teal-600 md:col-span-2">
+            <label className="space-y-2 text-xs font-bold uppercase tracking-[0.08em] text-teal-600 md:col-span-2">
               <span>IBAN</span>
               <input
                 value={form.iban}
@@ -280,7 +280,7 @@ export default function BankAccountsTab() {
               />
             </label>
 
-            <label className="space-y-2 text-xs font-black uppercase tracking-[0.08em] text-teal-600 md:col-span-2">
+            <label className="space-y-2 text-xs font-bold uppercase tracking-[0.08em] text-teal-600 md:col-span-2">
               <span>Routing number</span>
               <input
                 value={form.routingNumber}
@@ -290,7 +290,7 @@ export default function BankAccountsTab() {
               />
             </label>
 
-            <label className="mt-1 flex items-center gap-3 text-xs font-black uppercase tracking-[0.08em] text-teal-600 md:col-span-2">
+            <label className="mt-1 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.08em] text-teal-600 md:col-span-2">
               <input
                 type="checkbox"
                 checked={form.isDefault}
@@ -306,7 +306,7 @@ export default function BankAccountsTab() {
               type="button"
               onClick={submitBankAccount}
               disabled={saving}
-              className="w-full rounded-[14px] border border-[#E4E4E7] bg-gradient-to-r from-[#0F766E] to-[#115E59] px-5 py-3 text-sm font-black uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-all duration-200 hover:translate-y-[-1px] hover:shadow-[0_1px_3px_rgba(24,24,27,0.08)] disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto"
+              className="w-full rounded-[14px] border border-[#E4E4E7] bg-gradient-to-r from-[#0F766E] to-[#115E59] px-5 py-3 text-sm font-bold uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-all duration-200 hover:translate-y-[-1px] hover:shadow-[0_1px_3px_rgba(24,24,27,0.08)] disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto"
             >
               {saving ? (editingId ? "Updating..." : "Saving...") : editingId ? "Update bank account" : "Save bank account"}
             </button>
@@ -337,13 +337,13 @@ export default function BankAccountsTab() {
                 >
                   <div className="flex items-start justify-between gap-3">
                     <div>
-                      <p className="font-black uppercase tracking-[0.08em] text-ink">
+                      <p className="font-bold uppercase tracking-[0.08em] text-ink">
                         {account.accountHolderName}
                       </p>
                       <p className="mt-1 text-sm text-ink/70">{account.bankName}</p>
                     </div>
                     {account.isDefault ? (
-                      <span className="rounded-full border border-[#0F766E] bg-white px-2 py-1 text-[10px] font-black uppercase tracking-[0.08em] text-[#0F766E]">
+                      <span className="rounded-full border border-[#0F766E] bg-white px-2 py-1 text-[10px] font-bold uppercase tracking-[0.08em] text-[#0F766E]">
                         Default
                       </span>
                     ) : null}
@@ -379,7 +379,7 @@ export default function BankAccountsTab() {
                     <button
                       type="button"
                       onClick={() => startEditing(account)}
-                      className="rounded-md border border-teal-200 bg-teal-50 px-3 py-2 text-xs font-black uppercase tracking-[0.08em] text-teal-700"
+                      className="rounded-md border border-teal-200 bg-teal-50 px-3 py-2 text-xs font-bold uppercase tracking-[0.08em] text-teal-700"
                     >
                       Edit
                     </button>
@@ -421,7 +421,7 @@ export default function BankAccountsTab() {
                             setError(err?.message || "Unable to set default bank account.");
                           }
                         }}
-                        className="rounded-md bg-gradient-to-r from-[#0F766E] to-[#115E59] px-3 py-2 text-xs font-black uppercase tracking-[0.08em] text-white shadow-sm"
+                        className="rounded-md bg-gradient-to-r from-[#0F766E] to-[#115E59] px-3 py-2 text-xs font-bold uppercase tracking-[0.08em] text-white shadow-sm"
                       >
                         Set default
                       </button>

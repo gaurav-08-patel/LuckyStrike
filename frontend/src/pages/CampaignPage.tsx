@@ -309,11 +309,11 @@ function CampaignPage() {
             <div className="relative grid gap-0 lg:grid-cols-[1.08fr_0.92fr]">
               <div className="p-4 sm:p-5 lg:p-6">
                 <div className="mb-3 flex items-center justify-between gap-3">
-                  <span className="rounded-full border border-[#E4E4E7] bg-white px-2.5 py-1 text-[0.58rem] font-black uppercase tracking-[0.12em] text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] sm:text-[0.68rem]">
+                  <span className="rounded-full border border-[#E4E4E7] bg-white px-2.5 py-1 text-[0.58rem] font-bold uppercase tracking-[0.12em] text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] sm:text-[0.68rem]">
                     Draw spotlight
                   </span>
                   <span
-                    className={`inline-flex items-center rounded-full border border-[#E4E4E7] px-2.5 py-1 text-[0.58rem] font-black uppercase tracking-[0.12em] shadow-[0_1px_3px_rgba(24,24,27,0.08)] sm:text-[0.68rem] ${productTone}`}
+                    className={`inline-flex items-center rounded-full border border-[#E4E4E7] px-2.5 py-1 text-[0.58rem] font-bold uppercase tracking-[0.12em] shadow-[0_1px_3px_rgba(24,24,27,0.08)] sm:text-[0.68rem] ${productTone}`}
                   >
                     {isExpired
                       ? "Closed"
@@ -328,7 +328,7 @@ function CampaignPage() {
                 <div className="relative overflow-hidden rounded-[26px] border border-[#E4E4E7] bg-[#FAFAF9] p-2 shadow-[0_1px_3px_rgba(24,24,27,0.08)] sm:rounded-[30px] sm:p-3">
                   <div className="absolute left-4 top-4 z-10 flex items-center gap-2">
                     {campaign.entriesMultiplier ? (
-                      <span className="border border-[#E4E4E7] bg-yellow px-2 py-1 text-[0.62rem] font-black uppercase tracking-[0.12em] text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
+                      <span className="border border-[#E4E4E7] bg-yellow px-2 py-1 text-[0.62rem] font-bold uppercase tracking-[0.12em] text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
                         {campaign.entriesMultiplier}
                       </span>
                     ) : null}
@@ -343,7 +343,7 @@ function CampaignPage() {
 
                 <div className="mt-4 grid gap-2 sm:grid-cols-3">
                   <div className="campaign-stat-card rounded-[14px] border border-[#E4E4E7] p-2.5 shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
-                    <p className="text-[0.55rem] font-black uppercase tracking-[0.11em] text-ink/60">
+                    <p className="text-[0.55rem] font-bold uppercase tracking-[0.11em] text-ink/60">
                       Price
                     </p>
                     <p className="mt-2 font-display text-xl tracking-tight text-ink">
@@ -352,7 +352,7 @@ function CampaignPage() {
                     </p>
                   </div>
                   <div className="campaign-stat-card rounded-[14px] border border-[#E4E4E7] p-2.5 shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
-                    <p className="text-[0.55rem] font-black uppercase tracking-[0.11em] text-ink/60">
+                    <p className="text-[0.55rem] font-bold uppercase tracking-[0.11em] text-ink/60">
                       Type
                     </p>
                     <p className="mt-2 font-display text-xl tracking-tight text-ink">
@@ -360,7 +360,7 @@ function CampaignPage() {
                     </p>
                   </div>
                   <div className="campaign-stat-card rounded-[14px] border border-[#E4E4E7] p-2.5 shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
-                    <p className="text-[0.55rem] font-black uppercase tracking-[0.11em] text-ink/60">
+                    <p className="text-[0.55rem] font-bold uppercase tracking-[0.11em] text-ink/60">
                       Draw
                     </p>
                     <p className="mt-2 font-display text-xl tracking-tight text-ink">
@@ -371,7 +371,7 @@ function CampaignPage() {
               </div>
 
               <div className="p-4 sm:p-6 lg:p-7">
-                <div className="campaign-stage-badge inline-flex rounded-full border border-[#E4E4E7] px-3 py-1 text-[0.62rem] font-black uppercase tracking-[0.12em] text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
+                <div className="campaign-stage-badge inline-flex rounded-full border border-[#E4E4E7] px-3 py-1 text-[0.62rem] font-bold uppercase tracking-[0.12em] text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
                   Lucky Strike draw
                 </div>
 
@@ -379,7 +379,7 @@ function CampaignPage() {
                   {formatPrize(campaign)}
                 </h1>
 
-                <p className="mt-2 text-[0.68rem] font-black uppercase tracking-[0.14em] text-ink/65 sm:text-[0.8rem]">
+                <p className="mt-2 text-[0.68rem] font-bold uppercase tracking-[0.14em] text-ink/65 sm:text-[0.8rem]">
                   {campaign.title}
                 </p>
 
@@ -391,7 +391,7 @@ function CampaignPage() {
 
                 <div className="mt-5 grid gap-3 sm:grid-cols-2">
                   <div className="campaign-stat-card rounded-[18px] border border-[#E4E4E7] p-3 shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
-                    <p className="text-[0.62rem] font-black uppercase tracking-[0.12em] text-ink/60">
+                    <p className="text-[0.62rem] font-bold uppercase tracking-[0.12em] text-ink/60">
                       Time left
                     </p>
                     <p className="mt-2 font-display text-[1.5rem] leading-none tracking-tight text-ink sm:text-[1.8rem]">
@@ -400,7 +400,7 @@ function CampaignPage() {
                   </div>
 
                   <div className="campaign-stat-card rounded-[18px] border border-[#E4E4E7] p-3 shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
-                    <p className="text-[0.62rem] font-black uppercase tracking-[0.12em] text-ink/60">
+                    <p className="text-[0.62rem] font-bold uppercase tracking-[0.12em] text-ink/60">
                       Available
                     </p>
                     <p className="mt-2 font-display text-[1.3rem] leading-none tracking-tight text-ink sm:text-[1.6rem]">
@@ -412,17 +412,17 @@ function CampaignPage() {
                 </div>
 
                 <div className="mt-5 rounded-[18px] border border-[#E4E4E7] bg-white p-4 shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
-                  <div className="flex items-center justify-between gap-3 text-[0.7rem] font-black uppercase tracking-[0.12em] text-ink/70 sm:text-[0.8rem]">
+                  <div className="flex items-center justify-between gap-3 text-[0.7rem] font-bold uppercase tracking-[0.12em] text-ink/70 sm:text-[0.8rem]">
                     <span>Draw date</span>
                     <span>{formatDrawDateTime(campaign.drawDate)}</span>
                   </div>
-                  <div className="mt-3 flex items-center justify-between gap-3 text-[0.7rem] font-black uppercase tracking-[0.12em] text-ink/70 sm:text-[0.8rem]">
+                  <div className="mt-3 flex items-center justify-between gap-3 text-[0.7rem] font-bold uppercase tracking-[0.12em] text-ink/70 sm:text-[0.8rem]">
                     <span>Sold</span>
                     <span>
                       {soldTicketsCount} / {totalTicketsAvailable}
                     </span>
                   </div>
-                  <div className="mt-3 flex items-center justify-between gap-3 text-[0.7rem] font-black uppercase tracking-[0.12em] text-ink/70 sm:text-[0.8rem]">
+                  <div className="mt-3 flex items-center justify-between gap-3 text-[0.7rem] font-bold uppercase tracking-[0.12em] text-ink/70 sm:text-[0.8rem]">
                     <span>Code</span>
                     <span className="break-all">
                       {campaign.draw_code || campaign.id}
@@ -505,7 +505,7 @@ function CampaignPage() {
                 <button
                   type="button"
                   onClick={resetTicketModal}
-                  className="flex h-9 w-9 items-center justify-center rounded-full border border-[#E4E4E7] bg-[#FAFAF9] text-xl font-black text-ink"
+                  className="flex h-9 w-9 items-center justify-center rounded-full border border-[#E4E4E7] bg-[#FAFAF9] text-xl font-bold text-ink"
                   aria-label="Close ticket modal"
                 >
                   ×
@@ -515,7 +515,7 @@ function CampaignPage() {
               {ticketStage === "quantity" ? (
                 <div className="space-y-4">
                   <div className="rounded-[16px] border border-[#E4E4E7] bg-[#FAFAF9] p-4">
-                    <div className="mb-2 flex items-center justify-between text-[0.7rem] font-black uppercase tracking-[0.1em] text-ink/70">
+                    <div className="mb-2 flex items-center justify-between text-[0.7rem] font-bold uppercase tracking-[0.1em] text-ink/70">
                       <span>Ticket price</span>
                       <span>
                         {campaign.currency}{" "}
@@ -533,7 +533,7 @@ function CampaignPage() {
                             Math.max(1, current - 1),
                           )
                         }
-                        className="campaign-number-btn flex h-10 w-10 items-center justify-center rounded-full border border-[#E4E4E7] text-2xl font-black text-ink"
+                        className="campaign-number-btn flex h-10 w-10 items-center justify-center rounded-full border border-[#E4E4E7] text-2xl font-bold text-ink"
                       >
                         −
                       </button>
@@ -542,7 +542,7 @@ function CampaignPage() {
                         <div className="font-display text-[2rem] leading-none text-ink">
                           {ticketQuantity}
                         </div>
-                        <div className="text-[0.68rem] font-black uppercase tracking-[0.1em] text-ink/60">
+                        <div className="text-[0.68rem] font-bold uppercase tracking-[0.1em] text-ink/60">
                           Tickets
                         </div>
                       </div>
@@ -552,7 +552,7 @@ function CampaignPage() {
                         onClick={() =>
                           setTicketQuantity((current) => current + 1)
                         }
-                        className="campaign-number-btn flex h-10 w-10 items-center justify-center rounded-full border border-[#E4E4E7] text-2xl font-black text-ink"
+                        className="campaign-number-btn flex h-10 w-10 items-center justify-center rounded-full border border-[#E4E4E7] text-2xl font-bold text-ink"
                       >
                         +
                       </button>
@@ -594,7 +594,7 @@ function CampaignPage() {
                 <div className="space-y-4">
                   <div className="rounded-[16px] border border-[#E4E4E7] bg-[#FAFAF9] p-4 text-sm font-bold text-ink">
                     You are about to pay for{" "}
-                    <span className="font-black">{ticketQuantity}</span> ticket
+                    <span className="font-bold">{ticketQuantity}</span> ticket
                     {ticketQuantity > 1 ? "s" : ""} using your wallet.
                   </div>
 
@@ -612,7 +612,7 @@ function CampaignPage() {
                         )}
                       </span>
                     </div>
-                    <div className="mt-2 flex items-center justify-between text-base font-black text-ink">
+                    <div className="mt-2 flex items-center justify-between text-base font-bold text-ink">
                       <span>Total</span>
                       <span>
                         {campaign.currency}{" "}

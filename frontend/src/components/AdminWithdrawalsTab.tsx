@@ -305,7 +305,7 @@ export default function AdminWithdrawalsTab() {
             type="button"
             onClick={() => void updateRequestStatus(request.id, "approve")}
             disabled={isUpdating}
-            className="rounded-full border border-[#E4E4E7] bg-[#F0FDF9] px-3 py-1.5 text-[9px] font-black uppercase tracking-[0.08em] text-[#15803D] shadow-[0_1px_3px_rgba(24,24,27,0.08)] disabled:cursor-not-allowed disabled:opacity-60"
+            className="rounded-full border border-[#E4E4E7] bg-[#F0FDF9] px-3 py-1.5 text-[9px] font-bold uppercase tracking-[0.08em] text-[#15803D] shadow-[0_1px_3px_rgba(24,24,27,0.08)] disabled:cursor-not-allowed disabled:opacity-60"
           >
             Approve
           </button>
@@ -316,7 +316,7 @@ export default function AdminWithdrawalsTab() {
             type="button"
             onClick={() => void updateRequestStatus(request.id, "pay")}
             disabled={isUpdating}
-            className="rounded-full border border-[#E4E4E7] bg-[#FAFAF9] px-3 py-1.5 text-[9px] font-black uppercase tracking-[0.08em] text-[#0F766E] shadow-[0_1px_3px_rgba(24,24,27,0.08)] disabled:cursor-not-allowed disabled:opacity-60"
+            className="rounded-full border border-[#E4E4E7] bg-[#FAFAF9] px-3 py-1.5 text-[9px] font-bold uppercase tracking-[0.08em] text-[#0F766E] shadow-[0_1px_3px_rgba(24,24,27,0.08)] disabled:cursor-not-allowed disabled:opacity-60"
           >
             Mark paid
           </button>
@@ -326,7 +326,7 @@ export default function AdminWithdrawalsTab() {
           type="button"
           onClick={() => handleRejectClick(request)}
           disabled={isUpdating || !rejectionReasonDraft.trim()}
-          className="rounded-full border border-[#E4E4E7] bg-[#F0FDF9] px-3 py-1.5 text-[9px] font-black uppercase tracking-[0.08em] text-[#DC2626] shadow-[0_1px_3px_rgba(24,24,27,0.08)] disabled:cursor-not-allowed disabled:opacity-60"
+          className="rounded-full border border-[#E4E4E7] bg-[#F0FDF9] px-3 py-1.5 text-[9px] font-bold uppercase tracking-[0.08em] text-[#DC2626] shadow-[0_1px_3px_rgba(24,24,27,0.08)] disabled:cursor-not-allowed disabled:opacity-60"
         >
           Reject
         </button>
@@ -339,21 +339,21 @@ export default function AdminWithdrawalsTab() {
       <div className="rounded-lg border border-[#FAFAF9] bg-gradient-to-br from-[#FAFAF9] to-[#FFFFFF] p-6 shadow-md">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div className="min-w-0">
-            <p className="text-[8px] font-black uppercase tracking-[0.14em] text-teal-600 sm:text-[10px]">
+            <p className="text-[8px] font-bold uppercase tracking-[0.14em] text-teal-600 sm:text-[10px]">
               Admin tools
             </p>
             <h2 className="mt-1 font-display text-[1.8rem] leading-none tracking-tight text-teal-600 sm:text-[2.5rem]">
               Withdrawal requests
             </h2>
           </div>
-          <span className="rounded-full border border-teal-200 bg-teal-50 px-2.5 py-1 text-[8px] font-black uppercase tracking-[0.08em] text-teal-700 sm:text-[10px]">
+          <span className="rounded-full border border-teal-200 bg-teal-50 px-2.5 py-1 text-[8px] font-bold uppercase tracking-[0.08em] text-teal-700 sm:text-[10px]">
             {requests.length} shown / {total} total
           </span>
         </div>
 
         <div className="mt-4 grid gap-3 md:grid-cols-[1fr_1.5fr]">
           <label className="block w-full rounded-md border border-teal-200 bg-white p-3 shadow-sm">
-            <span className="mb-2 flex items-center gap-2 text-[8px] font-black uppercase tracking-[0.08em] text-teal-600 sm:text-[10px]">
+            <span className="mb-2 flex items-center gap-2 text-[8px] font-bold uppercase tracking-[0.08em] text-teal-600 sm:text-[10px]">
               <span className="text-sm sm:text-base">▾</span>
               Status filter
             </span>
@@ -371,7 +371,7 @@ export default function AdminWithdrawalsTab() {
           </label>
 
           <label className="block w-full rounded-md border border-teal-200 bg-white p-3 shadow-sm">
-            <span className="mb-2 flex items-center gap-2 text-[8px] font-black uppercase tracking-[0.08em] text-teal-600 sm:text-[10px]">
+            <span className="mb-2 flex items-center gap-2 text-[8px] font-bold uppercase tracking-[0.08em] text-teal-600 sm:text-[10px]">
               <span className="text-sm sm:text-base">⌕</span>
               Search withdrawal
             </span>
@@ -435,7 +435,7 @@ export default function AdminWithdrawalsTab() {
                         </div>
                       </td>
                       <td className="px-2 py-2.5 text-ink break-words">
-                        <div className="font-black">₹{Number(request.amount).toFixed(2)}</div>
+                        <div className="font-bold">₹{Number(request.amount).toFixed(2)}</div>
                         <div className="text-[9px] text-ink/60 sm:text-[11px]">{request.currency}</div>
                       </td>
                       <td className="px-2 py-2.5 text-ink/80 break-words">
@@ -456,7 +456,7 @@ export default function AdminWithdrawalsTab() {
                         <button
                           type="button"
                           onClick={() => void openRequestDetails(request)}
-                          className="cursor-pointer rounded-full border border-[#E4E4E7] bg-yellow px-2 py-1 text-[8px] font-black uppercase tracking-[0.08em] text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] sm:text-[10px]"
+                          className="cursor-pointer rounded-full border border-[#E4E4E7] bg-yellow px-2 py-1 text-[8px] font-bold uppercase tracking-[0.08em] text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] sm:text-[10px]"
                         >
                           View
                         </button>
@@ -473,7 +473,7 @@ export default function AdminWithdrawalsTab() {
                   type="button"
                   onClick={() => void loadRequests(page + 1, true)}
                   disabled={isLoadingMore}
-                  className="cursor-pointer rounded-full border border-[#E4E4E7] bg-pink px-4 py-2 text-[10px] font-black uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] disabled:cursor-not-allowed disabled:opacity-60 sm:text-xs"
+                  className="cursor-pointer rounded-full border border-[#E4E4E7] bg-pink px-4 py-2 text-[10px] font-bold uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] disabled:cursor-not-allowed disabled:opacity-60 sm:text-xs"
                 >
                   {isLoadingMore ? "Loading more..." : "Show more"}
                 </button>
@@ -497,7 +497,7 @@ export default function AdminWithdrawalsTab() {
             <div className="border-b border-[#FAFAF9] bg-[#FAFAF9] px-4 py-4 sm:px-6">
               <div className="flex items-start justify-between gap-3">
                 <div>
-                  <p className="text-[0.68rem] font-black uppercase tracking-[0.18em] text-teal-600/70">
+                  <p className="text-[0.68rem] font-bold uppercase tracking-[0.18em] text-teal-600/70">
                     Withdrawal request
                   </p>
                   <h3 className="mt-2 font-display text-[1.7rem] leading-none tracking-tight text-teal-600 sm:text-[2rem]">
@@ -511,7 +511,7 @@ export default function AdminWithdrawalsTab() {
                 <button
                   type="button"
                   onClick={() => setSelectedRequest(null)}
-                  className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-teal-200 bg-white text-lg font-black text-teal-700 shadow-sm transition hover:-translate-y-0.5"
+                  className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-teal-200 bg-white text-lg font-bold text-teal-700 shadow-sm transition hover:-translate-y-0.5"
                 >
                   ×
                 </button>
@@ -522,7 +522,7 @@ export default function AdminWithdrawalsTab() {
               <div className="rounded-[18px] border border-[#FAFAF9] bg-white p-4 shadow-[0_10px_22px_rgba(15,118,110,0.06)] sm:p-5">
                 <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#FAFAF9] pb-3">
                   <div>
-                    <p className="text-[0.62rem] font-black uppercase tracking-[0.16em] text-ink/55">
+                    <p className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-ink/55">
                       Amount
                     </p>
                     <p className="mt-1 font-display text-[1.2rem] leading-none tracking-tight text-ink sm:text-[1.5rem]">
@@ -531,7 +531,7 @@ export default function AdminWithdrawalsTab() {
                   </div>
 
                   <span
-                    className={`inline-flex rounded-full border border-[#E4E4E7] px-2.5 py-1 text-[9px] font-black uppercase tracking-[0.08em] sm:text-[10px] ${statusClassMap[selectedRequest.status] ?? "bg-paper text-ink"}`}
+                    className={`inline-flex rounded-full border border-[#E4E4E7] px-2.5 py-1 text-[9px] font-bold uppercase tracking-[0.08em] sm:text-[10px] ${statusClassMap[selectedRequest.status] ?? "bg-paper text-ink"}`}
                   >
                     {selectedRequest.status.replace("_", " ")}
                   </span>
@@ -539,7 +539,7 @@ export default function AdminWithdrawalsTab() {
 
                 <div className="mt-4 grid gap-3 text-[11px] sm:grid-cols-2 sm:text-xs">
                   <div className="rounded-md border border-[#FAFAF9] bg-[#FFFFFF] p-3">
-                    <p className="text-[0.62rem] font-black uppercase tracking-[0.16em] text-ink/55">
+                    <p className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-ink/55">
                       User
                     </p>
                     <p className="mt-2 font-semibold text-ink">{formatName(selectedRequest.user)}</p>
@@ -548,7 +548,7 @@ export default function AdminWithdrawalsTab() {
                   </div>
 
                   <div className="rounded-md border border-[#F0FDF9] bg-[#F0FDF9] p-3">
-                    <p className="text-[0.62rem] font-black uppercase tracking-[0.16em] text-ink/55">
+                    <p className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-ink/55">
                      Bank details
                     </p>
                     <p className="mt-2 font-semibold text-ink">
@@ -564,38 +564,38 @@ export default function AdminWithdrawalsTab() {
                 </div>
 
                 <div className="mt-4 rounded-[16px] border border-[#FAFAF9] bg-[#FFFFFF] p-3 text-[11px] text-ink/75 sm:text-xs">
-                  <p className="font-black uppercase tracking-[0.12em] text-teal-600">Full bank account details</p>
+                  <p className="font-bold uppercase tracking-[0.12em] text-teal-600">Full bank account details</p>
                   <div className="mt-3 grid gap-3 sm:grid-cols-2">
                    <div>
-                     <p className="font-black uppercase tracking-[0.1em] text-ink/55">Account holder</p>
+                     <p className="font-bold uppercase tracking-[0.1em] text-ink/55">Account holder</p>
                      <p className="mt-1">{selectedRequest.bankAccount.accountHolderName || "-"}</p>
                    </div>
                    <div>
-                     <p className="font-black uppercase tracking-[0.1em] text-ink/55">Bank name</p>
+                     <p className="font-bold uppercase tracking-[0.1em] text-ink/55">Bank name</p>
                      <p className="mt-1">{selectedRequest.bankAccount.bankName || "-"}</p>
                    </div>
                    <div>
-                     <p className="font-black uppercase tracking-[0.1em] text-ink/55">Account number</p>
+                     <p className="font-bold uppercase tracking-[0.1em] text-ink/55">Account number</p>
                      <p className="mt-1">{selectedRequest.bankAccount.accountNumber || "-"}</p>
                    </div>
                    <div>
-                     <p className="font-black uppercase tracking-[0.1em] text-ink/55">Branch</p>
+                     <p className="font-bold uppercase tracking-[0.1em] text-ink/55">Branch</p>
                      <p className="mt-1">{selectedRequest.bankAccount.branchName || "-"}</p>
                    </div>
                    <div>
-                     <p className="font-black uppercase tracking-[0.1em] text-ink/55">IFSC code</p>
+                     <p className="font-bold uppercase tracking-[0.1em] text-ink/55">IFSC code</p>
                      <p className="mt-1">{selectedRequest.bankAccount.ifscCode || "-"}</p>
                    </div>
                    <div>
-                     <p className="font-black uppercase tracking-[0.1em] text-ink/55">SWIFT code</p>
+                     <p className="font-bold uppercase tracking-[0.1em] text-ink/55">SWIFT code</p>
                      <p className="mt-1">{selectedRequest.bankAccount.swiftCode || "-"}</p>
                    </div>
                    <div>
-                     <p className="font-black uppercase tracking-[0.1em] text-ink/55">IBAN</p>
+                     <p className="font-bold uppercase tracking-[0.1em] text-ink/55">IBAN</p>
                      <p className="mt-1">{selectedRequest.bankAccount.iban || "-"}</p>
                    </div>
                    <div>
-                     <p className="font-black uppercase tracking-[0.1em] text-ink/55">Routing number</p>
+                     <p className="font-bold uppercase tracking-[0.1em] text-ink/55">Routing number</p>
                      <p className="mt-1">{selectedRequest.bankAccount.routingNumber || "-"}</p>
                    </div>
                   </div>
@@ -603,7 +603,7 @@ export default function AdminWithdrawalsTab() {
 
                 <div className="mt-4 space-y-3 text-[11px] text-ink/75 sm:text-xs">
                   <div className="rounded-[14px] border border-[#FAFAF9] bg-[#FFFFFF] p-3">
-                    <p className="font-black uppercase tracking-[0.12em] text-teal-600">Request note</p>
+                    <p className="font-bold uppercase tracking-[0.12em] text-teal-600">Request note</p>
                     <p className="mt-2 whitespace-pre-wrap">
                       {selectedRequest.requestNote || "No request note was added."}
                     </p>
@@ -611,21 +611,21 @@ export default function AdminWithdrawalsTab() {
 
                   {selectedRequest.rejectionReason ? (
                     <div className="rounded-xl border border-red-200 bg-red-50 p-3 text-red-700">
-                      <p className="font-black uppercase tracking-[0.12em]">Rejection reason</p>
+                      <p className="font-bold uppercase tracking-[0.12em]">Rejection reason</p>
                       <p className="mt-2 whitespace-pre-wrap">{selectedRequest.rejectionReason}</p>
                     </div>
                   ) : null}
 
                   {selectedRequest.paymentReference ? (
                     <div className="rounded-xl border border-teal-200 bg-teal-50 p-3 text-teal-700">
-                      <p className="font-black uppercase tracking-[0.12em]">Payment reference</p>
+                      <p className="font-bold uppercase tracking-[0.12em]">Payment reference</p>
                       <p className="mt-2">{selectedRequest.paymentReference}</p>
                     </div>
                   ) : null}
                 </div>
 
                 <div className="mt-4 rounded-[16px] border border-[#FAFAF9] bg-[#FFFFFF] p-3">
-                  <p className="font-black uppercase tracking-[0.12em] text-teal-600">Audit trail</p>
+                  <p className="font-bold uppercase tracking-[0.12em] text-teal-600">Audit trail</p>
                   {selectedRequestAuditLogs.length === 0 ? (
                     <p className="mt-2 text-[11px] text-ink/60 sm:text-xs">
                       No audit activity recorded for this request yet.
@@ -638,7 +638,7 @@ export default function AdminWithdrawalsTab() {
                           className="rounded-xl border border-[#FAFAF9] bg-white p-2.5 text-[11px] text-ink/75 sm:text-xs"
                         >
                           <div className="flex flex-wrap items-center justify-between gap-2">
-                            <span className="font-black uppercase tracking-[0.08em] text-teal-600">
+                            <span className="font-bold uppercase tracking-[0.08em] text-teal-600">
                               {log.action || "activity"}
                             </span>
                             <span className="text-[10px] text-ink/60">
@@ -660,7 +660,7 @@ export default function AdminWithdrawalsTab() {
 
                 {selectedRequest.status !== "paid" && selectedRequest.status !== "rejected" && selectedRequest.status !== "cancelled" ? (
                   <div className="mt-4 rounded-[16px] border border-[#FAFAF9] bg-[#FFFFFF] p-3">
-                    <label className="block text-[0.62rem] font-black uppercase tracking-[0.16em] text-ink/60">
+                    <label className="block text-[0.62rem] font-bold uppercase tracking-[0.16em] text-ink/60">
                       Rejection reason
                     </label>
                     <textarea

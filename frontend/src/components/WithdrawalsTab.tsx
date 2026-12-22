@@ -246,7 +246,7 @@ export default function WithdrawalsTab() {
             </div>
           ) : (
             <div className="space-y-4">
-              <label className="block space-y-2 text-[10px] font-black uppercase tracking-[0.08em] text-teal-600 sm:text-xs">
+              <label className="block space-y-2 text-[10px] font-bold uppercase tracking-[0.08em] text-teal-600 sm:text-xs">
                 <span>Bank account</span>
                 <select
                   value={form.bankAccountId}
@@ -270,7 +270,7 @@ export default function WithdrawalsTab() {
 
               {selectedBankAccount ? (
                 <div className="rounded-[18px] border border-[#FAFAF9] bg-[#FFFFFF] p-3 text-sm text-ink/70">
-                  <div className="font-black uppercase tracking-[0.06em] text-teal-600">
+                  <div className="font-bold uppercase tracking-[0.06em] text-teal-600">
                     {selectedBankAccount.accountHolderName}
                   </div>
                   <div>{selectedBankAccount.bankName}</div>
@@ -278,7 +278,7 @@ export default function WithdrawalsTab() {
                 </div>
               ) : null}
 
-              <label className="block space-y-2 text-[10px] font-black uppercase tracking-[0.08em] text-teal-600 sm:text-xs">
+              <label className="block space-y-2 text-[10px] font-bold uppercase tracking-[0.08em] text-teal-600 sm:text-xs">
                 <span>Amount</span>
                 <input
                   type="number"
@@ -296,7 +296,7 @@ export default function WithdrawalsTab() {
                 />
               </label>
 
-              <label className="block space-y-2 text-[10px] font-black uppercase tracking-[0.08em] text-teal-600 sm:text-xs">
+              <label className="block space-y-2 text-[10px] font-bold uppercase tracking-[0.08em] text-teal-600 sm:text-xs">
                 <span>Note (optional)</span>
                 <textarea
                   value={form.note}
@@ -316,7 +316,7 @@ export default function WithdrawalsTab() {
                 type="button"
                 onClick={handleSubmit}
                 disabled={submitting || bankAccounts.length === 0}
-                className="w-full rounded-[12px] bg-gradient-to-r from-[#0F766E] to-[#115E59] px-4 py-3 text-sm font-black uppercase tracking-[0.08em] text-white shadow-sm disabled:cursor-not-allowed disabled:opacity-60"
+                className="w-full rounded-[12px] bg-gradient-to-r from-[#0F766E] to-[#115E59] px-4 py-3 text-sm font-bold uppercase tracking-[0.08em] text-white shadow-sm disabled:cursor-not-allowed disabled:opacity-60"
               >
                 {submitting ? "Submitting..." : "Submit withdrawal request"}
               </button>
@@ -332,7 +332,7 @@ export default function WithdrawalsTab() {
             <button
               type="button"
               onClick={loadData}
-              className="rounded-md border border-teal-200 bg-teal-50 px-3 py-2 text-[10px] font-black uppercase tracking-[0.08em] text-teal-700 sm:text-xs"
+              className="rounded-md border border-teal-200 bg-teal-50 px-3 py-2 text-[10px] font-bold uppercase tracking-[0.08em] text-teal-700 sm:text-xs"
             >
               Refresh
             </button>
@@ -353,16 +353,16 @@ export default function WithdrawalsTab() {
                   {requests.map((request) => (
                     <div key={request.id} className="p-3 text-sm text-ink/80">
                       <div className="mb-2 flex items-center justify-between gap-2">
-                        <div className="font-black text-ink">#{request.id}</div>
+                        <div className="font-bold text-ink">#{request.id}</div>
                         <span
-                          className={`inline-flex rounded-full px-2.5 py-1 text-[10px] font-black uppercase tracking-[0.08em] ${getStatusClasses(request.status)}`}
+                          className={`inline-flex rounded-full px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.08em] ${getStatusClasses(request.status)}`}
                         >
                           {request.status}
                         </span>
                       </div>
 
                       <div className="space-y-1">
-                        <div className="font-black text-ink">
+                        <div className="font-bold text-ink">
                           ₹{Number(request.amount).toFixed(2)}
                         </div>
                         <div className="text-xs text-ink/60">
@@ -381,7 +381,7 @@ export default function WithdrawalsTab() {
                       {request.status?.toLowerCase() === "rejected" &&
                       (request.rejectionReason || request.adminNote) ? (
                         <div className="mt-2 rounded-md border border-red-100 bg-red-50 p-2 text-[11px] text-red-700">
-                          <span className="font-black uppercase tracking-[0.06em]">
+                          <span className="font-bold uppercase tracking-[0.06em]">
                             Reason:
                           </span>{" "}
                           {request.rejectionReason || request.adminNote}
@@ -403,16 +403,16 @@ export default function WithdrawalsTab() {
                 <table className="min-w-full divide-y divide-[#FAFAF9] text-left text-sm">
                   <thead className="bg-[#FAFAF9] text-teal-700">
                     <tr>
-                      <th className="px-3 py-3 font-black uppercase tracking-[0.08em]">
+                      <th className="px-3 py-3 font-bold uppercase tracking-[0.08em]">
                         ID
                       </th>
-                      <th className="px-3 py-3 font-black uppercase tracking-[0.08em]">
+                      <th className="px-3 py-3 font-bold uppercase tracking-[0.08em]">
                         Amount
                       </th>
-                      <th className="px-3 py-3 font-black uppercase tracking-[0.08em]">
+                      <th className="px-3 py-3 font-bold uppercase tracking-[0.08em]">
                         Bank
                       </th>
-                      <th className="px-3 py-3 font-black uppercase tracking-[0.08em]">
+                      <th className="px-3 py-3 font-bold uppercase tracking-[0.08em]">
                         Status
                       </th>
                     </tr>
@@ -424,7 +424,7 @@ export default function WithdrawalsTab() {
                           #{request.id}
                         </td>
                         <td className="px-3 py-3 text-ink">
-                          <div className="font-black">
+                          <div className="font-bold">
                             ₹{Number(request.amount).toFixed(2)}
                           </div>
                           <div className="text-xs text-ink/60">
@@ -443,14 +443,14 @@ export default function WithdrawalsTab() {
                         </td>
                         <td className="px-3 py-3">
                           <span
-                            className={`inline-flex rounded-full px-2.5 py-1 text-[10px] font-black uppercase tracking-[0.08em] ${getStatusClasses(request.status)}`}
+                            className={`inline-flex rounded-full px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.08em] ${getStatusClasses(request.status)}`}
                           >
                             {request.status}
                           </span>
                           {request.status?.toLowerCase() === "rejected" &&
                           (request.rejectionReason || request.adminNote) ? (
                             <div className="mt-2 max-w-[240px] rounded-md border border-red-100 bg-red-50 p-2 text-[11px] text-red-700">
-                              <span className="font-black uppercase tracking-[0.06em]">
+                              <span className="font-bold uppercase tracking-[0.06em]">
                                 Reason:
                               </span>{" "}
                               {request.rejectionReason || request.adminNote}
@@ -474,7 +474,7 @@ export default function WithdrawalsTab() {
                     type="button"
                     onClick={() => void fetchRequests(requests.length, true)}
                     disabled={loadingMore}
-                    className="rounded-full border border-teal-200 bg-teal-50 px-4 py-2 text-[10px] font-black uppercase tracking-[0.08em] text-teal-700 transition hover:bg-teal-100 disabled:cursor-not-allowed disabled:opacity-60 sm:text-xs"
+                    className="rounded-full border border-teal-200 bg-teal-50 px-4 py-2 text-[10px] font-bold uppercase tracking-[0.08em] text-teal-700 transition hover:bg-teal-100 disabled:cursor-not-allowed disabled:opacity-60 sm:text-xs"
                   >
                     {loadingMore ? "Loading..." : "Show more"}
                   </button>

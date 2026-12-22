@@ -360,7 +360,7 @@ export default function DrawsTab() {
       <div className="rounded-[28px] border border-[#E4E4E7] bg-[radial-gradient(circle_at_top_left,#FAFAF9_0%,#FAFAF9_35%,#FFFFFF_100%)] p-4 shadow-[0_8px_24px_rgba(24,24,27,0.08)] sm:p-6">
         <div className="flex flex-col gap-4 rounded-[22px] border border-[#E4E4E7] bg-[linear-gradient(135deg,#FAFAF9_0%,#FAFAF9_100%)] p-4 shadow-[0_1px_3px_rgba(24,24,27,0.08)] sm:flex-row sm:items-end sm:justify-between sm:p-5">
           <div className="max-w-xl">
-            <p className="text-[10px] font-black uppercase tracking-[0.16em] text-pink">Admin tools</p>
+            <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-pink">Admin tools</p>
             <h2 className="mt-2 font-display text-[2.1rem] leading-none tracking-tight text-ink sm:text-[2.7rem]">
               Draws
             </h2>
@@ -368,7 +368,7 @@ export default function DrawsTab() {
               Create new raffles and settle active draws when the time is complete.
             </p>
           </div>
-          <div className="rounded-full border border-[#E4E4E7] bg-[#FFFFFF] px-3 py-2 text-[10px] font-black uppercase tracking-[0.12em] text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
+          <div className="rounded-full border border-[#E4E4E7] bg-[#FFFFFF] px-3 py-2 text-[10px] font-bold uppercase tracking-[0.12em] text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
             Live setup
           </div>
         </div>
@@ -378,7 +378,7 @@ export default function DrawsTab() {
           className="mt-5 rounded-[24px] border border-[#E4E4E7] bg-[#FFFFFF] p-4 shadow-[0_8px_24px_rgba(24,24,27,0.08)] sm:p-5"
         >
           <div className="mb-5">
-            <p className="text-[10px] font-black uppercase tracking-[0.12em] text-pink">Create new draw</p>
+            <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-pink">Create new draw</p>
             <h3 className="mt-2 font-display text-[1.8rem] leading-none tracking-tight text-ink">
               Draw details
             </h3>
@@ -500,7 +500,7 @@ export default function DrawsTab() {
             <button
               type="submit"
               disabled={creating}
-              className="cursor-pointer rounded-full border border-[#E4E4E7] bg-gradient-to-r from-[#0F766E] via-[#0F766E] to-[#115E59] px-5 py-2.5 text-sm font-black uppercase tracking-[0.12em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_1px_3px_rgba(24,24,27,0.08)] disabled:cursor-not-allowed disabled:opacity-60"
+              className="cursor-pointer rounded-full border border-[#E4E4E7] bg-gradient-to-r from-[#0F766E] via-[#0F766E] to-[#115E59] px-5 py-2.5 text-sm font-bold uppercase tracking-[0.12em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_1px_3px_rgba(24,24,27,0.08)] disabled:cursor-not-allowed disabled:opacity-60"
             >
               {creating ? "Creating..." : "Create draw"}
             </button>
@@ -525,14 +525,14 @@ export default function DrawsTab() {
           <h3 className="font-display text-[1.6rem] leading-none text-ink">
             All draws
           </h3>
-          <span className="rounded-full border border-[#E4E4E7] bg-yellow px-2.5 py-1 text-[10px] font-black uppercase tracking-[0.08em] text-ink">
+          <span className="rounded-full border border-[#E4E4E7] bg-yellow px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.08em] text-ink">
             {draws.length} shown / {totalDraws} total
           </span>
         </div>
 
         <div className="mb-4">
           <label className="block rounded-[18px] border border-pink bg-[#FAFAF9] p-3 shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
-            <span className="mb-2 flex items-center gap-2 text-[10px] font-black uppercase tracking-[0.08em] text-pink">
+            <span className="mb-2 flex items-center gap-2 text-[10px] font-bold uppercase tracking-[0.08em] text-pink">
               <span className="text-base">⌕</span>
               Search draws
             </span>
@@ -611,7 +611,7 @@ export default function DrawsTab() {
                           type="button"
                           disabled={draw.status !== "active" || settlingId === draw.id}
                           onClick={() => setDrawToSettle(draw)}
-                          className="cursor-pointer rounded-full border border-[#E4E4E7] bg-yellow px-2.5 py-1 text-[10px] font-black uppercase tracking-[0.08em] text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] disabled:cursor-not-allowed disabled:opacity-50"
+                          className="cursor-pointer rounded-full border border-[#E4E4E7] bg-yellow px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.08em] text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] disabled:cursor-not-allowed disabled:opacity-50"
                         >
                           {settlingId === draw.id ? "Settling..." : "Settle"}
                         </button>
@@ -628,7 +628,7 @@ export default function DrawsTab() {
                   type="button"
                   onClick={() => void loadDraws(true, searchTerm)}
                   disabled={isLoadingMore}
-                  className="cursor-pointer rounded-full border border-[#E4E4E7] bg-pink px-4 py-2 text-xs font-black uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] disabled:cursor-not-allowed disabled:opacity-60"
+                  className="cursor-pointer rounded-full border border-[#E4E4E7] bg-pink px-4 py-2 text-xs font-bold uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] disabled:cursor-not-allowed disabled:opacity-60"
                 >
                   {isLoadingMore ? "Loading more..." : "Show more"}
                 </button>
@@ -649,7 +649,7 @@ export default function DrawsTab() {
             className="w-[92%] max-w-md rounded-xl bg-white p-5 shadow-[0_12px_30px_rgba(24,24,27,0.25)] transform transition-all duration-300 ease-out opacity-100 translate-y-0 scale-100"
             onClick={(event) => event.stopPropagation()}
           >
-            <h3 className="mb-3 text-lg font-black text-ink">Confirm draw settlement</h3>
+            <h3 className="mb-3 text-lg font-bold text-ink">Confirm draw settlement</h3>
             <p className="mb-5 text-sm text-ink/80">
               Are you sure you want to settle <span className="font-bold">{drawToSettle.title}</span>? This action finalizes the draw and cannot be undone accidentally.
             </p>
@@ -668,7 +668,7 @@ export default function DrawsTab() {
                 onClick={() => {
                   void handleSettleDraw(drawToSettle.id);
                 }}
-                className="cursor-pointer rounded-md bg-gradient-to-r from-[#0F766E] to-[#115E59] px-4 py-2 text-sm font-black text-white"
+                className="cursor-pointer rounded-md bg-gradient-to-r from-[#0F766E] to-[#115E59] px-4 py-2 text-sm font-bold text-white"
               >
                 Settle draw
               </button>

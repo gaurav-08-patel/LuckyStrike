@@ -140,21 +140,21 @@ export default function UsersTab() {
       <div className="rounded-[18px] border border-[#E4E4E7] bg-[#FAFAF9] p-3 shadow-[0_1px_3px_rgba(24,24,27,0.08)] sm:rounded-[24px] sm:p-5 sm:shadow-[0_8px_24px_rgba(24,24,27,0.08)]">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <p className="text-[8px] font-black uppercase tracking-[0.12em] text-pink sm:text-[10px]">
+            <p className="text-[8px] font-bold uppercase tracking-[0.12em] text-pink sm:text-[10px]">
               Admin tools
             </p>
             <h2 className="mt-1 font-display text-[1.5rem] leading-none tracking-tight text-ink sm:text-[2rem]">
               Users
             </h2>
           </div>
-          <span className="self-start rounded-full border border-[#E4E4E7] bg-yellow px-2 py-1 text-[8px] font-black uppercase tracking-[0.08em] text-ink sm:px-2.5 sm:py-1 sm:text-[10px]">
+          <span className="self-start rounded-full border border-[#E4E4E7] bg-yellow px-2 py-1 text-[8px] font-bold uppercase tracking-[0.08em] text-ink sm:px-2.5 sm:py-1 sm:text-[10px]">
             {users.length} shown / {totalUsers} total
           </span>
         </div>
 
         <div className="mt-4 grid gap-3 sm:mt-5 md:grid-cols-[1.5fr_0.8fr_0.8fr]">
           <label className="block rounded-[14px] border border-pink bg-[#FAFAF9] p-2.5 shadow-[0_1px_3px_rgba(24,24,27,0.08)] sm:rounded-[18px] sm:p-3">
-            <span className="mb-2 flex items-center gap-2 text-[8px] font-black uppercase tracking-[0.08em] text-pink sm:text-[10px]">
+            <span className="mb-2 flex items-center gap-2 text-[8px] font-bold uppercase tracking-[0.08em] text-pink sm:text-[10px]">
               <span className="text-sm sm:text-base">⌕</span>
               Search users
             </span>
@@ -168,7 +168,7 @@ export default function UsersTab() {
           </label>
 
           <label className="rounded-[12px] border border-[#E4E4E7] bg-[#FFFFFF] p-2 shadow-[0_1px_3px_rgba(24,24,27,0.08)] sm:rounded-[14px] sm:p-2.5">
-            <span className="mb-2 block text-[8px] font-black uppercase tracking-[0.08em] text-ink/70 sm:text-[10px]">
+            <span className="mb-2 block text-[8px] font-bold uppercase tracking-[0.08em] text-ink/70 sm:text-[10px]">
               Role
             </span>
             <select
@@ -183,7 +183,7 @@ export default function UsersTab() {
           </label>
 
           <label className="rounded-[12px] border border-[#E4E4E7] bg-[#FFFFFF] p-2 shadow-[0_1px_3px_rgba(24,24,27,0.08)] sm:rounded-[14px] sm:p-2.5">
-            <span className="mb-2 block text-[8px] font-black uppercase tracking-[0.08em] text-ink/70 sm:text-[10px]">
+            <span className="mb-2 block text-[8px] font-bold uppercase tracking-[0.08em] text-ink/70 sm:text-[10px]">
               Verification
             </span>
             <select
@@ -271,7 +271,7 @@ export default function UsersTab() {
                   type="button"
                   onClick={() => void loadUsers(true)}
                   disabled={isLoadingMore}
-                  className="cursor-pointer rounded-full border border-[#E4E4E7] bg-pink px-3 py-1.5 text-[10px] font-black uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] disabled:cursor-not-allowed disabled:opacity-60 sm:px-4 sm:py-2 sm:text-xs"
+                  className="cursor-pointer rounded-full border border-[#E4E4E7] bg-pink px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] disabled:cursor-not-allowed disabled:opacity-60 sm:px-4 sm:py-2 sm:text-xs"
                 >
                   {isLoadingMore ? "Loading more..." : "Show more"}
                 </button>

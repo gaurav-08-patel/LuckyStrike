@@ -169,7 +169,7 @@ function AuthModal({ isOpen, onClose, redirectAfterLogin }: AuthModalProps) {
           type="button"
           onClick={onClose}
           aria-label="Close authentication modal"
-          className="absolute -right-2 -top-2 z-20 flex h-11 w-11 items-center justify-center rounded-full border border-[#E4E4E7] bg-[#FAFAF9] text-2xl font-black leading-none text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-transform duration-150 hover:-translate-y-0.5 sm:-right-3 sm:-top-3"
+          className="absolute -right-2 -top-2 z-20 flex h-11 w-11 items-center justify-center rounded-full border border-[#E4E4E7] bg-[#FAFAF9] text-2xl font-bold leading-none text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-transform duration-150 hover:-translate-y-0.5 sm:-right-3 sm:-top-3"
         >
           ×
         </button>
@@ -242,7 +242,7 @@ function AuthModal({ isOpen, onClose, redirectAfterLogin }: AuthModalProps) {
               <p className="text-center text-[0.95rem] font-bold text-ink sm:text-[1.3rem]">
                 Enter the 8 digit OTP sent to
               </p>
-              <p className="mt-2 break-all text-center text-[1.5rem] font-black leading-none text-[#0F766E] sm:text-[2.6rem]">
+              <p className="mt-2 break-all text-center text-[1.5rem] font-bold leading-none text-[#0F766E] sm:text-[2.6rem]">
                 +{fullPhone.replace(/\D/g, "")}
               </p>
 
@@ -251,7 +251,7 @@ function AuthModal({ isOpen, onClose, redirectAfterLogin }: AuthModalProps) {
                   <p className="text-sm font-bold text-ink">
                     DEV OTP (preview)
                   </p>
-                  <p className="mt-1 text-2xl font-black tracking-[0.18em] text-ink">
+                  <p className="mt-1 text-2xl font-bold tracking-[0.18em] text-ink">
                     {previewOtp}
                   </p>
                 </div>
@@ -264,7 +264,7 @@ function AuthModal({ isOpen, onClose, redirectAfterLogin }: AuthModalProps) {
                 }
                 maxLength={6}
                 placeholder="Enter OTP"
-                className="mt-5 h-[56px] w-full rounded-[16px] border border-[#E4E4E7] bg-[#FAFAF9] px-4 text-center text-xl font-black tracking-[0.2em] text-ink outline-none placeholder:text-ink/40 sm:h-[62px] sm:text-2xl sm:tracking-[0.25em]"
+                className="mt-5 h-[56px] w-full rounded-[16px] border border-[#E4E4E7] bg-[#FAFAF9] px-4 text-center text-xl font-bold tracking-[0.2em] text-ink outline-none placeholder:text-ink/40 sm:h-[62px] sm:text-2xl sm:tracking-[0.25em]"
               />
 
               {error ? (
@@ -289,13 +289,13 @@ function AuthModal({ isOpen, onClose, redirectAfterLogin }: AuthModalProps) {
                 {resendCountdown > 0 ? (
                   <>
                     Resend OTP in{" "}
-                    <span className="font-black">
+                    <span className="font-bold">
                       00:{String(resendCountdown).padStart(2, "0")}
                     </span>{" "}
                     seconds
                   </>
                 ) : (
-                  <span className="font-black">Resend OTP</span>
+                  <span className="font-bold">Resend OTP</span>
                 )}
               </button>
             </div>

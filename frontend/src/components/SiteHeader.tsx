@@ -197,18 +197,18 @@ function SiteHeader({ brand, actionLabel }: SiteHeaderProps) {
                     className="h-8 w-8 shrink-0 rounded-full border border-white/80 bg-[#FAFAF9] object-cover shadow-[0_0_0_2px_rgba(24,24,27,0.9)] sm:h-9 sm:w-9"
                   />
                 ) : (
-                  <span className="flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-full border border-white/80 bg-[#18181B] text-[0.65rem] font-black uppercase text-white shadow-[0_0_0_2px_rgba(24,24,27,0.9)] sm:h-9 sm:w-9 sm:text-xs">
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-full border border-white/80 bg-[#18181B] text-[0.65rem] font-bold uppercase text-white shadow-[0_0_0_2px_rgba(24,24,27,0.9)] sm:h-9 sm:w-9 sm:text-xs">
                     {accountInitial}
                   </span>
                 )}
-                <span className="min-w-0 flex-1 truncate text-[0.7rem] font-black uppercase text-ink sm:text-base">
+                <span className="min-w-0 flex-1 truncate text-[0.7rem] font-bold uppercase text-ink sm:text-base">
                   {accountLabel}
                 </span>
               </button>
             ) : (
               <button
                 type="button"
-                className="group relative inline-flex items-center justify-center overflow-hidden rounded-full border border-[#E4E4E7] bg-[#0F766E] px-3 py-2 text-[0.68rem] font-black uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_8px_24px_rgba(24,24,27,0.08)] active:translate-y-0 active:shadow-[0_1px_3px_rgba(24,24,27,0.08)] sm:px-5 sm:py-2.5 sm:text-sm sm:tracking-[0.12em]"
+                className="group relative inline-flex items-center justify-center overflow-hidden rounded-full border border-[#E4E4E7] bg-[#0F766E] px-3 py-2 text-[0.68rem] font-bold uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_8px_24px_rgba(24,24,27,0.08)] active:translate-y-0 active:shadow-[0_1px_3px_rgba(24,24,27,0.08)] sm:px-5 sm:py-2.5 sm:text-sm sm:tracking-[0.12em]"
                 onClick={() => openAuthModal()}
               >
                 <span className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(24,24,27,0.5),_transparent_35%)]" />

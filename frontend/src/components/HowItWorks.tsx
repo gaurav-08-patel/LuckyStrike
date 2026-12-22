@@ -117,16 +117,16 @@ function HowItWorks() {
                     <div className="flex min-h-[170px] flex-col justify-between gap-5 p-5 sm:p-6">
                       <div className="flex items-center justify-between gap-3">
                         <div
-                          className={`inline-flex rounded-full border border-[#E4E4E7] ${step.chip} px-3 py-1.5 text-[0.68rem] font-black uppercase tracking-[0.12em] text-white`}
+                          className={`inline-flex rounded-full border border-[#E4E4E7] ${step.chip} px-3 py-1.5 text-[0.68rem] font-bold uppercase tracking-[0.12em] text-white`}
                         >
                           {step.title}
                         </div>
-                        <div className="flex h-11 w-11 items-center justify-center rounded-full border border-[#E4E4E7] bg-[#FAFAF9] text-sm font-black text-ink">
+                        <div className="flex h-11 w-11 items-center justify-center rounded-full border border-[#E4E4E7] bg-[#FAFAF9] text-sm font-bold text-ink">
                           {step.number}
                         </div>
                       </div>
 
-                      <p className="max-w-[18rem] text-[1.05rem] font-black leading-[1.2] text-white sm:text-[1.18rem]">
+                      <p className="max-w-[18rem] text-[1.05rem] font-bold leading-[1.2] text-white sm:text-[1.18rem]">
                         {step.description}
                       </p>
                     </div>

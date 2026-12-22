@@ -212,21 +212,21 @@ export default function AdminSupportTab() {
       <div className="rounded-[24px] border border-[#E4E4E7] bg-[#FAFAF9] p-4 shadow-[0_8px_24px_rgba(24,24,27,0.08)] sm:p-5">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <p className="text-[8px] font-black uppercase tracking-[0.12em] text-pink sm:text-[10px]">
+            <p className="text-[8px] font-bold uppercase tracking-[0.12em] text-pink sm:text-[10px]">
               Admin tools
             </p>
             <h2 className="mt-1 font-display text-[1.6rem] leading-none tracking-tight text-ink sm:text-[2rem]">
               Support requests
             </h2>
           </div>
-          <span className="rounded-full border border-[#E4E4E7] bg-yellow px-2.5 py-1 text-[8px] font-black uppercase tracking-[0.08em] text-ink sm:text-[10px]">
+          <span className="rounded-full border border-[#E4E4E7] bg-yellow px-2.5 py-1 text-[8px] font-bold uppercase tracking-[0.08em] text-ink sm:text-[10px]">
             {requests.length} shown / {total} total
           </span>
         </div>
 
         <div className="mt-4 grid gap-3 md:grid-cols-[1.5fr_0.8fr]">
           <label className="block rounded-[16px] border border-pink bg-[#FAFAF9] p-3 shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
-            <span className="mb-2 flex items-center gap-2 text-[8px] font-black uppercase tracking-[0.08em] text-pink sm:text-[10px]">
+            <span className="mb-2 flex items-center gap-2 text-[8px] font-bold uppercase tracking-[0.08em] text-pink sm:text-[10px]">
               <span className="text-sm sm:text-base">⌕</span>
               Search requests
             </span>
@@ -239,7 +239,7 @@ export default function AdminSupportTab() {
           </label>
 
           <label className="rounded-[14px] border border-[#E4E4E7] bg-[#FFFFFF] p-2.5 shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
-            <span className="mb-2 block text-[8px] font-black uppercase tracking-[0.08em] text-ink/70 sm:text-[10px]">
+            <span className="mb-2 block text-[8px] font-bold uppercase tracking-[0.08em] text-ink/70 sm:text-[10px]">
               Status filter
             </span>
             <select
@@ -316,7 +316,7 @@ export default function AdminSupportTab() {
                         <button
                           type="button"
                           onClick={() => setSelectedRequest(request)}
-                          className="cursor-pointer rounded-full border border-[#E4E4E7] bg-yellow px-2 py-1 text-[8px] font-black uppercase tracking-[0.08em] text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] sm:text-[10px]"
+                          className="cursor-pointer rounded-full border border-[#E4E4E7] bg-yellow px-2 py-1 text-[8px] font-bold uppercase tracking-[0.08em] text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] sm:text-[10px]"
                         >
                           View
                         </button>
@@ -333,7 +333,7 @@ export default function AdminSupportTab() {
                   type="button"
                   onClick={() => void loadRequests(page + 1, true)}
                   disabled={isLoadingMore}
-                  className="cursor-pointer rounded-full border border-[#E4E4E7] bg-pink px-4 py-2 text-[10px] font-black uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] disabled:cursor-not-allowed disabled:opacity-60 sm:text-xs"
+                  className="cursor-pointer rounded-full border border-[#E4E4E7] bg-pink px-4 py-2 text-[10px] font-bold uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] disabled:cursor-not-allowed disabled:opacity-60 sm:text-xs"
                 >
                   {isLoadingMore ? "Loading more..." : "Show more"}
                 </button>
@@ -357,7 +357,7 @@ export default function AdminSupportTab() {
             <div className="border-b border-[#F0FDF9] bg-[#FAFAF9] px-4 py-4 sm:px-6">
               <div className="flex items-start justify-between gap-3">
                 <div>
-                  <p className="text-[0.68rem] font-black uppercase tracking-[0.18em] text-teal-600/70">
+                  <p className="text-[0.68rem] font-bold uppercase tracking-[0.18em] text-teal-600/70">
                     Support request
                   </p>
                   <h3 className="mt-2 font-display text-[1.7rem] leading-none tracking-tight text-ink sm:text-[2rem]">
@@ -371,7 +371,7 @@ export default function AdminSupportTab() {
                 <button
                   type="button"
                   onClick={() => setSelectedRequest(null)}
-                  className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-[#F0FDF9] bg-white text-lg font-black text-ink shadow-sm transition hover:-translate-y-0.5"
+                  className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-[#F0FDF9] bg-white text-lg font-bold text-ink shadow-sm transition hover:-translate-y-0.5"
                 >
                   ×
                 </button>
@@ -382,7 +382,7 @@ export default function AdminSupportTab() {
               <div className="rounded-2xl border border-[#F0FDF9] bg-white/90 p-4 shadow-sm sm:p-5">
                 <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#F0FDF9] pb-3">
                   <div>
-                    <p className="text-[0.62rem] font-black uppercase tracking-[0.16em] text-ink/55">
+                    <p className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-ink/55">
                       Subject
                     </p>
                     <p className="mt-1 font-display text-[1.2rem] leading-none tracking-tight text-ink sm:text-[1.5rem]">
@@ -391,7 +391,7 @@ export default function AdminSupportTab() {
                   </div>
 
                   <span
-                    className={`inline-flex rounded-full border border-[#E4E4E7] px-2.5 py-1 text-[9px] font-black uppercase tracking-[0.08em] sm:text-[10px] ${statusClassMap[selectedRequest.status] ?? "bg-paper text-ink"}`}
+                    className={`inline-flex rounded-full border border-[#E4E4E7] px-2.5 py-1 text-[9px] font-bold uppercase tracking-[0.08em] sm:text-[10px] ${statusClassMap[selectedRequest.status] ?? "bg-paper text-ink"}`}
                   >
                     {selectedRequest.status.replace("_", " ")}
                   </span>
@@ -399,7 +399,7 @@ export default function AdminSupportTab() {
 
                 <div className="mt-4 grid gap-3 text-[11px] sm:grid-cols-2 sm:text-xs">
                   <div className="rounded-xl border border-[#F0FDF9] bg-[#FFFFFF] p-3">
-                    <p className="text-[0.62rem] font-black uppercase tracking-[0.16em] text-ink/55">
+                    <p className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-ink/55">
                       User
                     </p>
                     <p className="mt-2 font-semibold text-ink">{formatName(selectedRequest.user)}</p>
@@ -408,7 +408,7 @@ export default function AdminSupportTab() {
                   </div>
 
                   <div className="rounded-xl border border-[#F0FDF9] bg-[#FAFAF9] p-3">
-                    <p className="text-[0.62rem] font-black uppercase tracking-[0.16em] text-ink/55">
+                    <p className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-ink/55">
                       Issue
                     </p>
                     <p className="mt-2 font-semibold text-ink">{selectedRequest.issueType}</p>
@@ -419,7 +419,7 @@ export default function AdminSupportTab() {
                 </div>
 
                 <div className="mt-4 rounded-xl border border-[#F0FDF9] bg-[#FFFFFF] p-3">
-                  <p className="text-[0.62rem] font-black uppercase tracking-[0.16em] text-ink/55">
+                  <p className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-ink/55">
                     Request message
                   </p>
                   <div className="mt-2 max-h-56 overflow-y-auto rounded-xl border border-[#F0FDF9] bg-white p-3">
@@ -431,7 +431,7 @@ export default function AdminSupportTab() {
 
                 <div className="mt-4 rounded-xl border border-[#F0FDF9] bg-[#FAFAF9] p-3">
                   <label className="block">
-                    <span className="mb-2 block text-[0.62rem] font-black uppercase tracking-[0.16em] text-ink/55">
+                    <span className="mb-2 block text-[0.62rem] font-bold uppercase tracking-[0.16em] text-ink/55">
                       Change status
                     </span>
                     <select
@@ -451,7 +451,7 @@ export default function AdminSupportTab() {
                     type="button"
                     onClick={() => void updateStatus()}
                     disabled={isUpdating}
-                    className="mt-3 cursor-pointer rounded-md bg-gradient-to-r from-[#0F766E] to-[#115E59] px-4 py-2 text-[0.7rem] font-black uppercase tracking-[0.12em] text-white shadow-sm transition-all duration-200 hover:translate-y-[-1px] hover:shadow-md disabled:cursor-not-allowed disabled:opacity-60"
+                    className="mt-3 cursor-pointer rounded-md bg-gradient-to-r from-[#0F766E] to-[#115E59] px-4 py-2 text-[0.7rem] font-bold uppercase tracking-[0.12em] text-white shadow-sm transition-all duration-200 hover:translate-y-[-1px] hover:shadow-md disabled:cursor-not-allowed disabled:opacity-60"
                   >
                     {isUpdating ? "Updating..." : "Save status"}
                   </button>

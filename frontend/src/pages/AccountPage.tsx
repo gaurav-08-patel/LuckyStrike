@@ -76,7 +76,7 @@ function AccountPage({ role }: AccountPageProps) {
           key={item.key}
           type="button"
           onClick={() => navigate(item.link)}
-          className={`flex w-full items-center justify-between rounded-[14px] border px-3 py-3 text-left text-sm font-black uppercase tracking-[0.08em] transition-all ${
+          className={`flex w-full items-center justify-between rounded-[14px] border px-3 py-3 text-left text-sm font-bold uppercase tracking-[0.08em] transition-all ${
             currentTab === item.key
               ? "border-[#E4E4E7] bg-[#0F766E] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)]"
               : "border-[#E4E4E7] bg-white text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)]"

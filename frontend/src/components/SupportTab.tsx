@@ -113,7 +113,7 @@ export default function SupportTab() {
     <div className="rounded-2xl border border-[#FAFAF9] bg-gradient-to-br from-[#FFFFFF] to-[#FFFFFF] p-5 shadow-sm sm:p-6">
       <div className="mb-6 flex flex-col gap-3 border-b border-[#F0FDF9] pb-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <p className="text-[0.68rem] font-black uppercase tracking-[0.18em] text-teal-600/70">
+          <p className="text-[0.68rem] font-bold uppercase tracking-[0.18em] text-teal-600/70">
             Help center
           </p>
           <h2 className="mt-2 font-display text-[2rem] leading-none tracking-tight text-ink sm:text-[2.5rem]">
@@ -121,7 +121,7 @@ export default function SupportTab() {
           </h2>
         </div>
 
-        <div className="rounded-full border border-[#F0FDF9] bg-[#F0FDF9] px-3 py-1.5 text-[0.62rem] font-black uppercase tracking-[0.16em] text-ink/80">
+        <div className="rounded-full border border-[#F0FDF9] bg-[#F0FDF9] px-3 py-1.5 text-[0.62rem] font-bold uppercase tracking-[0.16em] text-ink/80">
           Priority support
         </div>
       </div>
@@ -149,7 +149,7 @@ export default function SupportTab() {
                     <span className="text-base font-medium leading-6 text-ink sm:text-lg">
                       {faq.question}
                     </span>
-                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[#F0FDF9] bg-white text-lg font-black text-teal-600 transition-transform duration-300">
+                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[#F0FDF9] bg-white text-lg font-bold text-teal-600 transition-transform duration-300">
                       <span className={isOpen ? "rotate-45" : "rotate-0"}>
                         +
                       </span>
@@ -184,7 +184,7 @@ export default function SupportTab() {
               {contactCards.map((card) => {
                 const content = (
                   <>
-                    <p className="text-[0.62rem] font-black uppercase tracking-[0.16em] text-ink/55">
+                    <p className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-ink/55">
                       {card.label}
                     </p>
                     <p className="mt-1 text-sm font-semibold text-ink">
@@ -251,7 +251,7 @@ export default function SupportTab() {
         <form onSubmit={handleSubmit} className="space-y-4">
           <div className="grid gap-4 md:grid-cols-2">
             <label className="block">
-              <span className="mb-2 block text-[0.7rem] font-black uppercase tracking-[0.15em] text-ink/60">
+              <span className="mb-2 block text-[0.7rem] font-bold uppercase tracking-[0.15em] text-ink/60">
                 Issue type
               </span>
               <select
@@ -269,7 +269,7 @@ export default function SupportTab() {
             </label>
 
             <label className="block">
-              <span className="mb-2 block text-[0.7rem] font-black uppercase tracking-[0.15em] text-ink/60">
+              <span className="mb-2 block text-[0.7rem] font-bold uppercase tracking-[0.15em] text-ink/60">
                 Subject
               </span>
               <input
@@ -283,7 +283,7 @@ export default function SupportTab() {
           </div>
 
           <label className="block">
-            <span className="mb-2 block text-[0.7rem] font-black uppercase tracking-[0.15em] text-ink/60">
+            <span className="mb-2 block text-[0.7rem] font-bold uppercase tracking-[0.15em] text-ink/60">
               Message
             </span>
             <textarea
@@ -303,7 +303,7 @@ export default function SupportTab() {
             <button
               type="submit"
               disabled={isSubmitting || !subject.trim() || !message.trim()}
-              className="rounded-xl bg-gradient-to-r from-[#0F766E] to-[#115E59] px-5 py-2.5 text-sm font-black uppercase tracking-[0.08em] text-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md disabled:cursor-not-allowed disabled:opacity-60"
+              className="rounded-xl bg-gradient-to-r from-[#0F766E] to-[#115E59] px-5 py-2.5 text-sm font-bold uppercase tracking-[0.08em] text-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md disabled:cursor-not-allowed disabled:opacity-60"
             >
               {isSubmitting ? "Sending..." : "Send support request"}
             </button>

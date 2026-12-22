@@ -121,7 +121,7 @@ function WinnersCarousel() {
         <div className="mt-8 flex justify-center">
           <button
             type="button"
-            className="inline-flex items-center justify-center rounded-full border border-[#E4E4E7] bg-[#FAFAF9] px-8 py-4 text-[1.05rem] font-black uppercase tracking-[0.06em] text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-transform duration-150 hover:-translate-y-0.5"
+            className="inline-flex items-center justify-center rounded-full border border-[#E4E4E7] bg-[#FAFAF9] px-8 py-4 text-[1.05rem] font-bold uppercase tracking-[0.06em] text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-transform duration-150 hover:-translate-y-0.5"
             onClick={() => {
               navigate("/winners");
             }}
@@ -149,7 +149,7 @@ function WinnersCarousel() {
           aria-label="Previous winners"
           onClick={moveLeft}
           disabled={activeIndex === 0}
-          className="absolute left-0 top-1/2 z-20 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full border border-[#E4E4E7] bg-white text-2xl font-black text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-opacity duration-150 disabled:cursor-not-allowed disabled:opacity-50"
+          className="absolute left-0 top-1/2 z-20 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full border border-[#E4E4E7] bg-white text-2xl font-bold text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-opacity duration-150 disabled:cursor-not-allowed disabled:opacity-50"
         >
           ‹
         </button>
@@ -187,7 +187,7 @@ function WinnersCarousel() {
           aria-label="Next winners"
           onClick={moveRight}
           disabled={activeIndex >= maxIndex}
-          className="absolute right-0 top-1/2 z-20 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full border border-[#E4E4E7] bg-white text-2xl font-black text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-opacity duration-150 disabled:cursor-not-allowed disabled:opacity-50"
+          className="absolute right-0 top-1/2 z-20 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full border border-[#E4E4E7] bg-white text-2xl font-bold text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-opacity duration-150 disabled:cursor-not-allowed disabled:opacity-50"
         >
           ›
         </button>
@@ -196,7 +196,7 @@ function WinnersCarousel() {
       <div className="mt-8 flex justify-center">
         <button
           type="button"
-          className="inline-flex items-center justify-center rounded-full border border-[#E4E4E7] bg-[#FAFAF9] px-8 py-4 text-[1.05rem] font-black uppercase tracking-[0.06em] text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-transform duration-150 hover:-translate-y-0.5"
+          className="inline-flex items-center justify-center rounded-full border border-[#E4E4E7] bg-[#FAFAF9] px-8 py-4 text-[1.05rem] font-bold uppercase tracking-[0.06em] text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-transform duration-150 hover:-translate-y-0.5"
           onClick={() => {
             navigate("/winners");
           }}

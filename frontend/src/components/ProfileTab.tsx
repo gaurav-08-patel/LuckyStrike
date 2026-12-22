@@ -196,7 +196,7 @@ export default function ProfileTab() {
           <button
             type="button"
             onClick={() => setEditing(true)}
-            className="w-full rounded-md border border-teal-200 bg-gradient-to-r from-[#0F766E] to-[#115E59] px-3 py-2 text-sm font-black text-white shadow-sm transition-all duration-200 hover:translate-y-[-1px] hover:shadow-md sm:w-auto"
+            className="w-full rounded-md border border-teal-200 bg-gradient-to-r from-[#0F766E] to-[#115E59] px-3 py-2 text-sm font-bold text-white shadow-sm transition-all duration-200 hover:translate-y-[-1px] hover:shadow-md sm:w-auto"
           >
             Edit
           </button>
@@ -217,7 +217,7 @@ export default function ProfileTab() {
                 setAvatarFile(null);
                 setEditing(false);
               }}
-              className="rounded-md border px-3 py-2 text-sm font-black"
+              className="rounded-md border px-3 py-2 text-sm font-bold"
             >
               Cancel
             </button>
@@ -226,7 +226,7 @@ export default function ProfileTab() {
               type="button"
               onClick={updateProfile}
               disabled={loading}
-              className="rounded-md bg-gradient-to-r from-[#0F766E] to-[#115E59] px-4 py-2 text-sm font-black text-white"
+              className="rounded-md bg-gradient-to-r from-[#0F766E] to-[#115E59] px-4 py-2 text-sm font-bold text-white"
             >
               {loading ? "Saving..." : "Save changes"}
             </button>
@@ -254,7 +254,7 @@ export default function ProfileTab() {
         <div className="order-2 grid gap-4 lg:order-1 lg:col-span-2">
           <div className="grid gap-3 sm:grid-cols-2">
             <label className="flex flex-col">
-              <span className="text-xs font-black uppercase text-teal-600">
+              <span className="text-xs font-bold uppercase text-teal-600">
                 First name
               </span>
               <input
@@ -268,7 +268,7 @@ export default function ProfileTab() {
             </label>
 
             <label className="flex flex-col">
-              <span className="text-xs font-black uppercase text-teal-600">
+              <span className="text-xs font-bold uppercase text-teal-600">
                 Last name
               </span>
               <input
@@ -282,7 +282,7 @@ export default function ProfileTab() {
             </label>
 
             <label className="flex flex-col sm:col-span-2">
-              <span className="text-xs font-black uppercase text-teal-600">
+              <span className="text-xs font-bold uppercase text-teal-600">
                 Email
               </span>
               <input
@@ -296,7 +296,7 @@ export default function ProfileTab() {
             </label>
 
             <label className="flex flex-col">
-              <span className="text-xs font-black uppercase text-teal-600">
+              <span className="text-xs font-bold uppercase text-teal-600">
                 Gender
               </span>
               <select
@@ -315,7 +315,7 @@ export default function ProfileTab() {
             </label>
 
             <label className="flex flex-col sm:col-span-2">
-              <span className="text-xs font-black uppercase text-teal-600">
+              <span className="text-xs font-bold uppercase text-teal-600">
                 Nationality
               </span>
               <select
@@ -336,7 +336,7 @@ export default function ProfileTab() {
             </label>
 
             <label className="flex flex-col sm:col-span-2">
-              <span className="text-xs font-black uppercase text-teal-600">
+              <span className="text-xs font-bold uppercase text-teal-600">
                 Country of residence
               </span>
               <select
@@ -380,14 +380,14 @@ export default function ProfileTab() {
                   />
                 </>
               ) : (
-                <div className="flex h-full w-full items-center justify-center text-3xl font-black text-teal-600">
+                <div className="flex h-full w-full items-center justify-center text-3xl font-bold text-teal-600">
                   {avatarInitials || "U"}
                 </div>
               )}
             </div>
 
             <div className="mt-3">
-              <div className="text-sm font-black text-ink">
+              <div className="text-sm font-bold text-ink">
                 {(user?.firstName || "") +
                   (user?.lastName ? ` ${user.lastName}` : "")}
               </div>
@@ -409,7 +409,7 @@ export default function ProfileTab() {
               <button
                 type="button"
                 onClick={() => fileInputRef.current?.click()}
-                className="w-full rounded-md border border-teal-200 bg-teal-50 px-3 py-2 text-sm font-black text-teal-700"
+                className="w-full rounded-md border border-teal-200 bg-teal-50 px-3 py-2 text-sm font-bold text-teal-700"
               >
                 {avatarFile ? "Choose another photo" : "Upload avatar"}
               </button>
@@ -419,7 +419,7 @@ export default function ProfileTab() {
                   type="button"
                   onClick={uploadAvatar}
                   disabled={uploadingAvatar}
-                  className="w-full rounded-md bg-gradient-to-r from-[#0F766E] to-[#115E59] px-3 py-2 text-sm font-black text-white disabled:opacity-70"
+                  className="w-full rounded-md bg-gradient-to-r from-[#0F766E] to-[#115E59] px-3 py-2 text-sm font-bold text-white disabled:opacity-70"
                 >
                   {uploadingAvatar ? "Uploading..." : "Update avatar"}
                 </button>

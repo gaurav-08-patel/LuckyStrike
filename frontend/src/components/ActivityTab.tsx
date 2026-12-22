@@ -152,12 +152,12 @@ function ActivityTab() {
         <div className="grid gap-4 xl:grid-cols-3">
           <div className="rounded-[20px] border border-[#E4E4E7] bg-white p-4 shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
             <div className="mb-3 flex items-center justify-between gap-3">
-              <h3 className="text-base font-black uppercase tracking-[0.08em] text-ink">
+              <h3 className="text-base font-bold uppercase tracking-[0.08em] text-ink">
                 Transactions
               </h3>
               <Link
                 to="/wallet"
-                className="rounded-full border border-[#E4E4E7] bg-[#0F766E] px-3 py-1.5 text-[10px] font-black uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition hover:-translate-y-0.5"
+                className="rounded-full border border-[#E4E4E7] bg-[#0F766E] px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition hover:-translate-y-0.5"
               >
                 View all
               </Link>
@@ -201,12 +201,12 @@ function ActivityTab() {
 
           <div className="rounded-[20px] border border-[#E4E4E7] bg-white p-4 shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
             <div className="mb-3 flex items-center justify-between gap-3">
-              <h3 className="text-base font-black uppercase tracking-[0.08em] text-ink">
+              <h3 className="text-base font-bold uppercase tracking-[0.08em] text-ink">
                 Recent tickets
               </h3>
               <Link
                 to="/my-tickets"
-                className="rounded-full border border-[#E4E4E7] bg-[#0F766E] px-3 py-1.5 text-[10px] font-black uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition hover:-translate-y-0.5"
+                className="rounded-full border border-[#E4E4E7] bg-[#0F766E] px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition hover:-translate-y-0.5"
               >
                 View all
               </Link>
@@ -243,12 +243,12 @@ function ActivityTab() {
 
           <div className="rounded-[20px] border border-[#E4E4E7] bg-white p-4 shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
             <div className="mb-3 flex items-center justify-between gap-3">
-              <h3 className="text-base font-black uppercase tracking-[0.08em] text-ink">
+              <h3 className="text-base font-bold uppercase tracking-[0.08em] text-ink">
                 Recent wins
               </h3>
               <Link
                 to="/my-tickets?status=won"
-                className="rounded-full border border-[#E4E4E7] bg-[#16A34A] px-3 py-1.5 text-[10px] font-black uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition hover:-translate-y-0.5"
+                className="rounded-full border border-[#E4E4E7] bg-[#16A34A] px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition hover:-translate-y-0.5"
               >
                 View all
               </Link>

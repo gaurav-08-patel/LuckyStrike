@@ -37,7 +37,7 @@ export function WinnerCard({
       <div className="flex h-full flex-col overflow-hidden rounded-[22px] border border-[#E4E4E7] bg-paper shadow-[0_8px_24px_rgba(24,24,27,0.08)]">
         <div className="border-b border-[#E4E4E7] bg-[#FAFAF9] p-3">
           <div className="mb-3 flex items-center justify-between gap-2">
-            <span className="inline-flex border border-[#E4E4E7] bg-yellow px-2 py-1 text-[10px] font-black uppercase tracking-[0.12em] text-ink">
+            <span className="inline-flex border border-[#E4E4E7] bg-yellow px-2 py-1 text-[10px] font-bold uppercase tracking-[0.12em] text-ink">
               Winner
             </span>
             <span className="font-display text-lg text-ink">

@@ -292,7 +292,7 @@ function WalletPage() {
             <p className="text-[0.72rem] font-semibold uppercase tracking-[0.12em] text-white/80 sm:text-base">
               Wallet balance
             </p>
-            <div className="mt-3 flex items-end gap-2 text-3xl font-black text-white sm:gap-3 sm:text-5xl lg:text-[4rem]">
+            <div className="mt-3 flex items-end gap-2 text-3xl font-bold text-white sm:gap-3 sm:text-5xl lg:text-[4rem]">
               <span className="font-display tracking-tight">
                 {walletCurrencyCode}
               </span>
@@ -307,7 +307,7 @@ function WalletPage() {
 
         <div className="mt-5 grid grid-cols-3 gap-2 sm:gap-3">
           <div className="rounded-[14px] border border-[#E4E4E7] bg-white p-2 shadow-[0_1px_3px_rgba(24,24,27,0.08)] sm:rounded-[18px] sm:p-4 sm:shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
-            <p className="text-[0.46rem] font-black uppercase tracking-[0.12em] text-ink/60 sm:text-[0.62rem]">
+            <p className="text-[0.46rem] font-bold uppercase tracking-[0.12em] text-ink/60 sm:text-[0.62rem]">
               Total balance
             </p>
             <p className="mt-1.5 font-display text-[0.9rem] leading-none text-ink sm:mt-2 sm:text-[1.4rem] lg:text-[1.7rem]">
@@ -316,7 +316,7 @@ function WalletPage() {
           </div>
 
           <div className="rounded-[14px] border border-[#E4E4E7] bg-[#FAFAF9] p-2 shadow-[0_1px_3px_rgba(24,24,27,0.08)] sm:rounded-[18px] sm:p-4 sm:shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
-            <p className="text-[0.46rem] font-black uppercase tracking-[0.12em] text-ink/60 sm:text-[0.62rem]">
+            <p className="text-[0.46rem] font-bold uppercase tracking-[0.12em] text-ink/60 sm:text-[0.62rem]">
               Pending
             </p>
             <p className="mt-1.5 font-display text-[0.9rem] leading-none text-ink sm:mt-2 sm:text-[1.4rem] lg:text-[1.7rem]">
@@ -325,7 +325,7 @@ function WalletPage() {
           </div>
 
           <div className="rounded-[14px] border border-[#E4E4E7] bg-[#F0FDF9] p-2 shadow-[0_1px_3px_rgba(24,24,27,0.08)] sm:rounded-[18px] sm:p-4 sm:shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
-            <p className="text-[0.46rem] font-black uppercase tracking-[0.12em] text-ink/60 sm:text-[0.62rem]">
+            <p className="text-[0.46rem] font-bold uppercase tracking-[0.12em] text-ink/60 sm:text-[0.62rem]">
               Available
             </p>
             <p className="mt-1.5 font-display text-[0.9rem] leading-none text-ink sm:mt-2 sm:text-[1.4rem] lg:text-[1.7rem]">
@@ -406,14 +406,14 @@ function WalletPage() {
                     }`}
                   >
                     <div>
-                      <div className="text-base font-black text-ink sm:text-lg">
+                      <div className="text-base font-bold text-ink sm:text-lg">
                         Netbanking / Online Banking
                       </div>
                       <div className="mt-1 text-xs font-medium text-ink/70 sm:text-sm">
                         Bank transfer, UPI and secure online payment gateway
                       </div>
                     </div>
-                    <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[#E4E4E7] bg-[#FFFFFF] text-lg font-black text-ink sm:h-10 sm:w-10 sm:text-xl">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[#E4E4E7] bg-[#FFFFFF] text-lg font-bold text-ink sm:h-10 sm:w-10 sm:text-xl">
                       {paymentMethod === "netbanking" ? "✓" : "+"}
                     </span>
                   </button>
@@ -427,7 +427,7 @@ function WalletPage() {
                       <span>Pending withdrawal</span>
                       <span>{formatCurrency(pendingWithdrawalBalance)}</span>
                     </div>
-                    <div className="mt-2 flex items-center justify-between gap-3 text-base font-black text-ink sm:text-lg">
+                    <div className="mt-2 flex items-center justify-between gap-3 text-base font-bold text-ink sm:text-lg">
                       <span>Top-up</span>
                       <span>{formattedAmount}</span>
                     </div>
@@ -452,7 +452,7 @@ function WalletPage() {
                 <h2 className="font-display text-[1.4rem] leading-[0.95] tracking-tight text-ink sm:text-[1.9rem]">
                   Wallet history
                 </h2>
-                <span className="rounded-full border border-[#E4E4E7] bg-[#CCFBF1] px-2 py-1 text-[0.55rem] font-black uppercase tracking-[0.18em] text-ink sm:px-3 sm:text-[0.65rem]">
+                <span className="rounded-full border border-[#E4E4E7] bg-[#CCFBF1] px-2 py-1 text-[0.55rem] font-bold uppercase tracking-[0.18em] text-ink sm:px-3 sm:text-[0.65rem]">
                   {loadingHistory
                     ? "Loading..."
                     : `${walletHistory.length} entries`}
@@ -469,7 +469,7 @@ function WalletPage() {
                 </div>
               ) : (
                 <div className="overflow-hidden rounded-[22px] border border-[#E4E4E7] bg-white">
-                  <div className="hidden grid-cols-[1.2fr_0.9fr_1fr_0.9fr_0.9fr] gap-3 border-b border-[#E4E4E7] bg-[#FAFAF9] px-4 py-3 text-[0.7rem] font-black uppercase tracking-[0.12em] text-ink/70 sm:grid">
+                  <div className="hidden grid-cols-[1.2fr_0.9fr_1fr_0.9fr_0.9fr] gap-3 border-b border-[#E4E4E7] bg-[#FAFAF9] px-4 py-3 text-[0.7rem] font-bold uppercase tracking-[0.12em] text-ink/70 sm:grid">
                     <span>Date</span>
                     <span>Type</span>
                     <span>Reference</span>
@@ -519,7 +519,7 @@ function WalletPage() {
                           </div>
 
                           <div
-                            className={`text-right text-base font-black ${
+                            className={`text-right text-base font-bold ${
                               amountValue >= 0
                                 ? "text-[#16A34A]"
                                 : "text-[#0F766E]"
@@ -617,7 +617,7 @@ function WalletPage() {
           <div className="w-full max-w-md rounded-[24px] border border-[#E4E4E7] bg-[#FAFAF9] p-5 shadow-[0_8px_24px_rgba(24,24,27,0.08)] sm:p-6">
             <div className="mb-4 flex items-start justify-between gap-3">
               <div>
-                <p className="text-[0.62rem] font-black uppercase tracking-[0.14em] text-ink/60">
+                <p className="text-[0.62rem] font-bold uppercase tracking-[0.14em] text-ink/60">
                   Confirm top-up
                 </p>
                 <h3 className="mt-2 font-display text-[2rem] leading-none tracking-tight text-ink">
@@ -631,7 +631,7 @@ function WalletPage() {
                   setIsTopupModalOpen(false);
                   setTopupError("");
                 }}
-                className="flex h-10 w-10 items-center justify-center rounded-full border border-[#E4E4E7] bg-white text-lg font-black text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)]"
+                className="flex h-10 w-10 items-center justify-center rounded-full border border-[#E4E4E7] bg-white text-lg font-bold text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)]"
                 aria-label="Close modal"
               >
                 ×
