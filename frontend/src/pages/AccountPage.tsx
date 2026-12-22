@@ -76,10 +76,10 @@ function AccountPage({ role }: AccountPageProps) {
           key={item.key}
           type="button"
           onClick={() => navigate(item.link)}
-          className={`flex w-full items-center justify-between rounded-[14px] border-[3px] px-3 py-3 text-left text-sm font-black uppercase tracking-[0.08em] transition-all ${
+          className={`flex w-full items-center justify-between rounded-[14px] border px-3 py-3 text-left text-sm font-black uppercase tracking-[0.08em] transition-all ${
             currentTab === item.key
-              ? "border-ink bg-[#ff3d8c] text-white shadow-[3px_3px_0_#171310]"
-              : "border-ink bg-white text-ink shadow-[2px_2px_0_#d7d2cf]"
+              ? "border-[#E4E4E7] bg-[#0F766E] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)]"
+              : "border-[#E4E4E7] bg-white text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)]"
           }`}
         >
           <span>{item.label}</span>
@@ -104,8 +104,8 @@ function AccountPage({ role }: AccountPageProps) {
           return <AdminSupportTab />;
         case "payments":
           return (
-            <div className="rounded-[24px] border-[3px] border-ink bg-[#fff7dc] p-6 shadow-[5px_5px_0_#171310]">
-              <h2 className="font-display text-[2rem] uppercase leading-none tracking-[-0.05em] text-ink">
+            <div className="rounded-[24px] border border-[#E4E4E7] bg-[#FAFAF9] p-6 shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
+              <h2 className="font-display text-[2rem] leading-none tracking-tight text-ink">
                 Payments
               </h2>
               <p className="mt-3 text-sm text-ink/70">
@@ -115,8 +115,8 @@ function AccountPage({ role }: AccountPageProps) {
           );
         case "settings":
           return (
-            <div className="rounded-[24px] border-[3px] border-ink bg-[#fff0f3] p-6 shadow-[5px_5px_0_#171310]">
-              <h2 className="font-display text-[2rem] uppercase leading-none tracking-[-0.05em] text-ink">
+            <div className="rounded-[24px] border border-[#E4E4E7] bg-[#FAFAF9] p-6 shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
+              <h2 className="font-display text-[2rem] leading-none tracking-tight text-ink">
                 Settings
               </h2>
               <p className="mt-3 text-sm text-ink/70">

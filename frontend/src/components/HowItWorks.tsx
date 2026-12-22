@@ -27,7 +27,7 @@ const steps: Step[] = [
     title: "Earn entries",
     description:
       "Every purchase unlocks entries for big-ticket prizes and daily wins.",
-    accent: "from-[#99F6E4] to-[#0F766E]",
+    accent: "from-[#0F766E] to-[#115E59]",
     chip: "bg-[#DC2626]",
     glow: "shadow-[0_18px_35px_rgba(15,118,110,0.2)]",
     align: "right",
@@ -49,7 +49,7 @@ const steps: Step[] = [
     title: "Redeem rewards",
     description:
       "Cash out or shop on the Modesh store with your credited rewards.",
-    accent: "from-[#99F6E4] to-[#0F766E]",
+    accent: "from-[#0F766E] to-[#115E59]",
     chip: "bg-[#0F766E]",
     glow: "shadow-[0_18px_35px_rgba(15,118,110,0.2)]",
     align: "right",

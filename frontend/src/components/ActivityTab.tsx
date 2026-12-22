@@ -132,10 +132,10 @@ function ActivityTab() {
   }, []);
 
   return (
-    <div className="rounded-[24px] border-[3px] border-ink bg-[#f4fef7] p-6 shadow-[5px_5px_0_#171310]">
+    <div className="rounded-[24px] border border-[#E4E4E7] bg-[#F0FDF9] p-6 shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
       <div className="mb-6 flex items-center justify-between gap-3">
         <div>
-          <h2 className="font-display text-[2rem] uppercase leading-none tracking-[-0.05em] text-ink">
+          <h2 className="font-display text-[2rem] leading-none tracking-tight text-ink">
             Activity
           </h2>
           <p className="mt-2 text-sm text-ink/70">
@@ -145,26 +145,26 @@ function ActivityTab() {
       </div>
 
       {isLoadingActivity ? (
-        <div className="rounded-[18px] border-[2px] border-dashed border-ink/25 bg-white/60 p-5 text-sm text-ink/60">
+        <div className="rounded-[18px] border border-dashed border-[#E4E4E7]/25 bg-white/60 p-5 text-sm text-ink/60">
           Loading recent activity...
         </div>
       ) : (
         <div className="grid gap-4 xl:grid-cols-3">
-          <div className="rounded-[20px] border-[2px] border-ink bg-white p-4 shadow-[3px_3px_0_#171310]">
+          <div className="rounded-[20px] border border-[#E4E4E7] bg-white p-4 shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
             <div className="mb-3 flex items-center justify-between gap-3">
               <h3 className="text-base font-black uppercase tracking-[0.08em] text-ink">
                 Transactions
               </h3>
               <Link
                 to="/wallet"
-                className="rounded-full border-[2px] border-ink bg-[#ff3d8c] px-3 py-1.5 text-[10px] font-black uppercase tracking-[0.08em] text-white shadow-[2px_2px_0_#171310] transition hover:-translate-y-0.5"
+                className="rounded-full border border-[#E4E4E7] bg-[#0F766E] px-3 py-1.5 text-[10px] font-black uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition hover:-translate-y-0.5"
               >
                 View all
               </Link>
             </div>
 
             {recentTransactions.length === 0 ? (
-              <div className="rounded-[14px] border-[2px] border-dashed border-ink/25 bg-[#fffaf7] p-4 text-sm text-ink/60">
+              <div className="rounded-[14px] border border-dashed border-[#E4E4E7]/25 bg-[#FAFAF9] p-4 text-sm text-ink/60">
                 No transaction history yet.
               </div>
             ) : (
@@ -176,13 +176,13 @@ function ActivityTab() {
                   return (
                     <div
                       key={item.id}
-                      className="rounded-[14px] border-[2px] border-ink/10 bg-[#fffaf7] p-3"
+                      className="rounded-[14px] border border-[#E4E4E7]/10 bg-[#FAFAF9] p-3"
                     >
                       <div className="flex items-center justify-between gap-3 text-xs font-bold uppercase tracking-[0.06em] text-ink/70">
                         <span>{item.type || "Transaction"}</span>
                         <span
                           className={
-                            isCredit ? "text-[#16714a]" : "text-[#a92525]"
+                            isCredit ? "text-[#15803D]" : "text-[#DC2626]"
                           }
                         >
                           {isCredit ? "+" : "-"}
@@ -199,21 +199,21 @@ function ActivityTab() {
             )}
           </div>
 
-          <div className="rounded-[20px] border-[2px] border-ink bg-white p-4 shadow-[3px_3px_0_#171310]">
+          <div className="rounded-[20px] border border-[#E4E4E7] bg-white p-4 shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
             <div className="mb-3 flex items-center justify-between gap-3">
               <h3 className="text-base font-black uppercase tracking-[0.08em] text-ink">
                 Recent tickets
               </h3>
               <Link
                 to="/my-tickets"
-                className="rounded-full border-[2px] border-ink bg-[#2d6df6] px-3 py-1.5 text-[10px] font-black uppercase tracking-[0.08em] text-white shadow-[2px_2px_0_#171310] transition hover:-translate-y-0.5"
+                className="rounded-full border border-[#E4E4E7] bg-[#0F766E] px-3 py-1.5 text-[10px] font-black uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition hover:-translate-y-0.5"
               >
                 View all
               </Link>
             </div>
 
             {recentTickets.length === 0 ? (
-              <div className="rounded-[14px] border-[2px] border-dashed border-ink/25 bg-[#f4f9ff] p-4 text-sm text-ink/60">
+              <div className="rounded-[14px] border border-dashed border-[#E4E4E7]/25 bg-[#FAFAF9] p-4 text-sm text-ink/60">
                 No recent ticket purchases yet.
               </div>
             ) : (
@@ -221,11 +221,11 @@ function ActivityTab() {
                 {recentTickets.map((item) => (
                   <div
                     key={item.id}
-                    className="rounded-[14px] border-[2px] border-ink/10 bg-[#f4f9ff] p-3"
+                    className="rounded-[14px] border border-[#E4E4E7]/10 bg-[#FAFAF9] p-3"
                   >
                     <div className="flex items-center justify-between gap-3 text-xs font-bold uppercase tracking-[0.06em] text-ink/70">
                       <span>{item.ticketCode}</span>
-                      <span className="rounded-full border-[2px] border-[#dca400] bg-[#fff1b8] px-2 py-0.5 text-[10px] text-[#7d5600]">
+                      <span className="rounded-full border border-[#0F766E] bg-[#F0FDF9] px-2 py-0.5 text-[10px] text-[#0F766E]">
                         {item.ticketStatus}
                       </span>
                     </div>
@@ -241,21 +241,21 @@ function ActivityTab() {
             )}
           </div>
 
-          <div className="rounded-[20px] border-[2px] border-ink bg-white p-4 shadow-[3px_3px_0_#171310]">
+          <div className="rounded-[20px] border border-[#E4E4E7] bg-white p-4 shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
             <div className="mb-3 flex items-center justify-between gap-3">
               <h3 className="text-base font-black uppercase tracking-[0.08em] text-ink">
                 Recent wins
               </h3>
               <Link
                 to="/my-tickets?status=won"
-                className="rounded-full border-[2px] border-ink bg-[#18a45b] px-3 py-1.5 text-[10px] font-black uppercase tracking-[0.08em] text-white shadow-[2px_2px_0_#171310] transition hover:-translate-y-0.5"
+                className="rounded-full border border-[#E4E4E7] bg-[#16A34A] px-3 py-1.5 text-[10px] font-black uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition hover:-translate-y-0.5"
               >
                 View all
               </Link>
             </div>
 
             {recentWins.length === 0 ? (
-              <div className="rounded-[14px] border-[2px] border-dashed border-ink/25 bg-[#f3fff7] p-4 text-sm text-ink/60">
+              <div className="rounded-[14px] border border-dashed border-[#E4E4E7]/25 bg-[#F0FDF9] p-4 text-sm text-ink/60">
                 No recent wins yet.
               </div>
             ) : (
@@ -263,11 +263,11 @@ function ActivityTab() {
                 {recentWins.map((item) => (
                   <div
                     key={item.id}
-                    className="rounded-[14px] border-[2px] border-ink/10 bg-[#f3fff7] p-3"
+                    className="rounded-[14px] border border-[#E4E4E7]/10 bg-[#F0FDF9] p-3"
                   >
                     <div className="flex items-center justify-between gap-3 text-xs font-bold uppercase tracking-[0.06em] text-ink/70">
                       <span>{item.ticketCode}</span>
-                      <span className="text-[#16714a]">
+                      <span className="text-[#15803D]">
                         {formatCurrency(item.draw?.prizeAmount ?? 0)}
                       </span>
                     </div>

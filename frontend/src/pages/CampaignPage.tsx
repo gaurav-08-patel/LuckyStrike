@@ -244,7 +244,7 @@ function CampaignPage() {
         canonical={campaignCanonical}
         type="article"
       />
-      <main className="min-h-screen bg-[linear-gradient(180deg,#fffaf6_0%,#f7efe9_28%,#f3ebe7_100%)] text-ink">
+      <main className="min-h-screen bg-[linear-gradient(180deg,#FAFAF9_0%,#FAFAF9_28%,#F4F4F5_100%)] text-ink">
         <style>{`
           .campaign-page-shell {
             position: relative;
@@ -475,7 +475,7 @@ function CampaignPage() {
             </div>
           </div>
 
-          <div className="mt-6 rounded-[22px] border border-[#E4E4E7] bg-[linear-gradient(135deg,#fffdf8_0%,#fff0f3_100%)] p-4 shadow-[0_1px_3px_rgba(24,24,27,0.08)] sm:mt-8 sm:rounded-[28px] sm:p-6 sm:shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
+          <div className="mt-6 rounded-[22px] border border-[#E4E4E7] bg-[linear-gradient(135deg,#FFFFFF_0%,#FAFAF9_100%)] p-4 shadow-[0_1px_3px_rgba(24,24,27,0.08)] sm:mt-8 sm:rounded-[28px] sm:p-6 sm:shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
             <p className="text-base leading-relaxed text-ink sm:text-lg">
               Dream Big! The possibilities are endless. Whether you&apos;re
               dreaming of a holiday, making a statement purchase or starting a
