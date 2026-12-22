@@ -34,10 +34,10 @@ export function WinnerCard({
       className={`min-w-0 shrink-0 ${className}`.trim()}
       style={{ width, flexBasis: width }}
     >
-      <div className="flex h-full flex-col overflow-hidden rounded-[22px] border border-[#E4E4E7] bg-paper shadow-[0_8px_24px_rgba(24,24,27,0.08)]">
-        <div className="border-b border-[#E4E4E7] bg-[#FAFAF9] p-3">
+      <div className="flex h-full flex-col overflow-hidden rounded-[22px] border border-[#E0E3F0] bg-paper shadow-[0_8px_24px_rgba(21,21,43,0.08)]">
+        <div className="border-b border-[#E0E3F0] bg-[#F4F5FB] p-3">
           <div className="mb-3 flex items-center justify-between gap-2">
-            <span className="inline-flex border border-[#E4E4E7] bg-yellow px-2 py-1 text-[10px] font-bold uppercase tracking-[0.12em] text-ink">
+            <span className="inline-flex border border-[#E0E3F0] bg-yellow px-2 py-1 text-[10px] font-bold uppercase tracking-[0.12em] text-ink">
               Winner
             </span>
             <span className="font-display text-lg text-ink">
@@ -48,12 +48,12 @@ export function WinnerCard({
           <img
             src={winner.image}
             alt={winner.name}
-            className="h-56 w-full rounded-[18px] border border-[#E4E4E7] object-cover select-none"
+            className="h-56 w-full rounded-[18px] border border-[#E0E3F0] object-cover select-none"
           />
         </div>
 
         <div className="flex flex-1 flex-col justify-between space-y-3 bg-paper p-4">
-          <div className="flex min-h-[3.75rem] items-center justify-between gap-3 border-b border-[#E4E4E7] pb-2">
+          <div className="flex min-h-[3.75rem] items-center justify-between gap-3 border-b border-[#E0E3F0] pb-2">
             <span className="font-display text-xl leading-none text-ink">
               {winner.name}
             </span>

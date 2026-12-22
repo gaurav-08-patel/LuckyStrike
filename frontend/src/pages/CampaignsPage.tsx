@@ -121,10 +121,10 @@ function CampaignsPage() {
                   key={tab}
                   type="button"
                   onClick={() => setActiveTab(tab)}
-                  className={`shrink-0 cursor-pointer border border-[#E4E4E7] px-3 py-2 text-xs font-bold whitespace-nowrap transition-all duration-150 sm:px-4 sm:text-sm ${
+                  className={`shrink-0 cursor-pointer border border-[#E0E3F0] px-3 py-2 text-xs font-bold whitespace-nowrap transition-all duration-150 sm:px-4 sm:text-sm ${
                     activeTab === tab
-                      ? "bg-red text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)]"
-                      : "bg-paper text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] hover:-translate-y-0.5"
+                      ? "bg-red text-white shadow-[0_1px_3px_rgba(21,21,43,0.08)]"
+                      : "bg-paper text-ink shadow-[0_1px_3px_rgba(21,21,43,0.08)] hover:-translate-y-0.5"
                   }`}
                 >
                   {tab}
@@ -135,13 +135,13 @@ function CampaignsPage() {
         </div>
 
         {loading ? (
-          <div className="rounded-[28px] border border-[#E4E4E7] bg-[#FAFAF9] p-8 text-center shadow-[0_8px_24px_rgba(24,24,27,0.08)]">
+          <div className="rounded-[28px] border border-[#E0E3F0] bg-[#F4F5FB] p-8 text-center shadow-[0_8px_24px_rgba(21,21,43,0.08)]">
             <p className="font-display text-2xl tracking-tight text-ink sm:text-3xl">
               Loading campaigns...
             </p>
           </div>
         ) : campaigns.length === 0 ? (
-          <div className="rounded-[28px] border border-[#E4E4E7] bg-[#FAFAF9] p-8 text-center shadow-[0_8px_24px_rgba(24,24,27,0.08)]">
+          <div className="rounded-[28px] border border-[#E0E3F0] bg-[#F4F5FB] p-8 text-center shadow-[0_8px_24px_rgba(21,21,43,0.08)]">
             <p className="font-display text-2xl tracking-tight text-ink sm:text-3xl">
               No campaigns available
             </p>
@@ -168,10 +168,10 @@ function CampaignsPage() {
 
               return (
                 <Link to={`/${routeId}`} key={routeId}>
-                  <article className="relative mt-12 overflow-visible rounded-3xl border border-[#E4E4E7] bg-[#FAFAF9] shadow-[0_8px_24px_rgba(24,24,27,0.08)] transition-transform duration-150 hover:-translate-y-1 sm:mt-16">
+                  <article className="relative mt-12 overflow-visible rounded-3xl border border-[#E0E3F0] bg-[#F4F5FB] shadow-[0_8px_24px_rgba(21,21,43,0.08)] transition-transform duration-150 hover:-translate-y-1 sm:mt-16">
                     <div className="absolute left-5 -top-7 z-10 -translate-y-1/2 max-sm:-top-6">
                       <div
-                        className={`inline-flex h-14 w-64 max-w-full items-center justify-center gap-2 rounded-t-2xl border border-[#E4E4E7] border-b-0 px-3 py-2 shadow-[0_1px_3px_rgba(24,24,27,0.08)] max-sm:h-10 max-sm:w-48 ${productTone}`}
+                        className={`inline-flex h-14 w-64 max-w-full items-center justify-center gap-2 rounded-t-2xl border border-[#E0E3F0] border-b-0 px-3 py-2 shadow-[0_1px_3px_rgba(21,21,43,0.08)] max-sm:h-10 max-sm:w-48 ${productTone}`}
                       >
                         {isExpired ? (
                           <span className="text-[0.8rem] max-sm:text-[0.6rem] font-bold uppercase tracking-[0.12em]">
@@ -199,10 +199,10 @@ function CampaignsPage() {
                     </div>
 
                     <div className="grid gap-3 p-2 pt-6 sm:gap-4 sm:p-3 sm:pt-7 md:grid-cols-[0.95fr_1.35fr] md:p-4 md:pt-8">
-                      <div className="relative overflow-hidden rounded-3xl border border-[#E4E4E7] bg-paper p-2 sm:p-3">
+                      <div className="relative overflow-hidden rounded-3xl border border-[#E0E3F0] bg-paper p-2 sm:p-3">
                         <div className="absolute left-3 top-3 z-10 flex items-center gap-2">
                           {campaign.entriesMultiplier ? (
-                            <span className="border border-[#E4E4E7] bg-yellow px-2 py-1 text-[0.62rem] font-bold uppercase text-ink">
+                            <span className="border border-[#E0E3F0] bg-yellow px-2 py-1 text-[0.62rem] font-bold uppercase text-ink">
                               {campaign.entriesMultiplier}
                             </span>
                           ) : null}
@@ -215,7 +215,7 @@ function CampaignsPage() {
                         />
                       </div>
 
-                      <div className="flex flex-col justify-center rounded-3xl bg-[#FAFAF9] p-3 sm:p-4 md:p-5">
+                      <div className="flex flex-col justify-center rounded-3xl bg-[#F4F5FB] p-3 sm:p-4 md:p-5">
                         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
                           <div className="flex flex-col gap-1">
                             <div className="flex items-center gap-2 sm:block">
@@ -233,13 +233,13 @@ function CampaignsPage() {
 
                           <button
                             type="button"
-                            className="mt-1 inline-flex cursor-pointer items-center justify-center border border-[#E4E4E7] bg-[#0F766E] px-3 py-2 text-[0.65rem] font-bold uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-transform duration-150 hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-[0_1px_3px_rgba(24,24,27,0.08)] sm:px-4 sm:py-3 sm:text-[0.7rem]"
+                            className="mt-1 inline-flex cursor-pointer items-center justify-center border border-[#E0E3F0] bg-gradient-to-r from-[#6D28D9] to-[#4F46E5] px-3 py-2 text-[0.65rem] font-bold uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(21,21,43,0.08)] transition-transform duration-150 hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-[0_1px_3px_rgba(21,21,43,0.08)] sm:px-4 sm:py-3 sm:text-[0.7rem]"
                           >
                             Entry from {campaign.entryFrom}
                           </button>
                         </div>
 
-                        <div className="mt-4 flex items-center justify-between gap-3 border-t border-dashed border-[#E4E4E7] pt-3 text-[0.78rem] font-bold text-ink/80">
+                        <div className="mt-4 flex items-center justify-between gap-3 border-t border-dashed border-[#E0E3F0] pt-3 text-[0.78rem] font-bold text-ink/80">
                           <span>
                             Draw date: {formatDrawDateTime(campaign.drawDate)}{" "}
                             or earlier
@@ -252,11 +252,11 @@ function CampaignsPage() {
                         <div className="mt-4 flex items-center justify-between gap-3 text-[0.8rem] font-bold text-ink">
                           <span>
                             {isExpired ? (
-                              <span className="inline-flex items-center border border-[#E4E4E7] bg-ink px-3 py-2 text-[1.05rem] font-bold leading-none text-paper shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
+                              <span className="inline-flex items-center border border-[#E0E3F0] bg-ink px-3 py-2 text-[1.05rem] font-bold leading-none text-paper shadow-[0_1px_3px_rgba(21,21,43,0.08)]">
                                 Closed
                               </span>
                             ) : showCountdown ? (
-                              <span className="inline-flex items-center border border-[#E4E4E7] bg-red px-3 py-2 text-[1.05rem] font-bold leading-none text-white shadow-[0_1px_3px_rgba(24,24,27,0.08)]">
+                              <span className="inline-flex items-center border border-[#E0E3F0] bg-red px-3 py-2 text-[1.05rem] font-bold leading-none text-white shadow-[0_1px_3px_rgba(21,21,43,0.08)]">
                                 {formatCountdown(deadline, now)}
                               </span>
                             ) : (
@@ -283,7 +283,7 @@ function CampaignsPage() {
                   type="button"
                   onClick={handleShowMore}
                   disabled={loadingMore}
-                  className="inline-flex items-center justify-center border border-[#E4E4E7] bg-[#CCFBF1] px-5 py-3 text-sm font-bold uppercase tracking-[0.12em] text-ink shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-transform duration-150 hover:-translate-y-0.5 disabled:cursor-not-allowed disabled:opacity-70"
+                  className="inline-flex items-center justify-center border border-[#E0E3F0] bg-[#DDD6FE] px-5 py-3 text-sm font-bold uppercase tracking-[0.12em] text-ink shadow-[0_1px_3px_rgba(21,21,43,0.08)] transition-transform duration-150 hover:-translate-y-0.5 disabled:cursor-not-allowed disabled:opacity-70"
                 >
                   {loadingMore ? "Loading..." : "Show more"}
                 </button>
