@@ -73,7 +73,7 @@ function CampaignPage() {
           description="Loading the latest Lucky Strike campaign details."
           canonical={id ? `/${id}` : "/"}
         />
-        <main className="min-h-screen bg-[#FFF8EC] text-ink">
+        <main className="min-h-screen bg-[#f3f0ee] text-ink">
           <SiteHeader
             brand={
               <>
@@ -105,7 +105,7 @@ function CampaignPage() {
     ? "bg-ink text-paper"
     : showCountdown
       ? "bg-red text-white"
-      : "bg-[#1E9E6A] text-[#0F5132]";
+      : "bg-[#2F7D5B] text-[#123332]";
   const walletBalance = Number(user?.walletBalance ?? 0);
   const pendingWithdrawalAmount = Number(user?.pendingWithdrawalAmount ?? 0);
   const availableBalance = Math.max(walletBalance - pendingWithdrawalAmount, 0);
@@ -244,7 +244,7 @@ function CampaignPage() {
         canonical={campaignCanonical}
         type="article"
       />
-      <main className="min-h-screen bg-[#FFF8EC] text-ink">
+      <main className="min-h-screen bg-white text-ink">
         <style>{`
           .campaign-page-shell {
             position: relative;
@@ -253,34 +253,32 @@ function CampaignPage() {
             content: "";
             position: absolute;
             inset: 0;
-            background:
-              radial-gradient(circle at top right, rgba(255,45,120,0.14), transparent 30%),
-              linear-gradient(90deg, rgba(23,19,16,0.1), rgba(23,19,16,0));
+            background:#FFFFFF;
             pointer-events: none;
           }
           .campaign-hero-card {
-            background: #FFFFFF;
+            background:#FFFFFF;
           }
           .campaign-spotlight {
-            background: #FFE7F0;
+            background:#FFFFFF;
           }
           .campaign-stat-card {
-            background: #FFFFFF;
+            background:#FFFFFF;
           }
           .campaign-modal-card {
-            background: #FFFFFF;
+            background:#FFFFFF;
           }
           .campaign-number-btn {
-            background: #FFE7F0;
+            background:#FFFFFF;
           }
           .campaign-action-btn {
-            background: #FF2D78;
+            background:#FFFFFF;
           }
           .campaign-ghost-btn {
-            background: #FFFFFF;
+            background:#FFFFFF;
           }
           .campaign-stage-badge {
-            background: #FFE7F0;
+            background:#FFFFFF;
           }
         `}</style>
 
@@ -303,17 +301,17 @@ function CampaignPage() {
             </span>
           </div>
 
-          <div className="campaign-hero-card relative overflow-hidden rounded-[30px] border border-[#E5D9C3] shadow-[4px_4px_0_rgba(23,19,16,0.90),0_16px_32px_rgba(23,19,16,0.12)]">
+          <div className="campaign-hero-card relative overflow-hidden rounded-[30px] border border-ink shadow-[0_16px_36px_rgba(18,51,50,0.14)]">
             <div className="campaign-spotlight absolute inset-x-0 top-0 h-24" />
 
             <div className="relative grid gap-0 lg:grid-cols-[1.08fr_0.92fr]">
               <div className="p-4 sm:p-5 lg:p-6">
                 <div className="mb-3 flex items-center justify-between gap-3">
-                  <span className="rounded-full border border-[#E5D9C3] bg-white px-2.5 py-1 text-[0.58rem] font-bold uppercase tracking-[0.12em] text-ink shadow-[0_1px_3px_rgba(23,19,16,0.08)] sm:text-[0.68rem]">
+                  <span className="rounded-full border border-ink bg-white px-2.5 py-1 text-[0.58rem] font-bold uppercase tracking-[0.12em] text-ink shadow-[0_16px_36px_rgba(18,51,50,0.14)] sm:text-[0.68rem]">
                     Draw spotlight
                   </span>
                   <span
-                    className={`inline-flex items-center rounded-full border border-[#E5D9C3] px-2.5 py-1 text-[0.58rem] font-bold uppercase tracking-[0.12em] shadow-[0_1px_3px_rgba(23,19,16,0.08)] sm:text-[0.68rem] ${productTone}`}
+                    className={`inline-flex items-center rounded-full border border-ink px-2.5 py-1 text-[0.58rem] font-bold uppercase tracking-[0.12em] shadow-[0_16px_36px_rgba(18,51,50,0.14)] sm:text-[0.68rem] ${productTone}`}
                   >
                     {isExpired
                       ? "Closed"
@@ -325,10 +323,10 @@ function CampaignPage() {
                   </span>
                 </div>
 
-                <div className="relative overflow-hidden rounded-[26px] border border-[#E5D9C3] bg-[#FFF8EC] p-2 shadow-[0_1px_3px_rgba(23,19,16,0.08)] sm:rounded-[30px] sm:p-3">
+                <div className="relative overflow-hidden rounded-[26px] border border-ink bg-[#f8f0e8] p-2 shadow-[0_16px_36px_rgba(18,51,50,0.14)] sm:rounded-[30px] sm:p-3">
                   <div className="absolute left-4 top-4 z-10 flex items-center gap-2">
                     {campaign.entriesMultiplier ? (
-                      <span className="border border-[#E5D9C3] bg-yellow px-2 py-1 text-[0.62rem] font-bold uppercase tracking-[0.12em] text-ink shadow-[0_1px_3px_rgba(23,19,16,0.08)]">
+                      <span className="border border-ink bg-yellow px-2 py-1 text-[0.62rem] font-bold uppercase tracking-[0.12em] text-ink shadow-[0_16px_36px_rgba(18,51,50,0.14)]">
                         {campaign.entriesMultiplier}
                       </span>
                     ) : null}
@@ -337,33 +335,33 @@ function CampaignPage() {
                   <img
                     src={campaign.image}
                     alt={campaign.title}
-                    className="h-[260px] w-full rounded-[18px] border border-[#E5D9C3] object-cover sm:h-[420px] sm:rounded-[24px] lg:h-[500px]"
+                    className="h-[260px] w-full rounded-[18px] border border-ink object-cover sm:h-[420px] sm:rounded-[24px] lg:h-[500px]"
                   />
                 </div>
 
                 <div className="mt-4 grid gap-2 sm:grid-cols-3">
-                  <div className="campaign-stat-card rounded-[14px] border border-[#E5D9C3] p-2.5 shadow-[0_1px_3px_rgba(23,19,16,0.08)]">
+                  <div className="campaign-stat-card rounded-[14px] border border-ink p-2.5 shadow-[0_16px_36px_rgba(18,51,50,0.14)]">
                     <p className="text-[0.55rem] font-bold uppercase tracking-[0.11em] text-ink/60">
                       Price
                     </p>
-                    <p className="mt-2 font-display text-xl tracking-tight text-ink">
+                    <p className="mt-2 font-display text-xl uppercase tracking-[-0.04em] text-ink">
                       {campaign.currency}{" "}
                       {Number(campaign.entryFrom || 0).toLocaleString("en-AE")}
                     </p>
                   </div>
-                  <div className="campaign-stat-card rounded-[14px] border border-[#E5D9C3] p-2.5 shadow-[0_1px_3px_rgba(23,19,16,0.08)]">
+                  <div className="campaign-stat-card rounded-[14px] border border-ink p-2.5 shadow-[0_16px_36px_rgba(18,51,50,0.14)]">
                     <p className="text-[0.55rem] font-bold uppercase tracking-[0.11em] text-ink/60">
                       Type
                     </p>
-                    <p className="mt-2 font-display text-xl tracking-tight text-ink">
+                    <p className="mt-2 font-display text-xl uppercase tracking-[-0.04em] text-ink">
                       {campaign.prizeType}
                     </p>
                   </div>
-                  <div className="campaign-stat-card rounded-[14px] border border-[#E5D9C3] p-2.5 shadow-[0_1px_3px_rgba(23,19,16,0.08)]">
+                  <div className="campaign-stat-card rounded-[14px] border border-ink p-2.5 shadow-[0_16px_36px_rgba(18,51,50,0.14)]">
                     <p className="text-[0.55rem] font-bold uppercase tracking-[0.11em] text-ink/60">
                       Draw
                     </p>
-                    <p className="mt-2 font-display text-xl tracking-tight text-ink">
+                    <p className="mt-2 font-display text-xl uppercase tracking-[-0.04em] text-ink">
                       {campaign.campaignType}
                     </p>
                   </div>
@@ -371,11 +369,11 @@ function CampaignPage() {
               </div>
 
               <div className="p-4 sm:p-6 lg:p-7">
-                <div className="campaign-stage-badge inline-flex rounded-full border border-[#E5D9C3] px-3 py-1 text-[0.62rem] font-bold uppercase tracking-[0.12em] text-ink shadow-[0_1px_3px_rgba(23,19,16,0.08)]">
+                <div className="campaign-stage-badge inline-flex rounded-full border border-ink px-3 py-1 text-[0.62rem] font-bold uppercase tracking-[0.12em] text-ink shadow-[0_16px_36px_rgba(18,51,50,0.14)]">
                   Lucky Strike draw
                 </div>
 
-                <h1 className="mt-4 font-display text-[2.2rem] leading-[0.9] tracking-tight text-ink sm:text-[2.8rem] lg:text-[3.5rem]">
+                <h1 className="mt-4 font-display text-[2.2rem] uppercase leading-[0.9] tracking-[-0.06em] text-ink sm:text-[2.8rem] lg:text-[3.5rem]">
                   {formatPrize(campaign)}
                 </h1>
 
@@ -390,20 +388,20 @@ function CampaignPage() {
                 </p>
 
                 <div className="mt-5 grid gap-3 sm:grid-cols-2">
-                  <div className="campaign-stat-card rounded-[18px] border border-[#E5D9C3] p-3 shadow-[0_1px_3px_rgba(23,19,16,0.08)]">
+                  <div className="campaign-stat-card rounded-[18px] border border-ink p-3 shadow-[0_16px_36px_rgba(18,51,50,0.14)]">
                     <p className="text-[0.62rem] font-bold uppercase tracking-[0.12em] text-ink/60">
                       Time left
                     </p>
-                    <p className="mt-2 font-display text-[1.5rem] leading-none tracking-tight text-ink sm:text-[1.8rem]">
+                    <p className="mt-2 font-display text-[1.5rem] uppercase leading-none tracking-[-0.05em] text-ink sm:text-[1.8rem]">
                       {isExpired ? "Closed" : formatCountdown(deadline, now)}
                     </p>
                   </div>
 
-                  <div className="campaign-stat-card rounded-[18px] border border-[#E5D9C3] p-3 shadow-[0_1px_3px_rgba(23,19,16,0.08)]">
+                  <div className="campaign-stat-card rounded-[18px] border border-ink p-3 shadow-[0_16px_36px_rgba(18,51,50,0.14)]">
                     <p className="text-[0.62rem] font-bold uppercase tracking-[0.12em] text-ink/60">
                       Available
                     </p>
-                    <p className="mt-2 font-display text-[1.3rem] leading-none tracking-tight text-ink sm:text-[1.6rem]">
+                    <p className="mt-2 font-display text-[1.3rem] uppercase leading-none tracking-[-0.05em] text-ink sm:text-[1.6rem]">
                       {isLoggedIn
                         ? `${campaign.currency} ${displayedWalletBalance.toLocaleString("en-AE")}`
                         : "Login"}
@@ -411,7 +409,7 @@ function CampaignPage() {
                   </div>
                 </div>
 
-                <div className="mt-5 rounded-[18px] border border-[#E5D9C3] bg-white p-4 shadow-[0_1px_3px_rgba(23,19,16,0.08)]">
+                <div className="mt-5 rounded-[18px] border border-ink bg-white p-4 shadow-[0_16px_36px_rgba(18,51,50,0.14)]">
                   <div className="flex items-center justify-between gap-3 text-[0.7rem] font-bold uppercase tracking-[0.12em] text-ink/70 sm:text-[0.8rem]">
                     <span>Draw date</span>
                     <span>{formatDrawDateTime(campaign.drawDate)}</span>
@@ -433,18 +431,18 @@ function CampaignPage() {
                 <div className="mt-5">
                   <style>{`
                     .glow-entry-button{ 
-                      background: #FF2D78;
-                      box-shadow: 0 20px 42px rgba(255,45,120,0.18), inset 0 0 0 1px rgba(23,19,16,0.18);
-                      border-color: rgba(23,19,16,1);
+                      background:#FFFFFF;
+                      box-shadow: 0 20px 42px rgba(255,61,140,0.18), inset 0 0 0 1px rgba(255,255,255,0.18);
+                      border-color: rgba(23,17,16,1);
                     }
                     .glow-entry-button:hover{ 
                       transform: translateY(-3px);
-                      box-shadow: 0 24px 50px rgba(255,45,120,0.25), inset 0 0 0 1px rgba(23,19,16,0.22);
+                      box-shadow: 0 24px 50px rgba(255,61,140,0.25), inset 0 0 0 1px rgba(255,255,255,0.22);
                     }
                     .glow-entry-button:active{ transform: translateY(-1px); }
                     .glow-entry-button .shine{ 
                       position:absolute; top:0; left:-60%; width:60%; height:100%;
-                      background: linear-gradient(90deg, rgba(23,19,16,0) 0%, rgba(23,19,16,0.55) 50%, rgba(23,19,16,0) 100%);
+                      background:#FFFFFF;
                       transform: skewX(-20deg);
                       animation: shineMove 2.2s linear infinite;
                       pointer-events:none;
@@ -457,9 +455,9 @@ function CampaignPage() {
                     type="button"
                     disabled={isExpired}
                     onClick={openTicketModal}
-                    className={`campaign-cta relative overflow-hidden flex w-full items-center justify-center rounded-[18px] border border-[#E5D9C3] px-3 py-3 font-display text-[1rem] tracking-tight transition-all duration-200 sm:rounded-[22px] sm:px-5 sm:py-4 sm:text-[1.5rem] ${
+                    className={`campaign-cta relative overflow-hidden flex w-full items-center justify-center rounded-[18px] border border-ink px-3 py-3 font-display text-[1rem] uppercase tracking-[0.06em] transition-all duration-200 sm:rounded-[22px] sm:px-5 sm:py-4 sm:text-[1.5rem] ${
                       isExpired
-                        ? "cursor-not-allowed bg-[#E5D9C3] text-ink/50 opacity-80"
+                        ? "cursor-not-allowed bg-[#d9d7d6] text-ink/50 opacity-80"
                         : "glow-entry-button text-white"
                     }`}
                   >
@@ -475,7 +473,7 @@ function CampaignPage() {
             </div>
           </div>
 
-          <div className="mt-6 rounded-[22px] border border-[#E5D9C3] bg-[#FFFFFF] p-4 shadow-[0_1px_3px_rgba(23,19,16,0.08)] sm:mt-8 sm:rounded-[28px] sm:p-6 sm:shadow-[0_1px_3px_rgba(23,19,16,0.08)]">
+          <div className="mt-6 rounded-[22px] border border-ink bg-white p-4 shadow-[0_16px_36px_rgba(18,51,50,0.14)] sm:mt-8 sm:rounded-[28px] sm:p-6 sm:shadow-[0_16px_36px_rgba(18,51,50,0.14)]">
             <p className="text-base leading-relaxed text-ink sm:text-lg">
               Dream Big! The possibilities are endless. Whether you&apos;re
               dreaming of a holiday, making a statement purchase or starting a
@@ -486,11 +484,11 @@ function CampaignPage() {
         </section>
 
         {ticketModalOpen ? (
-          <div className="fixed inset-0 z-[110] flex items-center justify-center bg-[#171310]/65 p-4 backdrop-blur-[2px]">
-            <div className="campaign-modal-card w-full max-w-md rounded-[26px] border border-[#E5D9C3] p-4 shadow-[4px_4px_0_rgba(23,19,16,0.90),0_16px_32px_rgba(23,19,16,0.12)] sm:p-6">
+          <div className="fixed inset-0 z-[110] flex items-center justify-center bg-[#123332]/65 p-4 backdrop-blur-[2px]">
+            <div className="campaign-modal-card w-full max-w-md rounded-[26px] border border-ink p-4 shadow-[0_16px_36px_rgba(18,51,50,0.14)] sm:p-6">
               <div className="mb-4 flex items-start justify-between gap-3">
                 <div>
-                  <p className="font-display text-[1.4rem] leading-none text-ink sm:text-[1.7rem]">
+                  <p className="font-display text-[1.4rem] uppercase leading-none text-ink sm:text-[1.7rem]">
                     {ticketStage === "quantity"
                       ? "Select quantity"
                       : "Confirm purchase"}
@@ -505,7 +503,7 @@ function CampaignPage() {
                 <button
                   type="button"
                   onClick={resetTicketModal}
-                  className="flex h-9 w-9 items-center justify-center rounded-full border border-[#E5D9C3] bg-[#FFF8EC] text-xl font-bold text-ink"
+                  className="flex h-9 w-9 items-center justify-center rounded-full border border-ink bg-[#FFFFFF] text-xl font-bold text-ink"
                   aria-label="Close ticket modal"
                 >
                   ×
@@ -514,7 +512,7 @@ function CampaignPage() {
 
               {ticketStage === "quantity" ? (
                 <div className="space-y-4">
-                  <div className="rounded-[16px] border border-[#E5D9C3] bg-[#FFF8EC] p-4">
+                  <div className="rounded-[16px] border border-ink bg-[#FFFFFF] p-4">
                     <div className="mb-2 flex items-center justify-between text-[0.7rem] font-bold uppercase tracking-[0.1em] text-ink/70">
                       <span>Ticket price</span>
                       <span>
@@ -525,7 +523,7 @@ function CampaignPage() {
                       </span>
                     </div>
 
-                    <div className="flex items-center justify-between gap-3 rounded-[14px] border border-[#E5D9C3] bg-white p-3">
+                    <div className="flex items-center justify-between gap-3 rounded-[14px] border border-ink bg-white p-3">
                       <button
                         type="button"
                         onClick={() =>
@@ -533,7 +531,7 @@ function CampaignPage() {
                             Math.max(1, current - 1),
                           )
                         }
-                        className="campaign-number-btn flex h-10 w-10 items-center justify-center rounded-full border border-[#E5D9C3] text-2xl font-bold text-ink"
+                        className="campaign-number-btn flex h-10 w-10 items-center justify-center rounded-full border border-ink text-2xl font-bold text-ink"
                       >
                         −
                       </button>
@@ -552,14 +550,14 @@ function CampaignPage() {
                         onClick={() =>
                           setTicketQuantity((current) => current + 1)
                         }
-                        className="campaign-number-btn flex h-10 w-10 items-center justify-center rounded-full border border-[#E5D9C3] text-2xl font-bold text-ink"
+                        className="campaign-number-btn flex h-10 w-10 items-center justify-center rounded-full border border-ink text-2xl font-bold text-ink"
                       >
                         +
                       </button>
                     </div>
                   </div>
 
-                  <div className="rounded-[16px] border border-[#E5D9C3] bg-[#FFF8EC] p-4">
+                  <div className="rounded-[16px] border border-ink bg-[#f5f3ef] p-4">
                     <div className="flex items-center justify-between text-sm font-bold text-ink/70">
                       <span>Available balance</span>
                       <span>
@@ -577,7 +575,7 @@ function CampaignPage() {
                   </div>
 
                   {ticketError ? (
-                    <p className="rounded-[12px] border border-red bg-[#FFF8EC] p-2 text-sm font-bold text-red">
+                    <p className="rounded-[12px] border border-red bg-[#FFFFFF] p-2 text-sm font-bold text-red">
                       {ticketError}
                     </p>
                   ) : null}
@@ -585,20 +583,20 @@ function CampaignPage() {
                   <button
                     type="button"
                     onClick={handleQuantityNext}
-                    className="campaign-action-btn w-full rounded-[16px] border border-[#E5D9C3] px-4 py-3 font-display text-lg tracking-tight text-white shadow-[0_1px_3px_rgba(23,19,16,0.08)] transition-transform hover:-translate-y-0.5"
+                    className="campaign-action-btn w-full rounded-[16px] border border-ink px-4 py-3 font-display text-lg uppercase tracking-[0.08em] text-white shadow-[0_16px_36px_rgba(18,51,50,0.14)] transition-transform hover:-translate-y-0.5"
                   >
                     Buy
                   </button>
                 </div>
               ) : (
                 <div className="space-y-4">
-                  <div className="rounded-[16px] border border-[#E5D9C3] bg-[#FFF8EC] p-4 text-sm font-bold text-ink">
+                  <div className="rounded-[16px] border border-ink bg-[#F6EBC8] p-4 text-sm font-bold text-ink">
                     You are about to pay for{" "}
                     <span className="font-bold">{ticketQuantity}</span> ticket
                     {ticketQuantity > 1 ? "s" : ""} using your wallet.
                   </div>
 
-                  <div className="rounded-[16px] border border-[#E5D9C3] bg-[#FFF8EC] p-4 text-sm font-bold text-ink/75">
+                  <div className="rounded-[16px] border border-ink bg-[#FFFFFF] p-4 text-sm font-bold text-ink/75">
                     <div className="flex items-center justify-between">
                       <span>Tickets</span>
                       <span>{ticketQuantity}</span>
@@ -622,7 +620,7 @@ function CampaignPage() {
                   </div>
 
                   {ticketError ? (
-                    <p className="rounded-[12px] border border-red bg-[#FFF8EC] p-2 text-sm font-bold text-red">
+                    <p className="rounded-[12px] border border-red bg-[#FFFFFF] p-2 text-sm font-bold text-red">
                       {ticketError}
                     </p>
                   ) : null}
@@ -634,7 +632,7 @@ function CampaignPage() {
                         setTicketStage("quantity");
                         setTicketError("");
                       }}
-                      className="flex-1 rounded-[14px] border border-[#E5D9C3] bg-[#FFF8EC] px-4 py-3 font-display text-base tracking-tight text-ink"
+                      className="flex-1 rounded-[14px] border border-ink bg-[#FFFFFF] px-4 py-3 font-display text-base uppercase tracking-[0.06em] text-ink"
                     >
                       Back
                     </button>
@@ -642,7 +640,7 @@ function CampaignPage() {
                       type="button"
                       onClick={handleBuyTickets}
                       disabled={buyingTickets}
-                      className="flex-1 rounded-[14px] border border-[#E5D9C3] bg-[#1E9E6A] px-4 py-3 font-display text-base tracking-tight text-white shadow-[0_1px_3px_rgba(23,19,16,0.08)] disabled:cursor-not-allowed disabled:opacity-70"
+                      className="flex-1 rounded-[14px] border border-ink bg-[#1fbf73] px-4 py-3 font-display text-base uppercase tracking-[0.06em] text-white shadow-[0_16px_36px_rgba(18,51,50,0.14)] disabled:cursor-not-allowed disabled:opacity-70"
                     >
                       {buyingTickets ? "Processing..." : "Pay now"}
                     </button>

@@ -88,13 +88,13 @@ export function ToastProvider({ children }: { children: ReactNode }) {
           <div
             key={item.id}
             className={[
-              "pointer-events-auto transform rounded-[18px] border-[1.5px] border-[#2A211C] bg-paper p-3 shadow-[0_1px_3px_rgba(23,19,16,0.16)] transition-all duration-180 ease-out",
+              "pointer-events-auto transform rounded-[18px] border border-ink bg-paper p-3 shadow-[0_16px_36px_rgba(18,51,50,0.14)] transition-all duration-180 ease-out",
               item.closing
                 ? "-translate-y-3 scale-[0.97] opacity-0"
                 : "translate-y-0 scale-100 opacity-100",
-              item.variant === "success" ? "bg-[#FFE7F0]" : "",
+              item.variant === "success" ? "bg-[#f4ffea]" : "",
               item.variant === "error" ? "bg-[#FFFFFF]" : "",
-              item.variant === "info" ? "bg-[#FFFFFF]" : "",
+              item.variant === "info" ? "bg-[#F6EBC8]" : "",
             ].join(" ")}
             style={{
               animation: item.closing ? "none" : "toast-in-top 0.22s ease-out",
@@ -102,7 +102,7 @@ export function ToastProvider({ children }: { children: ReactNode }) {
           >
             <div className="flex items-start justify-between gap-3">
               <div>
-                <p className="font-display text-lg leading-none text-ink">
+                <p className="font-display text-lg leading-none uppercase text-ink">
                   {item.title}
                 </p>
                 {item.message ? (
@@ -114,10 +114,10 @@ export function ToastProvider({ children }: { children: ReactNode }) {
 
               <div
                 className={[
-                  "mt-0.5 h-3 w-3 shrink-0 rounded-full border-[1.5px] border-[#2A211C]",
-                  item.variant === "success" ? "bg-[#1E9E6A]" : "",
-                  item.variant === "error" ? "bg-[#FF2D78]" : "",
-                  item.variant === "info" ? "bg-[#FFE7F0]" : "",
+                  "mt-0.5 h-3 w-3 shrink-0 rounded-full border border-ink",
+                  item.variant === "success" ? "bg-[#1fbf73]" : "",
+                  item.variant === "error" ? "bg-[#FF5A3C]" : "",
+                  item.variant === "info" ? "bg-[#C9A227]" : "",
                 ].join(" ")}
               />
             </div>
