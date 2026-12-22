@@ -110,25 +110,25 @@ export default function SupportTab() {
   };
 
   return (
-    <div className="rounded-2xl border border-[#FBE9E2] bg-[#123332] p-5 shadow-sm sm:p-6">
-      <div className="mb-6 flex flex-col gap-3 border-b border-[#EFE6D2] pb-4 sm:flex-row sm:items-end sm:justify-between">
+    <div className="rounded-2xl border border-[#FFE7F0] bg-white p-5 shadow-sm sm:p-6">
+      <div className="mb-6 flex flex-col gap-3 border-b border-[#F1F1F3] pb-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <p className="text-[0.68rem] font-bold uppercase tracking-[0.18em] text-[#123332]/70">
+          <p className="text-[0.68rem] font-bold uppercase tracking-[0.18em] text-[#141416]/70">
             Help center
           </p>
-          <h2 className="mt-2 font-display text-[2rem] uppercase leading-none tracking-[-0.06em] text-ink sm:text-[2.5rem]">
+          <h2 className="mt-2 font-display text-[2rem] leading-none tracking-[-0.06em] text-ink sm:text-[2.5rem]">
             Support
           </h2>
         </div>
 
-        <div className="rounded-full border border-[#EFE6D2] bg-[#fff2be] px-3 py-1.5 text-[0.62rem] font-bold uppercase tracking-[0.16em] text-ink/80">
+        <div className="rounded-full border border-[#F1F1F3] bg-[#fff2be] px-3 py-1.5 text-[0.62rem] font-bold uppercase tracking-[0.16em] text-ink/80">
           Priority support
         </div>
       </div>
 
       <div className="grid gap-5 xl:grid-cols-[1.2fr_0.8fr]">
-        <section className="rounded-2xl border border-[#EFE6D2] bg-white/80 p-4 sm:p-5">
-          <h3 className="font-display text-[1.5rem] uppercase leading-none tracking-[-0.05em] text-ink">
+        <section className="rounded-2xl border border-[#F1F1F3] bg-white/80 p-4 sm:p-5">
+          <h3 className="font-display text-[1.5rem] leading-none tracking-[-0.05em] text-ink">
             FAQs
           </h3>
 
@@ -139,7 +139,7 @@ export default function SupportTab() {
               return (
                 <div
                   key={faq.question}
-                  className="overflow-hidden rounded-xl border border-[#EFE6D2] bg-[#FFFFFF] transition-colors duration-200 hover:border-[#f4b7cb]"
+                  className="overflow-hidden rounded-xl border border-[#F1F1F3] bg-[#FFFFFF] transition-colors duration-200 hover:border-[#f4b7cb]"
                 >
                   <button
                     type="button"
@@ -149,7 +149,7 @@ export default function SupportTab() {
                     <span className="text-base font-medium leading-6 text-ink sm:text-lg">
                       {faq.question}
                     </span>
-                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[#EFE6D2] bg-white text-lg font-bold text-[#123332] transition-transform duration-300">
+                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[#F1F1F3] bg-white text-lg font-bold text-[#141416] transition-transform duration-300">
                       <span className={isOpen ? "rotate-45" : "rotate-0"}>
                         +
                       </span>
@@ -164,7 +164,7 @@ export default function SupportTab() {
                     }`}
                   >
                     <div className="overflow-hidden">
-                      <div className="border-t border-[#EFE6D2] bg-[#fffdfd] px-4 pb-4 pt-3 text-sm leading-6 text-ink/75 sm:px-5">
+                      <div className="border-t border-[#F1F1F3] bg-[#fffdfd] px-4 pb-4 pt-3 text-sm leading-6 text-ink/75 sm:px-5">
                         {faq.answer}
                       </div>
                     </div>
@@ -176,8 +176,8 @@ export default function SupportTab() {
         </section>
 
         <aside className="space-y-4">
-          <div className="rounded-2xl border border-[#EFE6D2] bg-[#f7f9ff] p-4">
-            <h3 className="font-display text-[1.3rem] uppercase leading-none tracking-[-0.04em] text-ink">
+          <div className="rounded-2xl border border-[#F1F1F3] bg-[#f7f9ff] p-4">
+            <h3 className="font-display text-[1.3rem] leading-none tracking-[-0.04em] text-ink">
               Contact
             </h3>
             <div className="mt-4 space-y-3">
@@ -204,7 +204,7 @@ export default function SupportTab() {
                       rel={
                         card.href.startsWith("http") ? "noreferrer" : undefined
                       }
-                      className="block rounded-xl border border-[#EFE6D2] bg-white px-3 py-3 transition-colors duration-200 hover:border-[#123332] hover:bg-[#FFFFFF]"
+                      className="block rounded-xl border border-[#F1F1F3] bg-white px-3 py-3 transition-colors duration-200 hover:border-[#E6E6EA] hover:bg-[#FFFFFF]"
                     >
                       {content}
                     </a>
@@ -214,7 +214,7 @@ export default function SupportTab() {
                 return (
                   <div
                     key={card.label}
-                    className="rounded-xl border border-[#EFE6D2] bg-white px-3 py-3"
+                    className="rounded-xl border border-[#F1F1F3] bg-white px-3 py-3"
                   >
                     {content}
                   </div>
@@ -223,8 +223,8 @@ export default function SupportTab() {
             </div>
           </div>
 
-          <div className="rounded-2xl border border-[#EFE6D2] bg-[#fff7ea] p-4">
-            <h3 className="font-display text-[1.3rem] uppercase leading-none tracking-[-0.04em] text-ink">
+          <div className="rounded-2xl border border-[#F1F1F3] bg-[#fff7ea] p-4">
+            <h3 className="font-display text-[1.3rem] leading-none tracking-[-0.04em] text-ink">
               Need help urgently?
             </h3>
             <p className="mt-3 text-sm leading-6 text-ink/75">
@@ -236,9 +236,9 @@ export default function SupportTab() {
         </aside>
       </div>
 
-      <section className="mt-6 rounded-2xl border border-[#EFE6D2] bg-white/80 p-4 sm:p-5">
+      <section className="mt-6 rounded-2xl border border-[#F1F1F3] bg-white/80 p-4 sm:p-5">
         <div className="mb-4">
-          <h3 className="font-display text-[1.5rem] uppercase leading-none tracking-[-0.05em] text-ink">
+          <h3 className="font-display text-[1.5rem] leading-none tracking-[-0.05em] text-ink">
             Report an issue
           </h3>
           <p className="mt-2 text-sm text-ink/70">
@@ -257,7 +257,7 @@ export default function SupportTab() {
               <select
                 value={issueType}
                 onChange={(event) => setIssueType(event.target.value)}
-                className="h-[48px] w-full rounded-xl border border-[#EFE6D2] bg-white px-3 text-sm font-medium text-ink outline-none transition-colors duration-200 focus:border-[#123332]"
+                className="h-[48px] w-full rounded-xl border border-[#F1F1F3] bg-white px-3 text-sm font-medium text-ink outline-none transition-colors duration-200 focus:border-[#E6E6EA]"
               >
                 <option value="ticket">Ticket issue</option>
                 <option value="wallet">Wallet / payment issue</option>
@@ -277,7 +277,7 @@ export default function SupportTab() {
                 value={subject}
                 onChange={(event) => setSubject(event.target.value)}
                 placeholder="Describe the issue briefly"
-                className="h-[48px] w-full rounded-xl border border-[#EFE6D2] bg-white px-3 text-sm font-medium text-ink outline-none transition-colors duration-200 placeholder:text-ink/40 focus:border-[#123332]"
+                className="h-[48px] w-full rounded-xl border border-[#F1F1F3] bg-white px-3 text-sm font-medium text-ink outline-none transition-colors duration-200 placeholder:text-ink/40 focus:border-[#E6E6EA]"
               />
             </label>
           </div>
@@ -291,7 +291,7 @@ export default function SupportTab() {
               onChange={(event) => setMessage(event.target.value)}
               rows={5}
               placeholder="Tell us what happened, what you expected, and any relevant draw or payment details."
-              className="w-full rounded-xl border border-[#EFE6D2] bg-white px-3 py-3 text-sm font-medium text-ink outline-none transition-colors duration-200 placeholder:text-ink/40 focus:border-[#123332]"
+              className="w-full rounded-xl border border-[#F1F1F3] bg-white px-3 py-3 text-sm font-medium text-ink outline-none transition-colors duration-200 placeholder:text-ink/40 focus:border-[#E6E6EA]"
             />
           </label>
 
@@ -303,7 +303,7 @@ export default function SupportTab() {
             <button
               type="submit"
               disabled={isSubmitting || !subject.trim() || !message.trim()}
-              className="rounded-xl bg-[#123332] px-5 py-2.5 text-sm font-bold uppercase tracking-[0.08em] text-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md disabled:cursor-not-allowed disabled:opacity-60"
+              className="rounded-xl bg-[#FF2D78] px-5 py-2.5 text-sm font-bold uppercase tracking-[0.08em] text-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md disabled:cursor-not-allowed disabled:opacity-60"
             >
               {isSubmitting ? "Sending..." : "Send support request"}
             </button>

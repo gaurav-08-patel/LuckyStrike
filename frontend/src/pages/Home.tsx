@@ -224,7 +224,7 @@ function Home() {
       {isAdmin ? (
         <Link
           to="/admin/overview"
-          className="admin-floating-button fixed right-4 top-[5.5rem] z-50 inline-flex items-center gap-2 rounded-[14px] border-2 border-[#E64A2E] bg-[#123332] px-4 py-2.5 text-[0.62rem] font-bold uppercase tracking-[0.08em] text-white shadow-[0_16px_36px_rgba(18,51,50,0.14)] md:right-6"
+          className="admin-floating-button fixed right-4 top-[5.5rem] z-50 inline-flex items-center gap-2 rounded-[14px] border-2 border-[#D81B60] bg-[#FF2D78] px-4 py-2.5 text-[0.62rem] font-bold uppercase tracking-[0.08em] text-white shadow-[0_16px_36px_rgba(20,20,22,0.14)] md:right-6"
         >
           Admin Panel
         </Link>
@@ -232,7 +232,7 @@ function Home() {
 
       <section
         id="hero"
-        className="relative overflow-hidden border-b-4 border-[#C9A227] bg-[#123332] text-[#FAF6EF]"
+        className="relative overflow-hidden border-b border-[#E6E6EA] bg-white text-[#141416]"
       >
         <div className="absolute inset-0 overflow-hidden">
           {heroSlides.map((slide, index) => (
@@ -249,11 +249,11 @@ function Home() {
                 alt={slide.alt}
                 className="h-full w-full object-cover"
               />
-              <div className="absolute inset-0 bg-[#123332]/75" />
+              <div className="absolute inset-0 bg-white/90" />
             </div>
           ))}
 
-          <div className="absolute left-[-8%] top-[-10%] h-64 w-64 rounded-full bg-yellow/45" />
+          <div className="absolute left-[-8%] top-[-10%] h-64 w-64 rounded-full bg-yellow/20" />
           <div className="absolute right-[8%] top-[10%] h-56 w-56 rounded-full bg-pink/20" />
           <div className="absolute bottom-[-8%] left-[24%] h-40 w-40 rounded-full bg-red/15" />
         </div>
@@ -264,10 +264,10 @@ function Home() {
               <span className="ticket-chip mb-5 px-4 py-2">
                 {heroSlides[activeSlide].tag}
               </span>
-              <h1 className="max-w-xl font-display text-[3rem] leading-[1.02] text-[#FAF6EF] sm:text-[4.6rem]">
+              <h1 className="max-w-xl font-display text-[3rem] leading-[1.02] text-[#141416] sm:text-[4.6rem]">
                 Your 
                 <span
-                  className="italic text-[#E3C766]"
+                  className="italic text-[#FF2D78]"
                   
                 >
                   lucky
@@ -275,7 +275,7 @@ function Home() {
                 <br />
                 number is<br/>waiting.
               </h1>
-              <p className="mt-6 max-w-xl text-[1rem] font-medium leading-[1.6] text-[#FAF6EF]/85 sm:text-[1.15rem]">
+              <p className="mt-6 max-w-xl text-[1rem] font-medium leading-[1.6] text-[#141416]/85 sm:text-[1.15rem]">
                 Grab an entry, hold your ticket, and watch the draw happen live.
                 Simple as that.
               </p>
@@ -296,7 +296,7 @@ function Home() {
               </div>
             </div>
 
-            <div className="min-[900px]:justify-self-end min-[900px]:w-full max-w-md rotate-1 rounded-[24px] border border-[#C9A227] bg-[#FAF6EF] p-5 text-ink shadow-[0_30px_60px_rgba(0,0,0,0.35)]">
+            <div className="min-[900px]:justify-self-end min-[900px]:w-full max-w-md rounded-[24px] border border-[#FFB020] bg-[#F7F7F8] p-5 text-ink shadow-[0_30px_60px_rgba(0,0,0,0.35)]">
               <p className="eyebrow">Featured draw</p>
               <img src={campaigns[0]?.image || heroSlides[activeSlide].src} alt={campaigns[0]?.title || heroSlides[activeSlide].alt} className="mt-4 h-52 w-full rounded-2xl object-cover" />
               <div className="perforation mt-5 pt-4 flex items-end justify-between gap-4">
@@ -309,13 +309,13 @@ function Home() {
         </div>
 
         <div className="absolute bottom-6 left-1/2 z-20 -translate-x-1/2">
-          <div className="flex items-center gap-3 rounded-full border border-ink bg-paper/90 px-3 py-2 shadow-[0_16px_36px_rgba(18,51,50,0.14)] backdrop-blur-[1px]">
+          <div className="flex items-center gap-3 rounded-full border border-[#E6E6EA] bg-paper/90 px-3 py-2 shadow-[0_16px_36px_rgba(20,20,22,0.14)] backdrop-blur-[1px]">
             {heroSlides.map((slide, index) => (
               <button
                 key={slide.alt}
                 type="button"
                 aria-label={`View slide ${index + 1}`}
-                className={`cursor-pointer h-2.5 rounded-full border-2 border-ink transition-all duration-300 ${
+                className={`cursor-pointer h-2.5 rounded-full border-2 border-[#E6E6EA] transition-all duration-300 ${
                   index === activeSlide ? "w-12 bg-red" : "w-3 bg-yellow"
                 }`}
                 onClick={() => setActiveSlide(index)}
@@ -325,7 +325,7 @@ function Home() {
         </div>
       </section>
 
-      <section className="border-b border-[#123332]/15 bg-[#F3EAD8]"><div className="page-wrap grid grid-cols-2 gap-6 py-8 text-center sm:grid-cols-4">{[["01","Pick a draw"],["02","Get your entry"],["03","Watch it live"],["04","Claim the prize"]].map(([n,t])=>(<div key={n}><p className="font-display text-2xl text-[#B07E10]">{n}</p><p className="mt-1 text-sm font-bold">{t}</p></div>))}</div></section>
+      <section className="border-b border-[#E6E6EA] bg-[#F1F1F3]"><div className="page-wrap grid grid-cols-2 gap-6 py-8 text-center sm:grid-cols-4">{[["01","Pick a draw"],["02","Get your entry"],["03","Watch it live"],["04","Claim the prize"]].map(([n,t])=>(<div key={n}><p className="font-display text-2xl text-[#FF2D78]">{n}</p><p className="mt-1 text-sm font-bold">{t}</p></div>))}</div></section>
       <section id="draw" className="bg-paper py-14 sm:py-16">
         <div className="page-wrap">
           <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
@@ -344,9 +344,9 @@ function Home() {
                     key={tab}
                     type="button"
                     onClick={() => setActiveTab(tab)}
-                    className={`shrink-0 cursor-pointer rounded-full border border-ink px-4 py-2 text-xs font-bold whitespace-nowrap transition-all duration-150 sm:px-4 sm:text-sm ${
+                    className={`shrink-0 cursor-pointer rounded-full border border-[#E6E6EA] px-4 py-2 text-xs font-bold whitespace-nowrap transition-all duration-150 sm:px-4 sm:text-sm ${
                       activeTab === tab
-                        ? "bg-[#123332] text-[#F6EBC8] border-[#C9A227]"
+                        ? "bg-[#FF2D78] text-white border-[#FFB020]"
                         : "bg-white text-ink hover:-translate-y-0.5"
                     }`}
                   >
@@ -360,7 +360,7 @@ function Home() {
           <div className="mb-5 flex justify-end">
             <Link
               to="/campaigns"
-              className="inline-flex items-center justify-center rounded-full border border-[#C9A227] bg-white px-4 py-2 text-xs font-bold uppercase tracking-[0.12em] text-ink shadow-[0_16px_36px_rgba(18,51,50,0.14)] transition-transform duration-150 hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center rounded-full border border-[#FFB020] bg-white px-4 py-2 text-xs font-bold uppercase tracking-[0.12em] text-ink shadow-[0_16px_36px_rgba(20,20,22,0.14)] transition-transform duration-150 hover:-translate-y-0.5"
             >
               Show All
             </Link>
@@ -368,8 +368,8 @@ function Home() {
 
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {filteredCampaigns.length === 0 ? (
-              <div className="sm:col-span-2 lg:col-span-3 rounded-[28px] border border-ink bg-white p-8 text-center shadow-[0_16px_36px_rgba(18,51,50,0.14)]">
-                <p className="font-display text-2xl uppercase tracking-[0.06em] text-ink sm:text-3xl">
+              <div className="sm:col-span-2 lg:col-span-3 rounded-[28px] border border-[#E6E6EA] bg-white p-8 text-center shadow-[0_16px_36px_rgba(20,20,22,0.14)]">
+                <p className="font-display text-2xl tracking-[0.06em] text-ink sm:text-3xl">
                   No campaigns available
                 </p>
                 <p className="mt-3 text-sm font-medium text-ink/70 sm:text-base">
@@ -392,7 +392,7 @@ function Home() {
                   ? "bg-ink text-paper"
                   : showCountdown
                     ? "bg-red text-white"
-                    : "bg-[#2F7D5B] text-[#123332]";
+                    : "bg-[#178A50] text-[#141416]";
 
                 const routeId = campaign.draw_code || campaign.id;
 
@@ -401,7 +401,7 @@ function Home() {
                     <article className="real-ticket mt-8 h-full overflow-visible transition-transform duration-150 hover:-translate-y-1">
                       <div className="absolute left-5 -top-7 z-10 -translate-y-1/2 max-sm:-top-6">
                         <div
-                          className={`inline-flex h-14 w-64 max-w-full items-center justify-center gap-2 rounded-t-2xl border border-ink border-b-0 px-3 py-2 shadow-[0_16px_36px_rgba(18,51,50,0.14)] max-sm:h-10 max-sm:w-48 ${productTone}`}
+                          className={`inline-flex h-14 w-64 max-w-full items-center justify-center gap-2 rounded-t-2xl border border-[#E6E6EA] border-b-0 px-3 py-2 shadow-[0_16px_36px_rgba(20,20,22,0.14)] max-sm:h-10 max-sm:w-48 ${productTone}`}
                         >
                           {isExpired ? (
                             <span className="text-[0.8rem] max-sm:text-[0.6rem] font-bold uppercase tracking-[0.12em]">
@@ -429,10 +429,10 @@ function Home() {
                       </div>
 
                       <div className="flex flex-col gap-3 p-3 pt-7 sm:p-4 sm:pt-8">
-                        <div className="relative overflow-hidden rounded-2xl bg-[#F3EAD8] p-2">
+                        <div className="relative overflow-hidden rounded-2xl bg-[#F1F1F3] p-2">
                           <div className="absolute left-3 top-3 z-10 flex items-center gap-2">
                             {campaign.entriesMultiplier ? (
-                              <span className="border border-ink bg-yellow px-2 py-1 text-[0.62rem] font-bold uppercase text-ink">
+                              <span className="border border-[#E6E6EA] bg-yellow px-2 py-1 text-[0.62rem] font-bold uppercase text-ink">
                                 {campaign.entriesMultiplier}
                               </span>
                             ) : null}
@@ -449,7 +449,7 @@ function Home() {
                           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
                             <div className="flex flex-col gap-1">
                               <div className="flex items-center gap-2 sm:block">
-                                <span className="font-display text-xl italic text-[#B07E10]">
+                                <span className="font-display text-xl italic text-[#FF2D78]">
                                   Win
                                 </span>
                                 <span className="font-display text-[1.7rem] leading-none text-ink sm:mt-1 sm:block">
@@ -463,13 +463,13 @@ function Home() {
 
                             <button
                               type="button"
-                              className="mt-1 inline-flex cursor-pointer items-center justify-center rounded-full bg-[#FF5A3C] px-4 py-2.5 text-[0.7rem] font-bold uppercase tracking-[0.08em] text-white transition-transform duration-150 hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-[0_16px_36px_rgba(18,51,50,0.14)] sm:px-4 sm:py-3 sm:text-[0.7rem]"
+                              className="mt-1 inline-flex cursor-pointer items-center justify-center rounded-full bg-[#FF2D78] px-4 py-2.5 text-[0.7rem] font-bold uppercase tracking-[0.08em] text-white transition-transform duration-150 hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-[0_16px_36px_rgba(20,20,22,0.14)] sm:px-4 sm:py-3 sm:text-[0.7rem]"
                             >
                               Entry from {campaign.entryFrom}
                             </button>
                           </div>
 
-                          <div className="mt-4 flex items-center justify-between gap-3 border-t-4 border-dashed border-ink pt-3 text-[0.78rem] font-bold text-ink/80">
+                          <div className="mt-4 flex items-center justify-between gap-3 border-t-4 border-dashed border-[#E6E6EA] pt-3 text-[0.78rem] font-bold text-ink/80">
                             <span>
                               Draw date: {formatDrawDateTime(campaign.drawDate)}{" "}
                               or earlier
@@ -482,11 +482,11 @@ function Home() {
                           <div className="mt-4 flex items-center justify-between gap-3 text-[0.8rem] font-bold text-ink">
                             <span>
                               {isExpired ? (
-                                <span className="inline-flex items-center border border-ink bg-ink px-3 py-2 text-[1.05rem] font-bold leading-none text-paper shadow-[0_16px_36px_rgba(18,51,50,0.14)]">
+                                <span className="inline-flex items-center border border-[#E6E6EA] bg-ink px-3 py-2 text-[1.05rem] font-bold leading-none text-paper shadow-[0_16px_36px_rgba(20,20,22,0.14)]">
                                   Closed
                                 </span>
                               ) : showCountdown ? (
-                                <span className="inline-flex items-center border border-ink bg-red px-3 py-2 text-[1.05rem] font-bold leading-none text-white shadow-[0_16px_36px_rgba(18,51,50,0.14)]">
+                                <span className="inline-flex items-center border border-[#E6E6EA] bg-red px-3 py-2 text-[1.05rem] font-bold leading-none text-white shadow-[0_16px_36px_rgba(20,20,22,0.14)]">
                                   {formatCountdown(deadline, now)}
                                 </span>
                               ) : (
@@ -502,7 +502,7 @@ function Home() {
                           </div>
                         </div>
                       </div>
-                    <div className="ticket-stub mx-3 mb-3 flex items-center gap-3 px-4 py-3"><span className="stub-code text-[0.6rem] font-bold uppercase">{campaign.draw_code || campaign.id}</span><div className="barcode flex-1" aria-hidden="true" /><span className="rounded-full border border-[#123332] px-3 py-1 text-[0.62rem] font-bold uppercase tracking-[0.18em]">Admit one</span></div>
+                    <div className="ticket-stub mx-3 mb-3 flex items-center gap-3 px-4 py-3"><span className="stub-code text-[0.6rem] font-bold uppercase">{campaign.draw_code || campaign.id}</span><div className="barcode flex-1" aria-hidden="true" /><span className="rounded-full border border-[#E6E6EA] px-3 py-1 text-[0.62rem] font-bold uppercase tracking-[0.18em]">Admit one</span></div>
                     </article>
                   </Link>
                 );

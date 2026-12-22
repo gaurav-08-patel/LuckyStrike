@@ -109,7 +109,7 @@ function CampaignsPage() {
             <p className="text-sm font-bold uppercase tracking-[0.12em] text-pink">
               All draws
             </p>
-            <h1 className="font-display text-[2.3rem] leading-none uppercase text-ink sm:text-[3rem]">
+            <h1 className="font-display text-[2.3rem] leading-none text-ink sm:text-[3rem]">
               Campaigns
             </h1>
           </div>
@@ -121,10 +121,10 @@ function CampaignsPage() {
                   key={tab}
                   type="button"
                   onClick={() => setActiveTab(tab)}
-                  className={`shrink-0 cursor-pointer border border-ink px-3 py-2 text-xs font-bold whitespace-nowrap transition-all duration-150 sm:px-4 sm:text-sm ${
+                  className={`shrink-0 cursor-pointer border border-[#E6E6EA] px-3 py-2 text-xs font-bold whitespace-nowrap transition-all duration-150 sm:px-4 sm:text-sm ${
                     activeTab === tab
-                      ? "bg-red text-white shadow-[0_16px_36px_rgba(18,51,50,0.14)]"
-                      : "bg-paper text-ink shadow-[0_16px_36px_rgba(18,51,50,0.14)] hover:-translate-y-0.5"
+                      ? "bg-red text-white shadow-[0_16px_36px_rgba(20,20,22,0.14)]"
+                      : "bg-paper text-ink shadow-[0_16px_36px_rgba(20,20,22,0.14)] hover:-translate-y-0.5"
                   }`}
                 >
                   {tab}
@@ -135,14 +135,14 @@ function CampaignsPage() {
         </div>
 
         {loading ? (
-          <div className="rounded-[28px] border border-ink bg-[#FFFFFF] p-8 text-center shadow-[0_16px_36px_rgba(18,51,50,0.14)]">
-            <p className="font-display text-2xl uppercase tracking-[0.06em] text-ink sm:text-3xl">
+          <div className="rounded-[28px] border border-[#E6E6EA] bg-[#FFFFFF] p-8 text-center shadow-[0_16px_36px_rgba(20,20,22,0.14)]">
+            <p className="font-display text-2xl tracking-[0.06em] text-ink sm:text-3xl">
               Loading campaigns...
             </p>
           </div>
         ) : campaigns.length === 0 ? (
-          <div className="rounded-[28px] border border-ink bg-[#FFFFFF] p-8 text-center shadow-[0_16px_36px_rgba(18,51,50,0.14)]">
-            <p className="font-display text-2xl uppercase tracking-[0.06em] text-ink sm:text-3xl">
+          <div className="rounded-[28px] border border-[#E6E6EA] bg-[#FFFFFF] p-8 text-center shadow-[0_16px_36px_rgba(20,20,22,0.14)]">
+            <p className="font-display text-2xl tracking-[0.06em] text-ink sm:text-3xl">
               No campaigns available
             </p>
           </div>
@@ -162,16 +162,16 @@ function CampaignsPage() {
                 ? "bg-ink text-paper"
                 : showCountdown
                   ? "bg-red text-white"
-                  : "bg-[#2F7D5B] text-[#123332]";
+                  : "bg-[#178A50] text-[#141416]";
 
               const routeId = campaign.draw_code || campaign.id;
 
               return (
                 <Link to={`/${routeId}`} key={routeId}>
-                  <article className="relative mt-12 overflow-visible rounded-3xl border border-ink bg-[#FFFFFF] shadow-[0_16px_36px_rgba(18,51,50,0.14)] transition-transform duration-150 hover:-translate-y-1 sm:mt-16">
+                  <article className="relative mt-12 overflow-visible rounded-3xl border border-[#E6E6EA] bg-[#FFFFFF] shadow-[0_16px_36px_rgba(20,20,22,0.14)] transition-transform duration-150 hover:-translate-y-1 sm:mt-16">
                     <div className="absolute left-5 -top-7 z-10 -translate-y-1/2 max-sm:-top-6">
                       <div
-                        className={`inline-flex h-14 w-64 max-w-full items-center justify-center gap-2 rounded-t-2xl border border-ink border-b-0 px-3 py-2 shadow-[0_16px_36px_rgba(18,51,50,0.14)] max-sm:h-10 max-sm:w-48 ${productTone}`}
+                        className={`inline-flex h-14 w-64 max-w-full items-center justify-center gap-2 rounded-t-2xl border border-[#E6E6EA] border-b-0 px-3 py-2 shadow-[0_16px_36px_rgba(20,20,22,0.14)] max-sm:h-10 max-sm:w-48 ${productTone}`}
                       >
                         {isExpired ? (
                           <span className="text-[0.8rem] max-sm:text-[0.6rem] font-bold uppercase tracking-[0.12em]">
@@ -199,10 +199,10 @@ function CampaignsPage() {
                     </div>
 
                     <div className="grid gap-3 p-2 pt-6 sm:gap-4 sm:p-3 sm:pt-7 md:grid-cols-[0.95fr_1.35fr] md:p-4 md:pt-8">
-                      <div className="relative overflow-hidden rounded-3xl border border-ink bg-paper p-2 sm:p-3">
+                      <div className="relative overflow-hidden rounded-3xl border border-[#E6E6EA] bg-paper p-2 sm:p-3">
                         <div className="absolute left-3 top-3 z-10 flex items-center gap-2">
                           {campaign.entriesMultiplier ? (
-                            <span className="border border-ink bg-yellow px-2 py-1 text-[0.62rem] font-bold uppercase text-ink">
+                            <span className="border border-[#E6E6EA] bg-yellow px-2 py-1 text-[0.62rem] font-bold uppercase text-ink">
                               {campaign.entriesMultiplier}
                             </span>
                           ) : null}
@@ -219,10 +219,10 @@ function CampaignsPage() {
                         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
                           <div className="flex flex-col gap-1">
                             <div className="flex items-center gap-2 sm:block">
-                              <span className="font-display text-[1.5rem] leading-none uppercase text-red sm:text-[2rem]">
+                              <span className="font-display text-[1.5rem] leading-none text-red sm:text-[2rem]">
                                 Win
                               </span>
-                              <span className="font-display text-[1.35rem] leading-none uppercase text-ink sm:mt-2 sm:block sm:text-[1.75rem]">
+                              <span className="font-display text-[1.35rem] leading-none text-ink sm:mt-2 sm:block sm:text-[1.75rem]">
                                 {formatPrize(campaign)}
                               </span>
                             </div>
@@ -233,13 +233,13 @@ function CampaignsPage() {
 
                           <button
                             type="button"
-                            className="mt-1 inline-flex cursor-pointer items-center justify-center border border-ink bg-[#123332] px-3 py-2 text-[0.65rem] font-bold uppercase tracking-[0.08em] text-white shadow-[0_16px_36px_rgba(18,51,50,0.14)] transition-transform duration-150 hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-[0_16px_36px_rgba(18,51,50,0.14)] sm:px-4 sm:py-3 sm:text-[0.7rem]"
+                            className="mt-1 inline-flex cursor-pointer items-center justify-center border border-[#E6E6EA] bg-[#FF2D78] px-3 py-2 text-[0.65rem] font-bold uppercase tracking-[0.08em] text-white shadow-[0_16px_36px_rgba(20,20,22,0.14)] transition-transform duration-150 hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-[0_16px_36px_rgba(20,20,22,0.14)] sm:px-4 sm:py-3 sm:text-[0.7rem]"
                           >
                             Entry from {campaign.entryFrom}
                           </button>
                         </div>
 
-                        <div className="mt-4 flex items-center justify-between gap-3 border-t-4 border-dashed border-ink pt-3 text-[0.78rem] font-bold text-ink/80">
+                        <div className="mt-4 flex items-center justify-between gap-3 border-t-4 border-dashed border-[#E6E6EA] pt-3 text-[0.78rem] font-bold text-ink/80">
                           <span>
                             Draw date: {formatDrawDateTime(campaign.drawDate)}{" "}
                             or earlier
@@ -252,11 +252,11 @@ function CampaignsPage() {
                         <div className="mt-4 flex items-center justify-between gap-3 text-[0.8rem] font-bold text-ink">
                           <span>
                             {isExpired ? (
-                              <span className="inline-flex items-center border border-ink bg-ink px-3 py-2 text-[1.05rem] font-bold leading-none text-paper shadow-[0_16px_36px_rgba(18,51,50,0.14)]">
+                              <span className="inline-flex items-center border border-[#E6E6EA] bg-ink px-3 py-2 text-[1.05rem] font-bold leading-none text-paper shadow-[0_16px_36px_rgba(20,20,22,0.14)]">
                                 Closed
                               </span>
                             ) : showCountdown ? (
-                              <span className="inline-flex items-center border border-ink bg-red px-3 py-2 text-[1.05rem] font-bold leading-none text-white shadow-[0_16px_36px_rgba(18,51,50,0.14)]">
+                              <span className="inline-flex items-center border border-[#E6E6EA] bg-red px-3 py-2 text-[1.05rem] font-bold leading-none text-white shadow-[0_16px_36px_rgba(20,20,22,0.14)]">
                                 {formatCountdown(deadline, now)}
                               </span>
                             ) : (
@@ -283,7 +283,7 @@ function CampaignsPage() {
                   type="button"
                   onClick={handleShowMore}
                   disabled={loadingMore}
-                  className="inline-flex items-center justify-center border border-ink bg-[#C9A227] px-5 py-3 text-sm font-bold uppercase tracking-[0.12em] text-ink shadow-[0_16px_36px_rgba(18,51,50,0.14)] transition-transform duration-150 hover:-translate-y-0.5 disabled:cursor-not-allowed disabled:opacity-70"
+                  className="inline-flex items-center justify-center border border-[#E6E6EA] bg-[#FFB020] px-5 py-3 text-sm font-bold uppercase tracking-[0.12em] text-ink shadow-[0_16px_36px_rgba(20,20,22,0.14)] transition-transform duration-150 hover:-translate-y-0.5 disabled:cursor-not-allowed disabled:opacity-70"
                 >
                   {loadingMore ? "Loading..." : "Show more"}
                 </button>

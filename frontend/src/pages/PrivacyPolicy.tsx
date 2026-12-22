@@ -16,7 +16,7 @@ interface SectionProps {
 
 function Section({ number, title, children }: SectionProps) {
   return (
-    <section className="mb-6 border border-ink bg-paper p-6 shadow-[0_16px_36px_rgba(18,51,50,0.14)] md:p-8">
+    <section className="mb-6 border border-[#E6E6EA] bg-paper p-6 shadow-[0_16px_36px_rgba(20,20,22,0.14)] md:p-8">
       <h2 className="mb-4 flex items-start gap-3 font-display text-2xl md:text-3xl">
         <span className="text-red">{number}.</span> {title}
       </h2>
@@ -30,9 +30,9 @@ function Section({ number, title, children }: SectionProps) {
 export default function PrivacyPolicy() {
   return (
     <main className="min-h-screen bg-warm">
-      <div className="border-b border-ink bg-paper">
+      <div className="border-b border-[#E6E6EA] bg-paper">
         <div className="mx-auto max-w-[880px] px-6 py-14 md:px-8">
-          <span className="mb-5 inline-block border border-ink bg-yellow px-4 py-1 text-sm font-bold shadow-[0_16px_36px_rgba(18,51,50,0.14)]">
+          <span className="mb-5 inline-block border border-[#E6E6EA] bg-yellow px-4 py-1 text-sm font-bold shadow-[0_16px_36px_rgba(20,20,22,0.14)]">
             Legal
           </span>
           <h1 className="mb-3 font-display text-4xl md:text-5xl">

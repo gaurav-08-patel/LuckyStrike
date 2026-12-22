@@ -1,5 +1,23 @@
-# LuckyStrike — Premium Draw Club Editorial (frontend-style-1)
+# LuckyStrike — Minimal Modern Light (frontend-style-1)
 
-From-scratch layout + style. Warm ivory #FAF6EF, deep forest #123332, gold #C9A227, coral #FF5A3C CTA. Fraunces serif display + DM Sans. White cards on ivory with forest border + soft shadow, ticket perforation dashed dividers, numbered sections, sticky slim header, forest footer/winners band. No purple/blue gradients, no generic slop. Consistent tokens across public, account and admin. Layout: editorial hero split + featured ticket, stats strip, 3-col draw grid with All/Daily/Weekly/Monthly filters, horizontal how-it-works, winners band, footer.
+Clean, light, minimal. No dark/tinted bands, no generic purple/blue gradients.
 
-Ticket motif: real-ticket cards with side notch cutouts, dashed perforation, gold stub, rotated draw code, barcode stripes, Admit one label on home draws, my tickets and winners.
+## Palette
+- Page background: #F7F7F8 (very light neutral)
+- Cards/surfaces: #FFFFFF with 1px #E6E6EA border + soft shadow (stand out, never planted)
+- Ink: #141416 · Muted: #6E6E76
+- One accent: pink #FF2D78 (CTA, active states, logo accent, eyebrows, balance card)
+- Small badges only: amber #FFB020 · Success green used sparingly for status
+
+## Typography
+- DM Sans everywhere, normal-case semibold headings, generous whitespace, pill buttons.
+
+## Layout (kept from rebuild)
+- Homepage: light hero + featured ticket, stats strip, draws grid with
+  All/Daily/Weekly/Monthly filters, How it works, light winners section, light footer.
+- Real-ticket motif: side notches, dashed perforation, stub with rotated
+  draw code, barcode stripes, "Admit one" label.
+- Same light system on campaigns, draw detail, winners, wallet (solid pink
+  balance card), my tickets, account/profile, admin, legal, auth.
+- All functionality/APIs preserved: avatar upload, homepage images, winners,
+  wallet, tickets, admin CRUD, support, withdrawals, bank accounts.

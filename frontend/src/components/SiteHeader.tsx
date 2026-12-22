@@ -127,7 +127,7 @@ function SiteHeader({ brand, actionLabel }: SiteHeaderProps) {
       />
 
       <header
-        className="sticky top-0 z-50 border-b-[2px] border-b-[#123332]/15 bg-[#FAF6EF]/95 backdrop-blur-[2px]"
+        className="sticky top-0 z-50 border-b-[2px] border-b-[#E6E6EA] bg-white/95 backdrop-blur-[2px]"
         style={{
           backgroundColor: `rgba(255, 255, 255, ${progress})`,
           borderBottomColor: `rgba(23, 19, 16, ${Math.max(progress, 0.25)})`,
@@ -135,7 +135,7 @@ function SiteHeader({ brand, actionLabel }: SiteHeaderProps) {
       >
         <div className="page-wrap flex items-center justify-between gap-4 py-4 sm:py-5">
           <Link
-            className="font-display text-2xl leading-none uppercase text-ink sm:text-3xl"
+            className="font-display text-2xl leading-none text-ink sm:text-3xl"
             to="/"
             onClick={() => {
               window.scrollTo({ top: 0, behavior: "smooth" });
@@ -187,7 +187,7 @@ function SiteHeader({ brand, actionLabel }: SiteHeaderProps) {
             {isLoggedIn ? (
               <button
                 type="button"
-                className="flex w-auto max-w-[clamp(130px,19vw,220px)] items-center gap-2 rounded-full border border-ink bg-[#FFFFFF] px-2 py-1.5 text-left shadow-[0_16px_36px_rgba(18,51,50,0.14)] transition-transform duration-150 hover:-translate-y-0.5 sm:gap-3 sm:px-4 sm:py-2"
+                className="flex w-auto max-w-[clamp(130px,19vw,220px)] items-center gap-2 rounded-full border border-[#E6E6EA] bg-[#FFFFFF] px-2 py-1.5 text-left shadow-[0_16px_36px_rgba(20,20,22,0.14)] transition-transform duration-150 hover:-translate-y-0.5 sm:gap-3 sm:px-4 sm:py-2"
                 onClick={() => navigate("/user/profile")}
               >
                 {avatarUrl ? (
@@ -197,7 +197,7 @@ function SiteHeader({ brand, actionLabel }: SiteHeaderProps) {
                     className="h-8 w-8 shrink-0 rounded-full border border-white/80 bg-[#FFFFFF] object-cover shadow-[0_0_0_2px_rgba(255,255,255,0.9)] sm:h-9 sm:w-9"
                   />
                 ) : (
-                  <span className="flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-full border border-white/80 bg-[#123332] text-[0.65rem] font-bold uppercase text-white shadow-[0_0_0_2px_rgba(255,255,255,0.9)] sm:h-9 sm:w-9 sm:text-xs">
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-full border border-white/80 bg-[#FF2D78] text-[0.65rem] font-bold uppercase text-white shadow-[0_0_0_2px_rgba(255,255,255,0.9)] sm:h-9 sm:w-9 sm:text-xs">
                     {accountInitial}
                   </span>
                 )}
@@ -208,11 +208,11 @@ function SiteHeader({ brand, actionLabel }: SiteHeaderProps) {
             ) : (
               <button
                 type="button"
-                className="group relative inline-flex items-center justify-center overflow-hidden rounded-full border border-ink bg-[#FF5A3C] px-3 py-2 text-[0.68rem] font-bold uppercase tracking-[0.08em] text-white shadow-[0_16px_36px_rgba(18,51,50,0.14)] transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_16px_36px_rgba(18,51,50,0.14)] active:translate-y-0 active:shadow-[0_16px_36px_rgba(18,51,50,0.14)] sm:px-5 sm:py-2.5 sm:text-sm sm:tracking-[0.12em]"
+                className="group relative inline-flex items-center justify-center overflow-hidden rounded-full border border-[#E6E6EA] bg-[#FF2D78] px-3 py-2 text-[0.68rem] font-bold uppercase tracking-[0.08em] text-white shadow-[0_16px_36px_rgba(20,20,22,0.14)] transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_16px_36px_rgba(20,20,22,0.14)] active:translate-y-0 active:shadow-[0_16px_36px_rgba(20,20,22,0.14)] sm:px-5 sm:py-2.5 sm:text-sm sm:tracking-[0.12em]"
                 onClick={() => openAuthModal()}
               >
                 <span className="absolute inset-0 bg-white" />
-                <span className="absolute inset-y-0 left-[-35%] w-[38%] -skew-x-12 bg-[#123332] opacity-80 blur-[1px] animate-[shine_3s_ease-in-out_infinite]" />
+                <span className="absolute inset-y-0 left-[-35%] w-[38%] -skew-x-12 bg-[#FF2D78] opacity-80 blur-[1px] animate-[shine_3s_ease-in-out_infinite]" />
                 <span className="relative z-10 whitespace-nowrap">
                   {actionLabel || "Login / Signup"}
                 </span>
@@ -224,7 +224,7 @@ function SiteHeader({ brand, actionLabel }: SiteHeaderProps) {
               aria-label="Toggle navigation menu"
               aria-expanded={isMobileNavOpen}
               onClick={() => setIsMobileNavOpen((current) => !current)}
-              className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-ink bg-[#FFFFFF] shadow-[0_16px_36px_rgba(18,51,50,0.14)] transition-all duration-200 hover:-translate-y-0.5 min-[900px]:hidden"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#E6E6EA] bg-[#FFFFFF] shadow-[0_16px_36px_rgba(20,20,22,0.14)] transition-all duration-200 hover:-translate-y-0.5 min-[900px]:hidden"
             >
               <svg
                 viewBox="0 0 24 24"
@@ -259,10 +259,10 @@ function SiteHeader({ brand, actionLabel }: SiteHeaderProps) {
               : "pointer-events-none max-h-0 opacity-0 invisible"
           }`}
         >
-          <div className="border-t border-ink/10 bg-white/95 px-4 pb-4 pt-3 shadow-[0_12px_28px_rgba(0,0,0,0.08)] backdrop-blur-sm">
+          <div className="border-t border-[#E6E6EA] bg-white/95 px-4 pb-4 pt-3 shadow-[0_12px_28px_rgba(0,0,0,0.08)] backdrop-blur-sm">
             <nav className="flex flex-col gap-2">
               <Link
-                className="rounded-full border border-ink/15 bg-transparent px-3 py-2.5 text-sm font-bold uppercase tracking-[0.08em] text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-ink hover:bg-[#FFFFFF] active:translate-y-0 active:scale-[0.98]"
+                className="rounded-full border border-[#E6E6EA] bg-transparent px-3 py-2.5 text-sm font-bold uppercase tracking-[0.08em] text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-ink hover:bg-[#FFFFFF] active:translate-y-0 active:scale-[0.98]"
                 to="/#how"
                 onClick={(event) => {
                   event.preventDefault();
@@ -273,7 +273,7 @@ function SiteHeader({ brand, actionLabel }: SiteHeaderProps) {
                 How it works
               </Link>
               <Link
-                className="rounded-full border border-ink/15 bg-transparent px-3 py-2.5 text-sm font-bold uppercase tracking-[0.08em] text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-ink hover:bg-[#FFFFFF] active:translate-y-0 active:scale-[0.98]"
+                className="rounded-full border border-[#E6E6EA] bg-transparent px-3 py-2.5 text-sm font-bold uppercase tracking-[0.08em] text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-ink hover:bg-[#FFFFFF] active:translate-y-0 active:scale-[0.98]"
                 to="/wallet"
                 onClick={() => {
                   setIsMobileNavOpen(false);
@@ -283,7 +283,7 @@ function SiteHeader({ brand, actionLabel }: SiteHeaderProps) {
                 Wallet
               </Link>
               <Link
-                className="rounded-full border border-ink/15 bg-transparent px-3 py-2.5 text-sm font-bold uppercase tracking-[0.08em] text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-ink hover:bg-[#FFFFFF] active:translate-y-0 active:scale-[0.98]"
+                className="rounded-full border border-[#E6E6EA] bg-transparent px-3 py-2.5 text-sm font-bold uppercase tracking-[0.08em] text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-ink hover:bg-[#FFFFFF] active:translate-y-0 active:scale-[0.98]"
                 to="/my-tickets"
                 onClick={(event) => {
                   event.preventDefault();
@@ -294,7 +294,7 @@ function SiteHeader({ brand, actionLabel }: SiteHeaderProps) {
                 My Tickets
               </Link>
               <Link
-                className="rounded-full border border-ink/15 bg-transparent px-3 py-2.5 text-sm font-bold uppercase tracking-[0.08em] text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-ink hover:bg-[#FFFFFF] active:translate-y-0 active:scale-[0.98]"
+                className="rounded-full border border-[#E6E6EA] bg-transparent px-3 py-2.5 text-sm font-bold uppercase tracking-[0.08em] text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-ink hover:bg-[#FFFFFF] active:translate-y-0 active:scale-[0.98]"
                 to="/winners"
                 onClick={() => {
                   setIsMobileNavOpen(false);
