@@ -5,26 +5,30 @@
   --font-display: "DM Sans", ui-sans-serif, system-ui, sans-serif;
   --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
 
-  /* Clean modern minimal palette (frontend-style-1) */
+  /* Colourful modern minimal v2 palette (frontend-style-1) */
   --color-paper: #ffffff;
-  --color-warm: #fafaf9;
-  --color-ink: #18181b;
+  --color-warm: #F4F5FB;
+  --color-ink: #15152B;
   --color-muted: #71717a;
-  --color-line: #e4e4e7;
-  --color-accent: #0f766e;
-  --color-accent-hover: #115e59;
-  --color-accent-tint: #f0fdf9;
-  --color-accent-soft: #ccfbf1;
+  --color-line: #E0E3F0;
+  --color-accent: #6D28D9;
+  --color-accent-hover: #4F46E5;
+  --color-accent-tint: #EEF2FF;
+  --color-coral: #ff5a5f;
+  --color-amber: #f59e0b;
+  --color-emerald: #10b981;
+  --color-sky: #0ea5e9;
+  --color-accent-soft: #DDD6FE;
   --color-success: #16a34a;
   --color-danger: #dc2626;
 
   /* Legacy token names kept so existing classes keep working,
      remapped onto the minimal palette. */
-  --color-red: #0f766e;
-  --color-pink: #0f766e;
-  --color-yellow: #ccfbf1;
-  --color-pink-tint: #f0fdf9;
-  --color-yellow-tint: #f0fdf9;
+  --color-red: #ff5a5f;
+  --color-pink: #ff5a5f;
+  --color-yellow: #fbbf24;
+  --color-pink-tint: #ffe4e6;
+  --color-yellow-tint: #fef3c7;
 }
 
 @layer base {
@@ -34,7 +38,7 @@
 
   body {
     @apply min-h-screen font-sans text-ink;
-    background: #fafaf9;
+    background: #F4F5FB;
     overflow-x: hidden;
   }
 
@@ -142,17 +146,17 @@
   }
 
   .ticket-button--red {
-    background: var(--color-accent);
+    background: linear-gradient(135deg,#ff5a5f,#6d28d9);
     color: #ffffff;
   }
 
   .ticket-button--red:hover {
-    background: var(--color-accent-hover);
+    background: linear-gradient(135deg,#f43f5e,#4f46e5);
   }
 
   .ticket-button--yellow {
-    background: var(--color-accent-soft);
-    color: var(--color-accent-hover);
+    background: #fef3c7;
+    color: #92400e;
   }
 
   .ticket-button--outline {
