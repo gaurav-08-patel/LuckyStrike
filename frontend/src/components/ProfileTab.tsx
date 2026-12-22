@@ -196,7 +196,7 @@ export default function ProfileTab() {
           <button
             type="button"
             onClick={() => setEditing(true)}
-            className="w-full rounded-md border border-[#E6E6EA] bg-[#FF2D78] px-3 py-2 text-sm font-bold text-white shadow-sm transition-all duration-200 hover:translate-y-[-1px] hover:shadow-md sm:w-auto"
+            className="w-full rounded-md border border-[#F3D9E4] bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] px-3 py-2 text-sm font-bold text-white shadow-sm transition-all duration-200 hover:translate-y-[-1px] hover:shadow-md sm:w-auto"
           >
             Edit
           </button>
@@ -226,7 +226,7 @@ export default function ProfileTab() {
               type="button"
               onClick={updateProfile}
               disabled={loading}
-              className="rounded-md bg-[#FF2D78] px-4 py-2 text-sm font-bold text-white"
+              className="rounded-md bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] px-4 py-2 text-sm font-bold text-white"
             >
               {loading ? "Saving..." : "Save changes"}
             </button>
@@ -240,7 +240,7 @@ export default function ProfileTab() {
     <div className="rounded-lg bg-white p-6 shadow-md border border-[#FFE7F0]">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div className="min-w-0">
-          <h2 className="font-display text-2xl font-bold text-[#141416]">
+          <h2 className="font-display text-2xl font-bold text-[#1A1A1E]">
             Profile
           </h2>
           <p className="mt-1 text-sm text-ink/70">
@@ -254,7 +254,7 @@ export default function ProfileTab() {
         <div className="order-2 grid gap-4 lg:order-1 lg:col-span-2">
           <div className="grid gap-3 sm:grid-cols-2">
             <label className="flex flex-col">
-              <span className="text-xs font-bold uppercase text-[#141416]">
+              <span className="text-xs font-bold uppercase text-[#1A1A1E]">
                 First name
               </span>
               <input
@@ -268,7 +268,7 @@ export default function ProfileTab() {
             </label>
 
             <label className="flex flex-col">
-              <span className="text-xs font-bold uppercase text-[#141416]">
+              <span className="text-xs font-bold uppercase text-[#1A1A1E]">
                 Last name
               </span>
               <input
@@ -282,7 +282,7 @@ export default function ProfileTab() {
             </label>
 
             <label className="flex flex-col sm:col-span-2">
-              <span className="text-xs font-bold uppercase text-[#141416]">
+              <span className="text-xs font-bold uppercase text-[#1A1A1E]">
                 Email
               </span>
               <input
@@ -296,7 +296,7 @@ export default function ProfileTab() {
             </label>
 
             <label className="flex flex-col">
-              <span className="text-xs font-bold uppercase text-[#141416]">
+              <span className="text-xs font-bold uppercase text-[#1A1A1E]">
                 Gender
               </span>
               <select
@@ -315,7 +315,7 @@ export default function ProfileTab() {
             </label>
 
             <label className="flex flex-col sm:col-span-2">
-              <span className="text-xs font-bold uppercase text-[#141416]">
+              <span className="text-xs font-bold uppercase text-[#1A1A1E]">
                 Nationality
               </span>
               <select
@@ -336,7 +336,7 @@ export default function ProfileTab() {
             </label>
 
             <label className="flex flex-col sm:col-span-2">
-              <span className="text-xs font-bold uppercase text-[#141416]">
+              <span className="text-xs font-bold uppercase text-[#1A1A1E]">
                 Country of residence
               </span>
               <select
@@ -360,11 +360,11 @@ export default function ProfileTab() {
 
         <div className="order-1 col-span-1 lg:order-2 lg:col-span-1">
           <div className="rounded-lg border bg-white p-4 text-center">
-            <div className="relative mx-auto h-36 w-36 overflow-hidden rounded-full border border-[#E6E6EA] bg-[#FF2D78] shadow-[0_10px_20px_rgba(255,45,120,0.1)]">
+            <div className="relative mx-auto h-36 w-36 overflow-hidden rounded-full border border-[#F3D9E4] bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] shadow-[0_10px_20px_rgba(255,45,120,0.1)]">
               {avatarSource && !avatarImageError ? (
                 <>
                   {!avatarImageLoaded && (
-                    <div className="absolute inset-0 animate-pulse bg-[#FF2D78]" />
+                    <div className="absolute inset-0 animate-pulse bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)]" />
                   )}
                   <img
                     src={avatarSource}
@@ -380,7 +380,7 @@ export default function ProfileTab() {
                   />
                 </>
               ) : (
-                <div className="flex h-full w-full items-center justify-center text-3xl font-bold text-[#141416]">
+                <div className="flex h-full w-full items-center justify-center text-3xl font-bold text-[#1A1A1E]">
                   {avatarInitials || "U"}
                 </div>
               )}
@@ -409,7 +409,7 @@ export default function ProfileTab() {
               <button
                 type="button"
                 onClick={() => fileInputRef.current?.click()}
-                className="w-full rounded-md border border-[#E6E6EA] bg-[#FF2D78] px-3 py-2 text-sm font-bold text-[#141416]"
+                className="w-full rounded-md border border-[#F3D9E4] bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] px-3 py-2 text-sm font-bold text-[#1A1A1E]"
               >
                 {avatarFile ? "Choose another photo" : "Upload avatar"}
               </button>
@@ -419,7 +419,7 @@ export default function ProfileTab() {
                   type="button"
                   onClick={uploadAvatar}
                   disabled={uploadingAvatar}
-                  className="w-full rounded-md bg-[#FF2D78] px-3 py-2 text-sm font-bold text-white disabled:opacity-70"
+                  className="w-full rounded-md bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] px-3 py-2 text-sm font-bold text-white disabled:opacity-70"
                 >
                   {uploadingAvatar ? "Uploading..." : "Update avatar"}
                 </button>

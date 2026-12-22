@@ -100,36 +100,36 @@ function getDrawStatusClasses(status: string) {
   const normalized = status.toLowerCase();
 
   if (normalized === "completed" || normalized === "finished") {
-    return "bg-[#dff9e8] text-[#126c44] border-[#178A50] shadow-[0_16px_36px_rgba(20,20,22,0.14)]";
+    return "bg-[#dff9e8] text-[#126c44] border-[#D81B60] shadow-[0_12px_32px_rgba(255,45,120,0.10)]";
   }
 
   if (normalized === "closed" || normalized === "expired") {
-    return "bg-[#eceae7] text-[#4d4b49] border-[#6B7A72] shadow-[0_16px_36px_rgba(20,20,22,0.14)]";
+    return "bg-[#eceae7] text-[#4d4b49] border-[#6B7A72] shadow-[0_12px_32px_rgba(255,45,120,0.10)]";
   }
 
   if (normalized === "active" || normalized === "live") {
-    return "bg-[#FFF3D6] text-[#FF2D78] border-[#FF2D78] shadow-[0_16px_36px_rgba(20,20,22,0.14)]";
+    return "bg-[#FFD6E8] text-[#FF2D78] border-[#FF2D78] shadow-[0_12px_32px_rgba(255,45,120,0.10)]";
   }
 
-  return "bg-[#fde7ef] text-[#8d1d59] border-[#d94b8a] shadow-[0_16px_36px_rgba(20,20,22,0.14)]";
+  return "bg-[#fde7ef] text-[#8d1d59] border-[#d94b8a] shadow-[0_12px_32px_rgba(255,45,120,0.10)]";
 }
 
 function getTicketStatusClasses(status: string) {
   const normalized = status.toLowerCase();
 
   if (normalized === "won") {
-    return "bg-[#DDEEDD] text-[#178A50] border-[#178A50] shadow-[0_16px_36px_rgba(20,20,22,0.14)]";
+    return "bg-[#FFE7F0] text-[#D81B60] border-[#D81B60] shadow-[0_12px_32px_rgba(255,45,120,0.10)]";
   }
 
   if (normalized === "lost") {
-    return "bg-[#ffe2e2] text-[#a92525] border-[#d14343] shadow-[0_16px_36px_rgba(20,20,22,0.14)]";
+    return "bg-[#ffe2e2] text-[#a92525] border-[#d14343] shadow-[0_12px_32px_rgba(255,45,120,0.10)]";
   }
 
   if (normalized === "active" || normalized === "pending") {
-    return "bg-[#FFF3D6] text-[#FF2D78] border-[#FF2D78] shadow-[0_16px_36px_rgba(20,20,22,0.14)]";
+    return "bg-[#FFD6E8] text-[#FF2D78] border-[#FF2D78] shadow-[0_12px_32px_rgba(255,45,120,0.10)]";
   }
 
-  return "bg-[#eceae7] text-[#4d4b49] border-[#6B7A72] shadow-[0_16px_36px_rgba(20,20,22,0.14)]";
+  return "bg-[#eceae7] text-[#4d4b49] border-[#6B7A72] shadow-[0_12px_32px_rgba(255,45,120,0.10)]";
 }
 
 function getTicketCardTheme(status: string) {
@@ -303,7 +303,7 @@ function MyTicketsPage() {
       />
 
       <section className="mx-auto max-w-[1100px] px-2 py-3 sm:px-6 lg:px-8 lg:py-10">
-        <div className="mb-3 rounded-[22px] border border-[#E6E6EA] bg-[#fff4d6] p-3 shadow-[0_16px_36px_rgba(20,20,22,0.14)] sm:mb-6 sm:p-6 sm:rounded-[28px]">
+        <div className="mb-3 rounded-[22px] border border-[#F3D9E4] bg-[#fff4d6] p-3 shadow-[0_12px_32px_rgba(255,45,120,0.10)] sm:mb-6 sm:p-6 sm:rounded-[28px]">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
             <div>
               <p className="text-[0.62rem] font-bold uppercase tracking-[0.14em] text-ink/60 sm:text-[0.7rem]">
@@ -317,7 +317,7 @@ function MyTicketsPage() {
             <button
               type="button"
               onClick={() => navigate("/campaigns")}
-              className="inline-flex items-center justify-center rounded-full border border-[#E6E6EA] bg-[#FF2D78] px-3 py-1.5 text-[0.62rem] font-bold uppercase tracking-[0.12em] text-white shadow-[0_16px_36px_rgba(20,20,22,0.14)] transition-transform hover:-translate-y-0.5 sm:px-4 sm:py-2 sm:text-[0.7rem]"
+              className="inline-flex items-center justify-center rounded-full border border-[#F3D9E4] bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] px-3 py-1.5 text-[0.62rem] font-bold uppercase tracking-[0.12em] text-white shadow-[0_12px_32px_rgba(255,45,120,0.10)] transition-transform hover:-translate-y-0.5 sm:px-4 sm:py-2 sm:text-[0.7rem]"
             >
               Browse draws
             </button>
@@ -335,8 +335,8 @@ function MyTicketsPage() {
                 onClick={() => setSelectedStatus(option.key)}
                 className={`rounded-full border px-2.5 py-1.5 text-[0.58rem] font-bold uppercase tracking-[0.12em] transition-all sm:px-3 sm:py-2 sm:text-[0.68rem] ${
                   isActive
-                    ? "border-[#E6E6EA] bg-[#FF2D78] text-white shadow-[0_16px_36px_rgba(20,20,22,0.14)]"
-                    : "border-[#E6E6EA] bg-white text-ink shadow-[0_16px_36px_rgba(20,20,22,0.14)]"
+                    ? "border-[#F3D9E4] bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] text-white shadow-[0_12px_32px_rgba(255,45,120,0.10)]"
+                    : "border-[#F3D9E4] bg-white text-ink shadow-[0_12px_32px_rgba(255,45,120,0.10)]"
                 }`}
               >
                 {option.label} ({counts[option.key]})
@@ -346,11 +346,11 @@ function MyTicketsPage() {
         </div>
 
         {loading ? (
-          <div className="rounded-[22px] border border-[#E6E6EA] bg-white p-8 text-center font-bold uppercase tracking-[0.12em] text-ink/60 shadow-[0_16px_36px_rgba(20,20,22,0.14)]">
+          <div className="rounded-[22px] border border-[#F3D9E4] bg-white p-8 text-center font-bold uppercase tracking-[0.12em] text-ink/60 shadow-[0_12px_32px_rgba(255,45,120,0.10)]">
             Loading your tickets...
           </div>
         ) : groupedTickets.length === 0 ? (
-          <div className="rounded-[18px] border border-[#E6E6EA] bg-white p-5 text-center shadow-[0_16px_36px_rgba(20,20,22,0.14)] sm:rounded-[22px] sm:p-8">
+          <div className="rounded-[18px] border border-[#F3D9E4] bg-white p-5 text-center shadow-[0_12px_32px_rgba(255,45,120,0.10)] sm:rounded-[22px] sm:p-8">
             <p className="font-display text-xl tracking-[-0.04em] text-ink sm:text-2xl">
               No tickets found
             </p>
@@ -391,13 +391,13 @@ function MyTicketsPage() {
                       >
                         {group.drawStatus}
                       </span>
-                      <span className="rounded-full border border-[#E6E6EA] bg-white px-2 py-0.5 text-[0.52rem] font-bold uppercase tracking-[0.12em] text-ink sm:px-2.5 sm:py-1 sm:text-[0.62rem]">
+                      <span className="rounded-full border border-[#F3D9E4] bg-white px-2 py-0.5 text-[0.52rem] font-bold uppercase tracking-[0.12em] text-ink sm:px-2.5 sm:py-1 sm:text-[0.62rem]">
                         {group.tickets.length} ticket
                         {group.tickets.length > 1 ? "s" : ""}
                       </span>
                       <Link
                         to={`/${routeId}`}
-                        className="inline-flex items-center justify-center rounded-full border border-[#E6E6EA] bg-[#FF2D78] px-2 py-1 text-[0.52rem] font-bold uppercase tracking-[0.12em] text-white shadow-[0_16px_36px_rgba(20,20,22,0.14)] transition-transform hover:-translate-y-0.5 sm:px-2.5 sm:py-1.5 sm:text-[0.62rem]"
+                        className="inline-flex items-center justify-center rounded-full border border-[#F3D9E4] bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] px-2 py-1 text-[0.52rem] font-bold uppercase tracking-[0.12em] text-white shadow-[0_12px_32px_rgba(255,45,120,0.10)] transition-transform hover:-translate-y-0.5 sm:px-2.5 sm:py-1.5 sm:text-[0.62rem]"
                       >
                         View draw
                       </Link>
@@ -405,7 +405,7 @@ function MyTicketsPage() {
                   </div>
 
                   <div className="mb-3 grid gap-1.5 text-[0.7rem] text-ink/80 sm:mb-4 sm:grid-cols-3 sm:gap-2 sm:text-sm">
-                    <div className="rounded-[10px] border-[1px] border-[#E6E6EA] bg-white/80 p-2 sm:rounded-[12px] sm:p-2.5">
+                    <div className="rounded-[10px] border-[1px] border-[#F3D9E4] bg-white/80 p-2 sm:rounded-[12px] sm:p-2.5">
                       <div className="text-[0.52rem] font-bold uppercase tracking-[0.12em] text-ink/60 sm:text-[0.62rem]">
                         Prize
                       </div>
@@ -414,7 +414,7 @@ function MyTicketsPage() {
                       </div>
                     </div>
 
-                    <div className="rounded-[10px] border-[1px] border-[#E6E6EA] bg-white/80 p-2 sm:rounded-[12px] sm:p-2.5">
+                    <div className="rounded-[10px] border-[1px] border-[#F3D9E4] bg-white/80 p-2 sm:rounded-[12px] sm:p-2.5">
                       <div className="text-[0.52rem] font-bold uppercase tracking-[0.12em] text-ink/60 sm:text-[0.62rem]">
                         Draw time
                       </div>
@@ -423,7 +423,7 @@ function MyTicketsPage() {
                       </div>
                     </div>
 
-                    <div className="rounded-[10px] border-[1px] border-[#E6E6EA] bg-white/80 p-2 sm:rounded-[12px] sm:p-2.5">
+                    <div className="rounded-[10px] border-[1px] border-[#F3D9E4] bg-white/80 p-2 sm:rounded-[12px] sm:p-2.5">
                       <div className="text-[0.52rem] font-bold uppercase tracking-[0.12em] text-ink/60 sm:text-[0.62rem]">
                         Closes
                       </div>
@@ -433,12 +433,12 @@ function MyTicketsPage() {
                     </div>
                   </div>
 
-                  <div className="max-h-[420px] overflow-y-auto rounded-[14px] border border-[#E6E6EA] bg-[#F7F7F8] p-1.5 sm:rounded-[18px] sm:p-2">
+                  <div className="max-h-[420px] overflow-y-auto rounded-[14px] border border-[#F3D9E4] bg-[#FFF9FB] p-1.5 sm:rounded-[18px] sm:p-2">
                     <div className="grid gap-2 sm:grid-cols-2 xl:grid-cols-3">
                       {group.tickets.map((ticket) => (
                         <div
                           key={ticket.id}
-                          className={`relative overflow-hidden rounded-[16px] border border-[#E6E6EA] p-2.5 shadow-[0_16px_36px_rgba(20,20,22,0.14)] before:absolute before:left-[-8px] before:top-1/2 before:h-5 before:w-5 before:-translate-y-1/2 before:rounded-full before:border before:border-[#E6E6EA] before:bg-[#F7F7F8] after:absolute after:right-[-8px] after:top-1/2 after:h-5 after:w-5 after:-translate-y-1/2 after:rounded-full after:border after:border-[#E6E6EA] after:bg-[#F7F7F8] sm:rounded-[18px] sm:p-3 ${getTicketCardTheme(
+                          className={`relative overflow-hidden rounded-[16px] border border-[#F3D9E4] p-2.5 shadow-[0_12px_32px_rgba(255,45,120,0.10)] before:absolute before:left-[-8px] before:top-1/2 before:h-5 before:w-5 before:-translate-y-1/2 before:rounded-full before:border before:border-[#F3D9E4] before:bg-[#FFF9FB] after:absolute after:right-[-8px] after:top-1/2 after:h-5 after:w-5 after:-translate-y-1/2 after:rounded-full after:border after:border-[#F3D9E4] after:bg-[#FFF9FB] sm:rounded-[18px] sm:p-3 ${getTicketCardTheme(
                             ticket.ticketStatus,
                           )}`}
                         >
@@ -461,7 +461,7 @@ function MyTicketsPage() {
                             </span>
                           </div>
 
-                          <div className="relative z-10 mt-2 space-y-1 border-t border-dashed border-[#E6E6EA] pt-2 text-[0.62rem] text-ink/75 sm:mt-3 sm:text-[0.72rem]">
+                          <div className="relative z-10 mt-2 space-y-1 border-t border-dashed border-[#F3D9E4] pt-2 text-[0.62rem] text-ink/75 sm:mt-3 sm:text-[0.72rem]">
                             <p>Price: {ticket.draw.ticketPrice}</p>
                             <p>Purchased: {formatDate(ticket.createdAt)}</p>
                           </div>

@@ -37,7 +37,7 @@ export function WinnerCard({
       <div className="real-ticket flex h-full flex-col overflow-hidden">
         <div className="ticket-stub p-3">
           <div className="mb-3 flex items-center justify-between gap-2">
-            <span className="inline-flex border-2 border-[#E6E6EA] bg-yellow px-2 py-1 text-[10px] font-bold uppercase tracking-[0.12em] text-ink">
+            <span className="inline-flex border-2 border-[#F3D9E4] bg-[#FFD6E8] px-2 py-1 text-[10px] font-bold uppercase tracking-[0.12em] text-ink">
               Winner
             </span>
             <span className="font-display text-lg text-ink">
@@ -48,12 +48,12 @@ export function WinnerCard({
           <img
             src={winner.image}
             alt={winner.name}
-            className="h-56 w-full rounded-[18px] border-2 border-[#E6E6EA] object-cover select-none"
+            className="h-56 w-full rounded-[18px] border-2 border-[#F3D9E4] object-cover select-none"
           />
         </div>
 
         <div className="flex flex-1 flex-col justify-between space-y-3 bg-white p-4">
-          <div className="flex min-h-[3.75rem] items-center justify-between gap-3 border-b-2 border-[#E6E6EA] pb-2">
+          <div className="flex min-h-[3.75rem] items-center justify-between gap-3 border-b-2 border-[#F3D9E4] pb-2">
             <span className="font-display text-xl leading-none text-ink">
               {winner.name}
             </span>

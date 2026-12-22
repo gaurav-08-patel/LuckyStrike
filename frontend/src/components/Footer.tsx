@@ -38,7 +38,7 @@ interface FooterProps {
 const socialHoverClasses: Record<SocialAccent, string> = {
   red: 'hover:bg-red hover:text-white hover:border-red',
   pink: 'hover:bg-pink hover:text-white hover:border-pink',
-  yellow: 'hover:bg-yellow hover:text-ink hover:border-yellow',
+  yellow: 'hover:bg-[#FFD6E8] hover:text-ink hover:border-yellow',
 };
 
 /* --- Inline icons (kept local so this file has no external icon dependency) --- */
@@ -122,7 +122,7 @@ export default function Footer({
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-white text-[#141416] border-t border-[#E6E6EA]">
+    <footer className="bg-white text-[#1A1A1E] border-t border-[#F3D9E4]">
       <div className="max-w-[1180px] mx-auto px-6 md:px-8 py-14">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-6">
           {/* Logo */}
@@ -130,7 +130,7 @@ export default function Footer({
             <div className="font-display text-2xl leading-none">
               Lucky<span className="text-pink">Strike</span>
             </div>
-            <p className="mt-3 text-sm text-[#141416]/70 font-medium max-w-[220px]">
+            <p className="mt-3 text-sm text-[#1A1A1E]/70 font-medium max-w-[220px]">
               {logoText} — real draws, real winners, every week.
             </p>
           </div>
@@ -177,15 +177,15 @@ export default function Footer({
               <WhatsAppIcon />
             </a>
 
-            <div className="stamped bg-[#F7F7F8] text-[#141416] px-5 py-4">
-              <p className="text-xs font-bold text-[#141416]/70 uppercase tracking-wide">Call us</p>
+            <div className="stamped bg-[#FFF9FB] text-[#1A1A1E] px-5 py-4">
+              <p className="text-xs font-bold text-[#1A1A1E]/70 uppercase tracking-wide">Call us</p>
               <a href={`tel:${phone.replace(/\s/g, '')}`} className="font-bold text-sm hover:text-pink transition-colors duration-fast">
                 {phone}
               </a>
             </div>
 
-            <div className="stamped bg-[#F7F7F8] text-[#141416] px-5 py-4">
-              <p className="text-xs font-bold text-[#141416]/70 uppercase tracking-wide">Email us</p>
+            <div className="stamped bg-[#FFF9FB] text-[#1A1A1E] px-5 py-4">
+              <p className="text-xs font-bold text-[#1A1A1E]/70 uppercase tracking-wide">Email us</p>
               <a href={`mailto:${email}`} className="font-bold text-sm hover:text-pink transition-colors duration-fast break-all">
                 {email}
               </a>
@@ -194,7 +194,7 @@ export default function Footer({
         </div>
 
         {/* Social row */}
-        <div className="mt-12 pt-8 border-t-2 border-[#E6E6EA] flex flex-wrap gap-3">
+        <div className="mt-12 pt-8 border-t-2 border-[#F3D9E4] flex flex-wrap gap-3">
           {socialLinks.map((social) => (
             <a
               key={social.label}
@@ -210,7 +210,7 @@ export default function Footer({
         </div>
 
         {/* Bottom bar */}
-        <div className="mt-8 text-sm font-medium text-[#141416]/60">
+        <div className="mt-8 text-sm font-medium text-[#1A1A1E]/60">
           {copyrightText ?? `Lucky Strike © ${year} - All Rights Reserved.`}
         </div>
       </div>

@@ -17,8 +17,8 @@ const steps: Step[] = [
     description:
       "Buy Modesh Credit from the prize campaign that matches your style.",
     accent: "bg-white",
-    chip: "bg-[#FF2D78]",
-    glow: "shadow-[0_18px_35px_rgba(20,175,125,0.2)]",
+    chip: "bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)]",
+    glow: "",
     align: "left",
   },
   {
@@ -28,8 +28,8 @@ const steps: Step[] = [
     description:
       "Every purchase unlocks entries for big-ticket prizes and daily wins.",
     accent: "bg-white",
-    chip: "bg-[#FF2D78]",
-    glow: "shadow-[0_18px_35px_rgba(239,69,109,0.2)]",
+    chip: "bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)]",
+    glow: "",
     align: "right",
   },
   {
@@ -39,8 +39,8 @@ const steps: Step[] = [
     description:
       "Track the live draw and keep an eye on your results in real time.",
     accent: "bg-white",
-    chip: "bg-[#FF2D78]",
-    glow: "shadow-[0_18px_35px_rgba(93,79,225,0.2)]",
+    chip: "bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)]",
+    glow: "",
     align: "left",
   },
   {
@@ -50,8 +50,8 @@ const steps: Step[] = [
     description:
       "Cash out or shop on the Modesh store with your credited rewards.",
     accent: "bg-white",
-    chip: "bg-[#FF2D78]",
-    glow: "shadow-[0_18px_35px_rgba(247,90,176,0.2)]",
+    chip: "bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)]",
+    glow: "",
     align: "right",
   },
 ];
@@ -60,7 +60,7 @@ function HowItWorks() {
   return (
     <section
       id="how"
-      className="relative overflow-hidden bg-[#F1F1F3] py-12 sm:py-16 lg:py-20"
+      className="relative overflow-hidden bg-white py-20 sm:py-24"
     >
       <style>{`
         .how-it-works-grid {
@@ -90,8 +90,8 @@ function HowItWorks() {
       <div className="mx-auto w-full max-w-245 px-4 sm:px-6 lg:px-0">
         <div className="mb-10">
           <div className="">
-            <h2 className="font-display text-[2.6rem] leading-none text-ink sm:text-[3.4rem]">
-              02 — How it works
+            <h2 className="font-display text-4xl leading-tight text-ink sm:text-5xl">
+              How it works
             </h2>
           </div>
         </div>
@@ -99,7 +99,7 @@ function HowItWorks() {
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {steps.map((step, index) => {
             const isRight = step.align === "right";
-            const isLast = index === steps.length - 1;
+            const isLast = index === steps.length - 1; void isLast;
 
             return (
               <div
@@ -112,16 +112,16 @@ function HowItWorks() {
                   className="relative h-full"
                 >
                   <div
-                    className={`relative overflow-hidden rounded-[24px] border border-[#E6E6EA] bg-white ${step.glow} shadow-[0_16px_36px_rgba(20,20,22,0.14)]`}
+                    className={`relative overflow-hidden rounded-3xl border border-[#F3D9E4] bg-white ${step.glow} shadow-[0_12px_32px_rgba(255,45,120,0.10)]`}
                   >
                     <div className="flex min-h-[170px] flex-col justify-between gap-5 p-5 sm:p-6">
                       <div className="flex items-center justify-between gap-3">
                         <div
-                          className={`inline-flex rounded-full border border-[#E6E6EA] ${step.chip} px-3 py-1.5 text-[0.68rem] font-bold uppercase tracking-[0.12em] text-white`}
+                          className={`inline-flex rounded-full border border-[#F3D9E4] ${step.chip} px-3 py-1.5 text-[0.68rem] font-bold uppercase tracking-[0.12em] text-white`}
                         >
                           {step.title}
                         </div>
-                        <div className="flex h-11 w-11 items-center justify-center rounded-full border border-[#E6E6EA] bg-[#F7F7F8] text-sm font-bold text-ink">
+                        <div className="flex h-11 w-11 items-center justify-center rounded-full border border-[#F3D9E4] bg-[#FFF9FB] text-sm font-bold text-ink">
                           {step.number}
                         </div>
                       </div>
@@ -132,30 +132,6 @@ function HowItWorks() {
                     </div>
                   </div>
                 </div>
-
-                {!isRight ? (
-                  <div className="hidden items-center justify-center lg:flex">
-                    <div className="relative flex h-16 w-16 items-center justify-center">
-                      <div className="absolute h-12 w-12 rounded-full border border-[#E6E6EA] bg-[#F7F7F8]" />
-                      <div className="absolute h-5 w-5 rotate-45 rounded-[6px] border-b border-r-[3px] border-[#E6E6EA] bg-[#FFB020]" />
-                    </div>
-                  </div>
-                ) : (
-                  <div className="hidden items-center justify-center lg:flex">
-                    <div className="relative flex h-16 w-16 items-center justify-center">
-                      <div className="absolute h-12 w-12 rounded-full border border-[#E6E6EA] bg-[#F7F7F8]" />
-                      <div className="absolute h-5 w-5 rotate-45 rounded-[6px] border-b border-l-[3px] border-[#E6E6EA] bg-[#FFB020]" />
-                    </div>
-                  </div>
-                )}
-
-                {!isLast && (
-                  <div className="flex justify-center lg:hidden">
-                    <div className="flex h-12 w-12 items-center justify-center rounded-full border border-[#E6E6EA] bg-[#F7F7F8] shadow-[0_16px_36px_rgba(20,20,22,0.14)]">
-                      <div className="h-4 w-4 rotate-45 rounded-[4px] border-b border-r-[3px] border-[#E6E6EA] bg-[#FFB020]" />
-                    </div>
-                  </div>
-                )}
               </div>
             );
           })}
