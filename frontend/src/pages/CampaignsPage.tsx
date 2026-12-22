@@ -93,7 +93,7 @@ function CampaignsPage() {
         description="Browse live Lucky Strike daily, weekly, and monthly prize campaigns and find your next opportunity to win."
         canonical="/campaigns"
       />
-      <main className="min-h-screen bg-paper text-ink">
+      <main className="min-h-screen bg-[#F4F5FB] text-ink">
         <SiteHeader
         brand={
           <>
@@ -121,9 +121,9 @@ function CampaignsPage() {
                   key={tab}
                   type="button"
                   onClick={() => setActiveTab(tab)}
-                  className={`shrink-0 cursor-pointer border border-[#E0E3F0] px-3 py-2 text-xs font-bold whitespace-nowrap transition-all duration-150 sm:px-4 sm:text-sm ${
+                  className={`shrink-0 cursor-pointer rounded-full border border-[#D8DCEF] px-4 py-2 text-xs font-bold whitespace-nowrap transition-all duration-150 sm:px-4 sm:text-sm ${
                     activeTab === tab
-                      ? "bg-red text-white shadow-[0_1px_3px_rgba(21,21,43,0.08)]"
+                      ? "bg-[linear-gradient(135deg,#6D28D9,#FF5A5F)] text-white shadow-[0_6px_16px_rgba(109,40,217,0.35)]"
                       : "bg-paper text-ink shadow-[0_1px_3px_rgba(21,21,43,0.08)] hover:-translate-y-0.5"
                   }`}
                 >
@@ -135,13 +135,13 @@ function CampaignsPage() {
         </div>
 
         {loading ? (
-          <div className="rounded-[28px] border border-[#E0E3F0] bg-[#F4F5FB] p-8 text-center shadow-[0_8px_24px_rgba(21,21,43,0.08)]">
+          <div className="rounded-[28px] border border-[#D8DCEF] bg-white p-8 text-center shadow-[0_2px_6px_rgba(76,29,149,0.10),0_16px_36px_rgba(76,29,149,0.14)]">
             <p className="font-display text-2xl tracking-tight text-ink sm:text-3xl">
               Loading campaigns...
             </p>
           </div>
         ) : campaigns.length === 0 ? (
-          <div className="rounded-[28px] border border-[#E0E3F0] bg-[#F4F5FB] p-8 text-center shadow-[0_8px_24px_rgba(21,21,43,0.08)]">
+          <div className="rounded-[28px] border border-[#D8DCEF] bg-white p-8 text-center shadow-[0_2px_6px_rgba(76,29,149,0.10),0_16px_36px_rgba(76,29,149,0.14)]">
             <p className="font-display text-2xl tracking-tight text-ink sm:text-3xl">
               No campaigns available
             </p>
@@ -168,7 +168,7 @@ function CampaignsPage() {
 
               return (
                 <Link to={`/${routeId}`} key={routeId}>
-                  <article className="relative mt-12 overflow-visible rounded-3xl border border-[#E0E3F0] bg-[#F4F5FB] shadow-[0_8px_24px_rgba(21,21,43,0.08)] transition-transform duration-150 hover:-translate-y-1 sm:mt-16">
+                  <article className="relative mt-12 overflow-visible rounded-3xl border border-[#D8DCEF] bg-white shadow-[0_2px_6px_rgba(76,29,149,0.10),0_16px_36px_rgba(76,29,149,0.14)] transition-transform duration-150 hover:-translate-y-1 sm:mt-16">
                     <div className="absolute left-5 -top-7 z-10 -translate-y-1/2 max-sm:-top-6">
                       <div
                         className={`inline-flex h-14 w-64 max-w-full items-center justify-center gap-2 rounded-t-2xl border border-[#E0E3F0] border-b-0 px-3 py-2 shadow-[0_1px_3px_rgba(21,21,43,0.08)] max-sm:h-10 max-sm:w-48 ${productTone}`}
@@ -215,7 +215,7 @@ function CampaignsPage() {
                         />
                       </div>
 
-                      <div className="flex flex-col justify-center rounded-3xl bg-[#F4F5FB] p-3 sm:p-4 md:p-5">
+                      <div className="flex flex-col justify-center rounded-3xl bg-white p-3 sm:p-4 md:p-5">
                         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
                           <div className="flex flex-col gap-1">
                             <div className="flex items-center gap-2 sm:block">

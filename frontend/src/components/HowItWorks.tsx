@@ -112,7 +112,7 @@ function HowItWorks() {
                   className={`relative ${isRight ? "lg:col-start-3" : "lg:col-start-1"}`}
                 >
                   <div
-                    className={`relative overflow-hidden rounded-[24px] border border-[#E0E3F0] bg-gradient-to-r ${step.accent} ${step.glow} shadow-[0_8px_24px_rgba(21,21,43,0.08)]`}
+                    className={`relative overflow-hidden rounded-[24px] border border-[#E0E3F0] bg-gradient-to-r ${step.accent} ${step.glow} shadow-[0_2px_6px_rgba(76,29,149,0.10),0_16px_36px_rgba(76,29,149,0.14)]`}
                   >
                     <div className="flex min-h-[170px] flex-col justify-between gap-5 p-5 sm:p-6">
                       <div className="flex items-center justify-between gap-3">

@@ -208,7 +208,7 @@ function SiteHeader({ brand, actionLabel }: SiteHeaderProps) {
             ) : (
               <button
                 type="button"
-                className="group relative inline-flex items-center justify-center overflow-hidden rounded-full border border-[#E0E3F0] bg-[#6D28D9] px-3 py-2 text-[0.68rem] font-bold uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(21,21,43,0.08)] transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_8px_24px_rgba(21,21,43,0.08)] active:translate-y-0 active:shadow-[0_1px_3px_rgba(21,21,43,0.08)] sm:px-5 sm:py-2.5 sm:text-sm sm:tracking-[0.12em]"
+                className="group relative inline-flex items-center justify-center overflow-hidden rounded-full border border-[#E0E3F0] bg-[#6D28D9] px-3 py-2 text-[0.68rem] font-bold uppercase tracking-[0.08em] text-white shadow-[0_1px_3px_rgba(21,21,43,0.08)] transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_2px_6px_rgba(76,29,149,0.10),0_16px_36px_rgba(76,29,149,0.14)] active:translate-y-0 active:shadow-[0_1px_3px_rgba(21,21,43,0.08)] sm:px-5 sm:py-2.5 sm:text-sm sm:tracking-[0.12em]"
                 onClick={() => openAuthModal()}
               >
                 <span className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(21,21,43,0.5),_transparent_35%)]" />

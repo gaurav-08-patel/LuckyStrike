@@ -101,14 +101,14 @@ function WinnersCarousel() {
     return (
       <div className="relative">
         <div className="mb-8 flex justify-center py-10">
-          <div className="rounded-full border border-[#E0E3F0] bg-[#6D28D9] px-8 py-4 shadow-[0_8px_24px_rgba(21,21,43,0.08)]">
+          <div className="rounded-full border border-[#E0E3F0] bg-[#6D28D9] px-8 py-4 shadow-[0_2px_6px_rgba(76,29,149,0.10),0_16px_36px_rgba(76,29,149,0.14)]">
             <h2 className="font-display text-[2.2rem] leading-none text-white sm:text-[3rem]">
               Winners
             </h2>
           </div>
         </div>
 
-        <div className="mx-auto max-w-2xl rounded-[28px] border border-[#E0E3F0] bg-[#F4F5FB] p-8 text-center shadow-[0_8px_24px_rgba(21,21,43,0.08)]">
+        <div className="mx-auto max-w-2xl rounded-[28px] border border-[#E0E3F0] bg-[#F4F5FB] p-8 text-center shadow-[0_2px_6px_rgba(76,29,149,0.10),0_16px_36px_rgba(76,29,149,0.14)]">
           <p className="font-display text-2xl tracking-tight text-ink sm:text-3xl">
             No winners yet
           </p>
@@ -136,7 +136,7 @@ function WinnersCarousel() {
   return (
     <div className="relative">
       <div className="mb-8 flex justify-center py-10">
-        <div className="rounded-full border border-[#E0E3F0] bg-[#6D28D9] px-8 py-4 shadow-[0_8px_24px_rgba(21,21,43,0.08)]">
+        <div className="rounded-full border border-[#E0E3F0] bg-[#6D28D9] px-8 py-4 shadow-[0_2px_6px_rgba(76,29,149,0.10),0_16px_36px_rgba(76,29,149,0.14)]">
           <h2 className="font-display text-[2.2rem] leading-none text-white sm:text-[3rem]">
             Winners
           </h2>

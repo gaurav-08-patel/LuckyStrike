@@ -54,7 +54,7 @@ function WinnersPage() {
           />
 
           <section className="mx-auto max-w-4xl px-4 py-16 sm:px-6 lg:px-8">
-            <div className="rounded-[28px] border border-[#E0E3F0] bg-[#F4F5FB] p-8 text-center shadow-[0_8px_24px_rgba(21,21,43,0.08)] sm:p-12">
+            <div className="rounded-[28px] border border-[#E0E3F0] bg-[#F4F5FB] p-8 text-center shadow-[0_2px_6px_rgba(76,29,149,0.10),0_16px_36px_rgba(76,29,149,0.14)] sm:p-12">
               <span className="mb-4 inline-flex border border-[#E0E3F0] bg-[#DDD6FE] px-3 py-1 font-display text-sm tracking-tight text-ink shadow-[0_1px_3px_rgba(21,21,43,0.08)]">
                 Hall of fame
               </span>

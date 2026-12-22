@@ -303,7 +303,7 @@ function CampaignPage() {
             </span>
           </div>
 
-          <div className="campaign-hero-card relative overflow-hidden rounded-[30px] border border-[#E0E3F0] shadow-[0_8px_24px_rgba(21,21,43,0.08)]">
+          <div className="campaign-hero-card relative overflow-hidden rounded-[30px] border border-[#E0E3F0] shadow-[0_2px_6px_rgba(76,29,149,0.10),0_16px_36px_rgba(76,29,149,0.14)]">
             <div className="campaign-spotlight absolute inset-x-0 top-0 h-24" />
 
             <div className="relative grid gap-0 lg:grid-cols-[1.08fr_0.92fr]">
@@ -487,7 +487,7 @@ function CampaignPage() {
 
         {ticketModalOpen ? (
           <div className="fixed inset-0 z-[110] flex items-center justify-center bg-[#15152B]/65 p-4 backdrop-blur-[2px]">
-            <div className="campaign-modal-card w-full max-w-md rounded-[26px] border border-[#E0E3F0] p-4 shadow-[0_8px_24px_rgba(21,21,43,0.08)] sm:p-6">
+            <div className="campaign-modal-card w-full max-w-md rounded-[26px] border border-[#E0E3F0] p-4 shadow-[0_2px_6px_rgba(76,29,149,0.10),0_16px_36px_rgba(76,29,149,0.14)] sm:p-6">
               <div className="mb-4 flex items-start justify-between gap-3">
                 <div>
                   <p className="font-display text-[1.4rem] leading-none text-ink sm:text-[1.7rem]">

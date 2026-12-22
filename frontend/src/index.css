@@ -103,10 +103,10 @@
   /* Card surface: thin border, soft shadow, generous radius.
      (Was 3px ink border + hard offset shadow.) */
   .stamped-panel {
-    border: 1px solid var(--color-line);
+    border: 1px solid #D8DCEF;
     border-radius: 20px;
     background: var(--color-paper);
-    box-shadow: 0 1px 3px rgba(24, 24, 27, 0.06), 0 8px 24px rgba(24, 24, 27, 0.04);
+    box-shadow: 0 2px 6px rgba(76, 29, 149, 0.10), 0 16px 36px rgba(76, 29, 149, 0.14);
   }
 
   .ticket-chip {
@@ -142,7 +142,7 @@
 
   .ticket-button:hover {
     transform: translateY(-1px);
-    box-shadow: 0 4px 14px rgba(15, 118, 110, 0.18);
+    box-shadow: 0 4px 14px rgba(109, 40, 217, 0.30);
   }
 
   .ticket-button--red {

@@ -174,7 +174,7 @@ function AuthModal({ isOpen, onClose, redirectAfterLogin }: AuthModalProps) {
           ×
         </button>
 
-        <div className="max-h-[90vh] overflow-y-auto rounded-[30px] border border-[#E0E3F0] bg-[#E0E3F0] p-3 shadow-[0_8px_24px_rgba(21,21,43,0.08)] sm:p-5">
+        <div className="max-h-[90vh] overflow-y-auto rounded-[30px] border border-[#E0E3F0] bg-[#E0E3F0] p-3 shadow-[0_2px_6px_rgba(76,29,149,0.10),0_16px_36px_rgba(76,29,149,0.14)] sm:p-5">
           <div className="rounded-[30px] border border-[#E0E3F0] bg-gradient-to-r from-[#6D28D9] via-[#6D28D9] to-[#C4B5FD] px-4 py-5 text-center shadow-[0_1px_3px_rgba(21,21,43,0.08)] sm:px-5 sm:py-6">
             <p className="font-display text-[2.1rem] leading-[0.9] tracking-tight text-white sm:text-[4.1rem]">
               SIGN-UP NOW

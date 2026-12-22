@@ -34,7 +34,7 @@ export function WinnerCard({
       className={`min-w-0 shrink-0 ${className}`.trim()}
       style={{ width, flexBasis: width }}
     >
-      <div className="flex h-full flex-col overflow-hidden rounded-[22px] border border-[#E0E3F0] bg-paper shadow-[0_8px_24px_rgba(21,21,43,0.08)]">
+      <div className="flex h-full flex-col overflow-hidden rounded-[22px] border border-[#E0E3F0] bg-paper shadow-[0_2px_6px_rgba(76,29,149,0.10),0_16px_36px_rgba(76,29,149,0.14)]">
         <div className="border-b border-[#E0E3F0] bg-[#F4F5FB] p-3">
           <div className="mb-3 flex items-center justify-between gap-2">
             <span className="inline-flex border border-[#E0E3F0] bg-yellow px-2 py-1 text-[10px] font-bold uppercase tracking-[0.12em] text-ink">

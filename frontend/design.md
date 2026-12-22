@@ -8,3 +8,4 @@ Feedback fix: v1 was monochrome teal, white cards blended into white bg.
 - Logo two-tone ink/violet + coral. Filter pills rounded-full, active gradient.
 - Balance card violet-indigo gradient; admin stat cards each different tint.
 - Legacy tokens: red/pink=coral, yellow=amber. Layout/logic/routes unchanged.
+- v2 completion: tinted page bg on every page (incl. profile/account), white cards with #D8DCEF border + indigo layered shadow everywhere, rounded-full gradient filter pills, gradient balance, multi-tint admin stats. No single-colour teal.
