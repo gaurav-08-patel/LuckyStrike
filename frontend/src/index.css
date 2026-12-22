@@ -1,212 +1,47 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=DM+Sans:wght@400;500;700;900&display=swap");
 @import "tailwindcss";
-
-@theme {
-  --font-display: "DM Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
-
-  /* v3: old LuckyStrike colours only — pink primary, cream, ink, red, yellow, mint/sky/lilac tints. No purple/blue gradients, no teal/violet. */
-  --color-paper: #ffffff;
-  --color-warm: #FFF8EC;
-  --color-ink: #171310;
-  --color-muted: #6B5D52;
-  --color-line: #2A211C;
-  --color-accent: #FF2D78;
-  --color-accent-hover: #E91E63;
-  --color-accent-tint: #FFE7F0;
-  --color-coral: #FF3B30;
-  --color-amber: #FFB300;
-  --color-emerald: #2EC4A6;
-  --color-sky: #56CCF2;
-  --color-accent-soft: #FFE7F0;
-  --color-success: #1E9E6A;
-  --color-danger: #FF3B30;
-
-  /* Legacy token names kept so existing classes keep working,
-     remapped onto the minimal palette. */
-  --color-red: #FF3B30;
-  --color-pink: #FF2D78;
-  --color-yellow: #FFD400;
-  --color-pink-tint: #FFE7F0;
-  --color-yellow-tint: #FFF3C4;
+@theme{
+ --font-display:"Fraunces",Georgia,serif;
+ --font-sans:"DM Sans",sans-serif;
+ --color-paper:#FAF6EF; --color-warm:#F3EAD8; --color-ink:#123332;
+ --color-red:#FF5A3C; --color-pink:#FF5A3C; --color-yellow:#C9A227;
+ --color-pink-tint:#FBE9E2; --color-yellow-tint:#F6EBC8;
+ --color-forest:#123332; --color-gold:#C9A227; --color-coral:#FF5A3C; --color-ivory:#FAF6EF;
 }
-
-@layer base {
-  html {
-    @apply scroll-smooth antialiased;
-  }
-
-  body {
-    @apply min-h-screen font-sans text-ink;
-    background: #FFF8EC;
-    overflow-x: hidden;
-  }
-
-  #root {
-    @apply min-h-screen;
-  }
-
-  * {
-    box-sizing: border-box;
-  }
-
-  a {
-    color: inherit;
-    text-decoration: none;
-  }
-
-  img {
-    display: block;
-    max-width: 100%;
-  }
-
-  button,
-  input,
-  textarea,
-  select {
-    font: inherit;
-  }
-
-  button,
-  a[href],
-  [role="button"] {
-    cursor: pointer;
-  }
-
-  button:disabled,
-  [disabled] {
-    cursor: not-allowed;
-  }
+@layer base{
+ html{@apply scroll-smooth antialiased}
+ body{@apply min-h-screen font-sans; background:#FAF6EF;color:#123332;overflow-x:hidden}
+ #root{@apply min-h-screen} *{box-sizing:border-box}
+ a{color:inherit;text-decoration:none} img{display:block;max-width:100%}
+ button,input,textarea,select{font:inherit}
+ button,a[href],[role="button"]{cursor:pointer}
+ button:disabled,[disabled]{cursor:not-allowed}
+ input,textarea,select{background:#fff;border:1px solid #12333233;border-radius:12px}
+ input:focus,textarea:focus,select:focus{outline:2px solid #C9A227;outline-offset:1px}
+ table{border-collapse:separate;border-spacing:0}
 }
-
-@layer components {
-  .page-wrap {
-    width: min(1180px, calc(100% - 40px));
-    margin-inline: auto;
-  }
-
-  @media (min-width: 480px) {
-    .page-wrap {
-      width: min(1180px, calc(100% - 64px));
-    }
-  }
-
-  /* Headings: elegant normal-case sans, tight tracking.
-     (Was Anton heavy uppercase in the pop-art system.) */
-  .font-display {
-    font-family: var(--font-display);
-    font-weight: 700;
-    letter-spacing: -0.02em;
-    text-transform: none;
-  }
-
-  /* Card surface: white on cream, 1.5px ink border + soft offset shadow so cards stand out. */
-  .stamped-panel {
-    border: 1.5px solid #2A211C;
-    border-radius: 20px;
-    background: var(--color-paper);
-    box-shadow: 4px 4px 0 rgba(23,19,16,0.90), 0 16px 32px rgba(23,19,16,0.12);
-  }
-
-  .ticket-chip {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.35rem;
-    border: 1.5px solid #2A211C;
-    border-radius: 999px;
-    background: var(--color-accent-tint);
-    color: var(--color-accent-hover);
-    font-size: 0.85rem;
-    font-weight: 600;
-  }
-
-  .ticket-button {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    border: 1px solid transparent;
-    border-radius: 999px;
-    box-shadow: 0 1px 2px rgba(23, 19, 16, 0.08);
-    padding: 14px 28px;
-    font-size: 1rem;
-    font-weight: 600;
-    transition:
-      transform 0.15s ease,
-      box-shadow 0.15s ease,
-      background-color 0.15s ease,
-      color 0.15s ease,
-      border-color 0.15s ease;
-  }
-
-  .ticket-button:hover {
-    transform: translateY(-1px);
-    box-shadow: 3px 3px 0 rgba(23,19,16,0.90);
-  }
-
-  .ticket-button--red {
-    background: #FF2D78;
-    color: #ffffff;
-  }
-
-  .ticket-button--red:hover {
-    background: #E91E63;
-  }
-
-  .ticket-button--yellow {
-    background: #FFD400;
-    color: #171310;
-  }
-
-  .ticket-button--outline {
-    background: var(--color-paper);
-    border-color: var(--color-line);
-    color: var(--color-ink);
-  }
-
-  .ticket-button--outline:hover {
-    border-color: var(--color-accent);
-    color: var(--color-accent-hover);
-  }
-
-  .ticket-button--nav {
-    padding: 10px 22px;
-    font-size: 0.9rem;
-  }
+@layer components{
+ .page-wrap{width:min(1240px,calc(100% - 40px));margin-inline:auto}
+ @media(min-width:480px){.page-wrap{width:min(1240px,calc(100% - 64px))}}
+ .font-display{font-family:var(--font-display);letter-spacing:-0.01em}
+ .stamped-panel,.stamped{background:#fff;border:1px solid #1233322e;border-radius:20px;box-shadow:0 18px 40px rgba(18,51,50,.12)}
+ .ticket-chip{display:inline-flex;align-items:center;justify-content:center;gap:.35rem;border:1px solid #C9A227;background:#123332;border-radius:999px;color:#F6EBC8;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+ .ticket-button{display:inline-flex;align-items:center;justify-content:center;border:1px solid #123332;border-radius:999px;box-shadow:0 10px 24px rgba(18,51,50,.18);padding:15px 30px;font-weight:700;transition:transform .15s ease,box-shadow .15s ease}
+ .ticket-button:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(18,51,50,.22)}
+ .ticket-button--red{background:#FF5A3C;color:#fff;border-color:#FF5A3C}
+ .ticket-button--yellow{background:#C9A227;color:#123332;border-color:#C9A227}
+ .ticket-button--outline{background:#fff;color:#123332}
+ .ticket-button--nav{padding:11px 24px;font-size:.9rem}
+ .perforation{border-top:2px dashed #12333240}
+ .eyebrow{font-size:.78rem;font-weight:900;letter-spacing:.18em;text-transform:uppercase;color:#B07E10}
 }
-
-@keyframes shine {
-  0% {
-    transform: translateX(-220%) skewX(-12deg);
-    opacity: 0;
-  }
-
-  15% {
-    opacity: 0.9;
-  }
-
-  45% {
-    opacity: 1;
-  }
-
-  70% {
-    opacity: 0.85;
-  }
-
-  100% {
-    transform: translateX(320%) skewX(-12deg);
-    opacity: 0;
-  }
-}
-
-@keyframes toast-in-top {
-  0% {
-    opacity: 0;
-    transform: translateY(-18px) scale(0.96);
-  }
-
-  100% {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
+@keyframes shine{0%{transform:translateX(-220%) skewX(-12deg);opacity:0}15%{opacity:.9}45%{opacity:1}70%{opacity:.85}100%{transform:translateX(320%) skewX(-12deg);opacity:0}}
+@keyframes toast-in-top{0%{opacity:0;transform:translateY(-18px) scale(.96)}100%{opacity:1;transform:translateY(0) scale(1)}}
+@layer components{
+ .real-ticket{position:relative;background:#fff;border:1px solid #12333238;border-radius:22px;box-shadow:0 22px 48px rgba(18,51,50,.16)}
+ .real-ticket::before,.real-ticket::after{content:"";position:absolute;top:62%;width:28px;height:28px;border-radius:999px;background:#FAF6EF;border:1px solid #12333238;z-index:5}
+ .real-ticket::before{left:-15px}.real-ticket::after{right:-15px}
+ .ticket-stub{border-top:2px dashed #12333255;background:#F6EBC8;border-radius:0 0 22px 22px}
+ .barcode{height:38px;background:repeating-linear-gradient(90deg,#123332 0 2px,transparent 2px 5px,#123332 5px 8px,transparent 8px 11px,#123332 11px 12px,transparent 12px 16px)}
+ .stub-code{writing-mode:vertical-rl;transform:rotate(180deg);letter-spacing:.22em}
 }
