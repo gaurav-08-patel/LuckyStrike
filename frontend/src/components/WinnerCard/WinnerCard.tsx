@@ -34,13 +34,13 @@ export function WinnerCard({
       className={`min-w-0 shrink-0 ${className}`.trim()}
       style={{ width, flexBasis: width }}
     >
-      <div className="flex h-full flex-col overflow-hidden rounded-[22px] border-2 border-ink bg-paper shadow-[6px_6px_0_#171310]">
-        <div className="border-b-2 border-ink bg-[#fff0f5] p-3">
+      <div className="flex h-full flex-col overflow-hidden rounded-[22px] border border-[#E4E4E7] bg-paper shadow-[0_8px_24px_rgba(24,24,27,0.08)]">
+        <div className="border-b border-[#E4E4E7] bg-[#FAFAF9] p-3">
           <div className="mb-3 flex items-center justify-between gap-2">
-            <span className="inline-flex border-2 border-ink bg-yellow px-2 py-1 text-[10px] font-black uppercase tracking-[0.12em] text-ink">
+            <span className="inline-flex border border-[#E4E4E7] bg-yellow px-2 py-1 text-[10px] font-black uppercase tracking-[0.12em] text-ink">
               Winner
             </span>
-            <span className="font-display text-lg uppercase text-ink">
+            <span className="font-display text-lg text-ink">
               {winner.id}
             </span>
           </div>
@@ -48,16 +48,16 @@ export function WinnerCard({
           <img
             src={winner.image}
             alt={winner.name}
-            className="h-56 w-full rounded-[18px] border-2 border-ink object-cover select-none"
+            className="h-56 w-full rounded-[18px] border border-[#E4E4E7] object-cover select-none"
           />
         </div>
 
         <div className="flex flex-1 flex-col justify-between space-y-3 bg-paper p-4">
-          <div className="flex min-h-[3.75rem] items-center justify-between gap-3 border-b-2 border-ink pb-2">
-            <span className="font-display text-xl uppercase leading-none text-ink">
+          <div className="flex min-h-[3.75rem] items-center justify-between gap-3 border-b border-[#E4E4E7] pb-2">
+            <span className="font-display text-xl leading-none text-ink">
               {winner.name}
             </span>
-            <span className="font-display text-xl uppercase leading-none text-red">
+            <span className="font-display text-xl leading-none text-red">
               {moneyFormatter.format(winner.cash)}
             </span>
           </div>

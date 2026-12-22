@@ -122,12 +122,12 @@ export default function Footer({
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-paper border-t-3 border-ink">
+    <footer className="bg-paper border-t-3 border-[#E4E4E7]">
       <div className="max-w-[1180px] mx-auto px-6 md:px-8 py-14">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-6">
           {/* Logo */}
           <div className="lg:col-span-3">
-            <div className="font-display text-2xl uppercase leading-none">
+            <div className="font-display text-2xl leading-none">
               Lucky<span className="text-pink">Strike</span>
             </div>
             <p className="mt-3 text-sm text-ink/60 font-medium max-w-[220px]">
@@ -167,7 +167,7 @@ export default function Footer({
               href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="stamped bg-red text-white flex items-center justify-between px-5 py-4 hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-pressed transition-all duration-fast"
+              className="stamped bg-red text-white flex items-center justify-between px-5 py-4 hover:shadow-pressed transition-all duration-fast"
             >
               <span className="font-bold text-sm leading-tight">
                 Have questions?
@@ -194,7 +194,7 @@ export default function Footer({
         </div>
 
         {/* Social row */}
-        <div className="mt-12 pt-8 border-t-2 border-ink/10 flex flex-wrap gap-3">
+        <div className="mt-12 pt-8 border-t border-[#E4E4E7]/10 flex flex-wrap gap-3">
           {socialLinks.map((social) => (
             <a
               key={social.label}
@@ -202,7 +202,7 @@ export default function Footer({
               aria-label={social.label}
               target="_blank"
               rel="noopener noreferrer"
-              className={`stamped w-11 h-11 rounded-full bg-paper flex items-center justify-center transition-all duration-fast hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-pressed ${socialHoverClasses[social.hoverAccent ?? 'pink']}`}
+              className={`stamped w-11 h-11 rounded-full bg-paper flex items-center justify-center transition-all duration-fast hover:shadow-pressed ${socialHoverClasses[social.hoverAccent ?? 'pink']}`}
             >
               {social.icon}
             </a>

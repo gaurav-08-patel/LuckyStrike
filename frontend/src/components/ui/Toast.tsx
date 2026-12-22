@@ -88,13 +88,13 @@ export function ToastProvider({ children }: { children: ReactNode }) {
           <div
             key={item.id}
             className={[
-              "pointer-events-auto transform rounded-[18px] border-[3px] border-ink bg-paper p-3 shadow-[5px_5px_0_#171310] transition-all duration-180 ease-out",
+              "pointer-events-auto transform rounded-[18px] border border-[#E4E4E7] bg-paper p-3 shadow-[0_1px_3px_rgba(24,24,27,0.08)] transition-all duration-180 ease-out",
               item.closing
                 ? "-translate-y-3 scale-[0.97] opacity-0"
                 : "translate-y-0 scale-100 opacity-100",
-              item.variant === "success" ? "bg-[#f4ffea]" : "",
-              item.variant === "error" ? "bg-[#fff2f2]" : "",
-              item.variant === "info" ? "bg-[#fff7dc]" : "",
+              item.variant === "success" ? "bg-[#F0FDF9]" : "",
+              item.variant === "error" ? "bg-[#FAFAF9]" : "",
+              item.variant === "info" ? "bg-[#FAFAF9]" : "",
             ].join(" ")}
             style={{
               animation: item.closing ? "none" : "toast-in-top 0.22s ease-out",
@@ -102,7 +102,7 @@ export function ToastProvider({ children }: { children: ReactNode }) {
           >
             <div className="flex items-start justify-between gap-3">
               <div>
-                <p className="font-display text-lg leading-none uppercase text-ink">
+                <p className="font-display text-lg leading-none text-ink">
                   {item.title}
                 </p>
                 {item.message ? (
@@ -114,10 +114,10 @@ export function ToastProvider({ children }: { children: ReactNode }) {
 
               <div
                 className={[
-                  "mt-0.5 h-3 w-3 shrink-0 rounded-full border-[2px] border-ink",
-                  item.variant === "success" ? "bg-[#1fbf73]" : "",
-                  item.variant === "error" ? "bg-[#ff3b30]" : "",
-                  item.variant === "info" ? "bg-[#ffd400]" : "",
+                  "mt-0.5 h-3 w-3 shrink-0 rounded-full border border-[#E4E4E7]",
+                  item.variant === "success" ? "bg-[#16A34A]" : "",
+                  item.variant === "error" ? "bg-[#0F766E]" : "",
+                  item.variant === "info" ? "bg-[#CCFBF1]" : "",
                 ].join(" ")}
               />
             </div>
