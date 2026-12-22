@@ -1,18 +1,30 @@
-@import url("https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;700;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&display=swap");
 @import "tailwindcss";
 
 @theme {
-  --font-display: "Anton", sans-serif;
-  --font-sans: "DM Sans", sans-serif;
+  --font-display: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
 
+  /* Clean modern minimal palette (frontend-style-1) */
   --color-paper: #ffffff;
-  --color-warm: #fffbf7;
-  --color-ink: #171310;
-  --color-red: #ff3b30;
-  --color-pink: #ff2d78;
-  --color-yellow: #ffd400;
-  --color-pink-tint: #fff0f5;
-  --color-yellow-tint: #fffae0;
+  --color-warm: #fafaf9;
+  --color-ink: #18181b;
+  --color-muted: #71717a;
+  --color-line: #e4e4e7;
+  --color-accent: #0f766e;
+  --color-accent-hover: #115e59;
+  --color-accent-tint: #f0fdf9;
+  --color-accent-soft: #ccfbf1;
+  --color-success: #16a34a;
+  --color-danger: #dc2626;
+
+  /* Legacy token names kept so existing classes keep working,
+     remapped onto the minimal palette. */
+  --color-red: #0f766e;
+  --color-pink: #0f766e;
+  --color-yellow: #ccfbf1;
+  --color-pink-tint: #f0fdf9;
+  --color-yellow-tint: #f0fdf9;
 }
 
 @layer base {
@@ -21,7 +33,8 @@
   }
 
   body {
-    @apply min-h-screen bg-paper font-sans text-ink;
+    @apply min-h-screen font-sans text-ink;
+    background: #fafaf9;
     overflow-x: hidden;
   }
 
@@ -74,15 +87,22 @@
     }
   }
 
+  /* Headings: elegant normal-case sans, tight tracking.
+     (Was Anton heavy uppercase in the pop-art system.) */
   .font-display {
     font-family: var(--font-display);
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    text-transform: none;
   }
 
+  /* Card surface: thin border, soft shadow, generous radius.
+     (Was 3px ink border + hard offset shadow.) */
   .stamped-panel {
-    border: 3px solid var(--color-ink);
-    box-shadow: 6px 6px 0 var(--color-ink);
+    border: 1px solid var(--color-line);
+    border-radius: 20px;
+    background: var(--color-paper);
+    box-shadow: 0 1px 3px rgba(24, 24, 27, 0.06), 0 8px 24px rgba(24, 24, 27, 0.04);
   }
 
   .ticket-chip {
@@ -90,52 +110,64 @@
     align-items: center;
     justify-content: center;
     gap: 0.35rem;
-    border: 3px solid var(--color-ink);
-    background: var(--color-pink);
-    box-shadow: 3px 3px 0 var(--color-ink);
-    color: #ffffff;
+    border: 1px solid var(--color-accent-soft);
+    border-radius: 999px;
+    background: var(--color-accent-tint);
+    color: var(--color-accent-hover);
     font-size: 0.85rem;
-    font-weight: 700;
+    font-weight: 600;
   }
 
   .ticket-button {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    border: 3px solid var(--color-ink);
-    box-shadow: 5px 5px 0 var(--color-ink);
-    padding: 16px 30px;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    box-shadow: 0 1px 2px rgba(24, 24, 27, 0.08);
+    padding: 14px 28px;
     font-size: 1rem;
-    font-weight: 700;
+    font-weight: 600;
     transition:
-      transform 0.12s ease,
-      box-shadow 0.12s ease,
-      background-color 0.12s ease,
-      color 0.12s ease;
+      transform 0.15s ease,
+      box-shadow 0.15s ease,
+      background-color 0.15s ease,
+      color 0.15s ease,
+      border-color 0.15s ease;
   }
 
   .ticket-button:hover {
-    transform: translate(3px, 3px);
-    box-shadow: 2px 2px 0 var(--color-ink);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 14px rgba(15, 118, 110, 0.18);
   }
 
   .ticket-button--red {
-    background: var(--color-red);
+    background: var(--color-accent);
     color: #ffffff;
   }
 
+  .ticket-button--red:hover {
+    background: var(--color-accent-hover);
+  }
+
   .ticket-button--yellow {
-    background: var(--color-yellow);
-    color: var(--color-ink);
+    background: var(--color-accent-soft);
+    color: var(--color-accent-hover);
   }
 
   .ticket-button--outline {
     background: var(--color-paper);
+    border-color: var(--color-line);
     color: var(--color-ink);
   }
 
+  .ticket-button--outline:hover {
+    border-color: var(--color-accent);
+    color: var(--color-accent-hover);
+  }
+
   .ticket-button--nav {
-    padding: 11px 24px;
+    padding: 10px 22px;
     font-size: 0.9rem;
   }
 }
