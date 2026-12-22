@@ -16,9 +16,9 @@ interface SectionProps {
 
 function Section({ number, title, children }: SectionProps) {
   return (
-    <section className="mb-6 border border-[#F3D9E4] bg-paper p-6 shadow-[0_12px_32px_rgba(255,45,120,0.10)] md:p-8">
+    <section className="mb-6 border border-[#F3D9E4] bg-paper p-6 shadow-[0_10px_30px_rgba(255,45,120,0.12)] md:p-8">
       <h2 className="mb-4 flex items-start gap-3 font-display text-2xl md:text-3xl">
-        <span className="text-red">{number}.</span> {title}
+        <span className="text-pink">{number}.</span> {title}
       </h2>
       <div className="space-y-3 text-[0.98rem] leading-relaxed text-ink/90">
         {children}
@@ -29,10 +29,10 @@ function Section({ number, title, children }: SectionProps) {
 
 export default function PrivacyPolicy() {
   return (
-    <main className="min-h-screen bg-warm">
+    <main className="min-h-screen bg-[#FFF9FB]">
       <div className="border-b border-[#F3D9E4] bg-paper">
         <div className="mx-auto max-w-[880px] px-6 py-14 md:px-8">
-          <span className="mb-5 inline-block border border-[#F3D9E4] bg-[#FFD6E8] px-4 py-1 text-sm font-bold shadow-[0_12px_32px_rgba(255,45,120,0.10)]">
+          <span className="mb-5 inline-block border border-[#F3D9E4] bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] px-4 py-1 text-sm font-bold shadow-[0_10px_30px_rgba(255,45,120,0.12)]">
             Legal
           </span>
           <h1 className="mb-3 font-display text-4xl md:text-5xl">
@@ -176,7 +176,7 @@ export default function PrivacyPolicy() {
             process personal information, please contact us at{" "}
             <a
               href="mailto:support@luckystrike.com"
-              className="font-bold text-red underline"
+              className="font-bold text-pink underline"
             >
               support@luckystrike.com
             </a>

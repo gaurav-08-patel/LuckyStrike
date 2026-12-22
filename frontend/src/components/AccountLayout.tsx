@@ -37,20 +37,20 @@ function AccountLayout({
   const avatarUrl = user?.profileImage ?? null;
   const roleBadgeClasses =
     user?.isAdmin === true
-      ? "border-[#F3D9E4] bg-white text-ink shadow-[0_12px_32px_rgba(255,45,120,0.10)]"
-      : "border-[#D81B60] bg-white text-ink shadow-[0_12px_32px_rgba(255,45,120,0.10)]";
+      ? "border-violet-700 bg-[linear-gradient(135deg,#f3e8ff_0%,#ede9fe_45%,#f5f3ff_100%)] text-violet-900 shadow-[0_10px_30px_rgba(255,45,120,0.12)]"
+      : "border-emerald-700 bg-[linear-gradient(135deg,#ecfdf5_0%,#d1fae5_45%,#f0fdf4_100%)] text-emerald-900 shadow-[0_10px_30px_rgba(255,45,120,0.12)]";
 
   const profileCard = (
-    <div className="mb-5 rounded-[18px] border border-[#F3D9E4] bg-white p-3 shadow-[0_12px_32px_rgba(255,45,120,0.10)]">
+    <div className="mb-5 rounded-[18px] border border-[#F3D9E4] bg-[linear-gradient(135deg,#fffaf5_0%,#f5efe9_45%,#fdf2f8_100%)] p-3 shadow-[0_10px_30px_rgba(255,45,120,0.12)]">
       <div className="flex items-center gap-3">
         {avatarUrl ? (
           <img
             src={avatarUrl}
             alt={fullName}
-            className="h-12 w-12 shrink-0 rounded-full border border-white/80 bg-[#FFFFFF] object-cover shadow-[0_0_0_2px_rgba(255,255,255,0.9)]"
+            className="h-12 w-12 shrink-0 rounded-full border border-white/80 bg-[#fff3f8] object-cover shadow-[0_0_0_2px_rgba(255,255,255,0.9)]"
           />
         ) : (
-          <div className="flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-full border border-white/80 bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] text-sm font-bold uppercase text-white shadow-[0_0_0_2px_rgba(255,255,255,0.9)]">
+          <div className="flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-full border border-white/80 bg-[#1a1a1a] text-sm font-black text-white shadow-[0_0_0_2px_rgba(255,255,255,0.9)]">
             {initials}
           </div>
         )}
@@ -64,7 +64,7 @@ function AccountLayout({
       </div>
 
       <div
-        className={`mt-3 inline-flex items-center gap-1.5 rounded-full border px-2 py-1 text-[0.56rem] font-bold uppercase tracking-[0.12em] ${roleBadgeClasses}`}
+        className={`mt-3 inline-flex items-center gap-1.5 rounded-full border px-2 py-1 text-[0.56rem] font-black tracking-[0.12em] ${roleBadgeClasses}`}
       >
         <span className="inline-block h-1.5 w-1.5 rounded-full bg-current" />
         {roleLabel}
@@ -93,20 +93,20 @@ function AccountLayout({
         }
 
         .account-scrollbar::-webkit-scrollbar-thumb {
-          background:#FFFFFF;
+          background: linear-gradient(180deg, #ff73ad 0%, #FF2D78 100%);
           border: 1px solid rgba(23, 19, 16, 0.12);
           border-radius: 999px;
         }
 
         .account-scrollbar::-webkit-scrollbar-thumb:hover {
-          background:#FFFFFF;
+          background: linear-gradient(180deg, #ff5ea3 0%, #ef2f7d 100%);
         }
       `}</style>
 
       <SiteHeader
         brand={
           <>
-            Lucky<span className="text-red">Strike</span>
+            Lucky<span className="text-pink">Strike</span>
           </>
         }
       />
@@ -118,7 +118,7 @@ function AccountLayout({
               type="button"
               aria-label="Open account menu"
               onClick={() => setSidebarOpen(true)}
-              className="inline-flex items-center gap-2 rounded-full border border-[#F3D9E4] bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] px-3 py-2 text-[0.62rem] font-bold uppercase tracking-[0.08em] text-ink shadow-[0_12px_32px_rgba(255,45,120,0.10)] transition-all duration-200 hover:-translate-y-0.5"
+              className="inline-flex items-center gap-2 rounded-full border border-[#F3D9E4] bg-[#FFB3D1] px-3 py-2 text-[0.62rem] font-black tracking-[0.08em] text-ink shadow-[0_10px_30px_rgba(255,45,120,0.12)] transition-all duration-200 hover:-translate-y-0.5"
             >
               Menu
               <svg
@@ -143,9 +143,9 @@ function AccountLayout({
         <div className="mt-4 flex flex-col gap-4 lg:mt-6 lg:flex-row lg:items-start lg:gap-5">
           {sidebar && (
             <>
-              <aside className="hidden w-[260px] shrink-0 self-start rounded-[24px] border border-[#F3D9E4] bg-[#FFF9FB] p-3 shadow-[0_12px_32px_rgba(255,45,120,0.10)] lg:sticky lg:top-[100px] lg:flex lg:max-h-[calc(100vh-120px)] lg:min-h-0 lg:flex-col lg:overflow-hidden">
+              <aside className="hidden w-[260px] shrink-0 self-start rounded-[24px] border border-[#F3D9E4] bg-[#fffaf7] p-3 shadow-[0_10px_30px_rgba(255,45,120,0.12)] lg:sticky lg:top-[100px] lg:flex lg:max-h-[calc(100vh-120px)] lg:min-h-0 lg:flex-col lg:overflow-hidden">
                 <div className="mb-4 px-2 pt-2">
-                  <p className="text-[0.62rem] font-bold uppercase tracking-[0.14em] text-ink/60">
+                  <p className="text-[0.62rem] font-black tracking-[0.14em] text-ink/60">
                     {subtitle}
                   </p>
                 </div>
@@ -159,7 +159,7 @@ function AccountLayout({
                     <button
                       type="button"
                       onClick={() => setLogoutConfirmOpen(true)}
-                      className="flex w-full items-center justify-center gap-3 rounded-[14px] border-2 border-[#D81B60] bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] px-3 py-2 text-white font-bold uppercase tracking-[0.06em] shadow-[0_12px_32px_rgba(255,45,120,0.10)]"
+                      className="flex w-full items-center justify-center gap-3 rounded-[14px] border border-[#E91E63] bg-gradient-to-r from-[#FF7AB6] to-[#FF2D78] px-3 py-2 text-white font-black tracking-[0.06em] shadow-[0_10px_30px_rgba(255,45,120,0.12)]"
                     >
                       <FiLogOut className="h-4 w-4" />
                       Logout
@@ -177,7 +177,7 @@ function AccountLayout({
                 onClick={() => setSidebarOpen(false)}
               >
                 <div
-                  className={`relative z-[70] h-full w-[82%] max-w-[320px] border-r-[3px] border-[#F3D9E4] bg-[#FFF9FB] p-4 shadow-[8px_0_24px_rgba(255,45,120,0.08)] transition-transform duration-300 ease-out ${
+                  className={`relative z-[70] h-full w-[82%] max-w-[320px] border-r border-[#F3D9E4] bg-[#fffaf7] p-4 shadow-[8px_0_0_#1A1A1E] transition-transform duration-300 ease-out ${
                     sidebarOpen ? "translate-x-0" : "-translate-x-full"
                   }`}
                   style={{
@@ -188,7 +188,7 @@ function AccountLayout({
                 >
                   <div className="mb-5 flex items-center justify-between gap-3">
                     <div>
-                      <p className="text-[0.62rem] font-bold uppercase tracking-[0.14em] text-ink/60">
+                      <p className="text-[0.62rem] font-black tracking-[0.14em] text-ink/60">
                         {subtitle}
                       </p>
                     </div>
@@ -196,7 +196,7 @@ function AccountLayout({
                     <button
                       type="button"
                       onClick={() => setSidebarOpen(false)}
-                      className="flex h-10 w-10 items-center justify-center rounded-full border border-[#F3D9E4] bg-white text-xl font-bold text-ink"
+                      className="flex h-10 w-10 items-center justify-center rounded-full border border-[#F3D9E4] bg-white text-xl font-black text-ink"
                     >
                       ×
                     </button>
@@ -221,7 +221,7 @@ function AccountLayout({
                         <button
                           type="button"
                           onClick={() => setLogoutConfirmOpen(true)}
-                          className="flex w-full items-center justify-center gap-3 rounded-[12px] border-2 border-[#D81B60] bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] px-3 py-2 text-white font-bold uppercase tracking-[0.06em] shadow-[0_12px_32px_rgba(255,45,120,0.10)]"
+                          className="flex w-full items-center justify-center gap-3 rounded-[12px] border border-[#E91E63] bg-gradient-to-r from-[#FF7AB6] to-[#FF2D78] px-3 py-2 text-white font-black tracking-[0.06em] shadow-[0_10px_30px_rgba(255,45,120,0.12)]"
                         >
                           <FiLogOut className="h-4 w-4" />
                           Logout
@@ -238,7 +238,7 @@ function AccountLayout({
                           <button
                             type="button"
                             onClick={() => setLogoutConfirmOpen(true)}
-                            className="w-full rounded-[12px] border-2 border-[#D81B60] bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] px-3 py-3 text-white font-bold uppercase tracking-[0.06em] shadow-[0_12px_32px_rgba(255,45,120,0.10)]"
+                            className="w-full rounded-[12px] border border-[#E91E63] bg-gradient-to-r from-[#FF7AB6] to-[#FF2D78] px-3 py-3 text-white font-black tracking-[0.06em] shadow-[0_10px_30px_rgba(255,45,120,0.12)]"
                           >
                             <div className="flex items-center justify-center gap-3">
                               <FiLogOut className="h-4 w-4" />
@@ -274,7 +274,7 @@ function AccountLayout({
             }`}
             onClick={(e) => e.stopPropagation()}
           >
-            <h3 className="mb-3 text-lg font-bold text-ink">Confirm logout</h3>
+            <h3 className="mb-3 text-lg font-black text-ink">Confirm logout</h3>
             <p className="mb-5 text-sm text-ink/80">
               Are you sure you want to log out?
             </p>
@@ -283,7 +283,7 @@ function AccountLayout({
               <button
                 type="button"
                 onClick={() => setLogoutConfirmOpen(false)}
-                className="rounded-md px-3 py-2 text-sm font-bold text-ink/80"
+                className="rounded-xl px-3 py-2 text-sm font-bold text-ink/80"
               >
                 Cancel
               </button>
@@ -297,7 +297,7 @@ function AccountLayout({
                   setLogoutConfirmOpen(false);
                   navigate("/");
                 }}
-                className="rounded-md bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] px-4 py-2 text-sm font-bold text-white"
+                className="rounded-xl bg-gradient-to-r from-[#FF7AB6] to-[#FF2D78] px-4 py-2 text-sm font-black text-white"
               >
                 Logout
               </button>

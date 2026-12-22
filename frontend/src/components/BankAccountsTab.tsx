@@ -176,9 +176,9 @@ export default function BankAccountsTab() {
   };
 
   return (
-    <div className="space-y-6 rounded-[24px] border border-[#FFE7F0] bg-white p-6 shadow-[0_10px_30px_rgba(255,45,120,0.08)]">
+    <div className="space-y-6 rounded-[24px] border border-[#ffe7ec] bg-gradient-to-br from-[#fff7f8] to-[#fffdfa] p-6 shadow-[0_10px_30px_rgba(255,93,160,0.08)]">
       <div className="flex flex-col gap-2">
-        <h2 className="font-display text-[2rem] font-bold text-[#1A1A1E]">
+        <h2 className="font-display text-[2rem] font-black text-pink-600">
           Bank accounts
         </h2>
         <p className="text-sm text-ink/70">
@@ -187,16 +187,16 @@ export default function BankAccountsTab() {
       </div>
 
       <div className="grid gap-6 lg:grid-cols-[1.3fr_0.9fr]">
-        <div className="rounded-[20px] border border-[#FFE7F0] bg-white p-5 shadow-[0_8px_18px_rgba(255,45,120,0.06)]">
+        <div className="rounded-[20px] border border-[#ffe7ec] bg-white p-5 shadow-[0_8px_18px_rgba(255,93,160,0.06)]">
           <div className="mb-4 flex items-center justify-between gap-3">
-            <h3 className="font-display text-[1.5rem] font-bold text-[#1A1A1E]">
+            <h3 className="font-display text-[1.5rem] font-black text-pink-600">
               {editingId ? "Edit bank account" : "Add bank account"}
             </h3>
             {editingId ? (
               <button
                 type="button"
                 onClick={resetForm}
-                className="rounded-md border border-[#F3D9E4] bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] px-3 py-2 text-xs font-bold uppercase tracking-[0.08em] text-[#1A1A1E]"
+                className="rounded-xl border border-pink-200 bg-pink-50 px-3 py-2 text-xs font-black tracking-[0.08em] text-pink-700"
               >
                 Cancel
               </button>
@@ -204,98 +204,98 @@ export default function BankAccountsTab() {
           </div>
 
           {error ? (
-            <div className="mb-4 rounded-xl border border-red-400 bg-red-50 p-3 text-sm text-red-700">
+            <div className="mb-4 rounded-xl border border-pink-400 bg-red-50 p-3 text-sm text-pink-700">
               {error}
             </div>
           ) : null}
 
           <div className="grid gap-4 md:grid-cols-2">
-            <label className="space-y-2 text-xs font-bold uppercase tracking-[0.08em] text-[#1A1A1E] md:col-span-2">
+            <label className="space-y-2 text-xs font-black tracking-[0.08em] text-pink-600 md:col-span-2">
               <span>Account holder name</span>
               <input
                 value={form.accountHolderName}
                 onChange={(event) => handleChange("accountHolderName", event.target.value)}
-                className="mt-1 w-full rounded-md border border-[#F3D9E4] bg-[#FFFFFF] px-3 py-2.5 text-sm font-medium normal-case text-ink outline-none transition-all focus:border-[#F3D9E4] focus:ring-2 focus:ring-[#FF2D78]"
+                className="mt-1 w-full rounded-xl border border-pink-200 bg-[#fffafc] px-3 py-2.5 text-sm font-medium normal-case text-ink outline-none transition-all focus:border-pink-400 focus:ring-2 focus:ring-pink-100"
                 placeholder="Account holder name"
               />
             </label>
 
-            <label className="space-y-2 text-xs font-bold uppercase tracking-[0.08em] text-[#1A1A1E]">
+            <label className="space-y-2 text-xs font-black tracking-[0.08em] text-pink-600">
               <span>Bank name</span>
               <input
                 value={form.bankName}
                 onChange={(event) => handleChange("bankName", event.target.value)}
-                className="mt-1 w-full rounded-md border border-[#F3D9E4] bg-[#FFFFFF] px-3 py-2.5 text-sm font-medium normal-case text-ink outline-none transition-all focus:border-[#F3D9E4] focus:ring-2 focus:ring-[#FF2D78]"
+                className="mt-1 w-full rounded-xl border border-pink-200 bg-[#fffafc] px-3 py-2.5 text-sm font-medium normal-case text-ink outline-none transition-all focus:border-pink-400 focus:ring-2 focus:ring-pink-100"
                 placeholder="Bank name"
               />
             </label>
 
-            <label className="space-y-2 text-xs font-bold uppercase tracking-[0.08em] text-[#1A1A1E]">
+            <label className="space-y-2 text-xs font-black tracking-[0.08em] text-pink-600">
               <span>Branch name</span>
               <input
                 value={form.branchName}
                 onChange={(event) => handleChange("branchName", event.target.value)}
-                className="mt-1 w-full rounded-md border border-[#F3D9E4] bg-[#FFFFFF] px-3 py-2.5 text-sm font-medium normal-case text-ink outline-none transition-all focus:border-[#F3D9E4] focus:ring-2 focus:ring-[#FF2D78]"
+                className="mt-1 w-full rounded-xl border border-pink-200 bg-[#fffafc] px-3 py-2.5 text-sm font-medium normal-case text-ink outline-none transition-all focus:border-pink-400 focus:ring-2 focus:ring-pink-100"
                 placeholder="Branch name"
               />
             </label>
 
-            <label className="space-y-2 text-xs font-bold uppercase tracking-[0.08em] text-[#1A1A1E] md:col-span-2">
+            <label className="space-y-2 text-xs font-black tracking-[0.08em] text-pink-600 md:col-span-2">
               <span>Account number</span>
               <input
                 value={form.accountNumber}
                 onChange={(event) => handleChange("accountNumber", event.target.value)}
-                className="mt-1 w-full rounded-md border border-[#F3D9E4] bg-[#FFFFFF] px-3 py-2.5 text-sm font-medium normal-case text-ink outline-none transition-all focus:border-[#F3D9E4] focus:ring-2 focus:ring-[#FF2D78]"
+                className="mt-1 w-full rounded-xl border border-pink-200 bg-[#fffafc] px-3 py-2.5 text-sm font-medium normal-case text-ink outline-none transition-all focus:border-pink-400 focus:ring-2 focus:ring-pink-100"
                 placeholder="Account number"
               />
             </label>
 
-            <label className="space-y-2 text-xs font-bold uppercase tracking-[0.08em] text-[#1A1A1E]">
+            <label className="space-y-2 text-xs font-black tracking-[0.08em] text-pink-600">
               <span>IFSC code</span>
               <input
                 value={form.ifscCode}
                 onChange={(event) => handleChange("ifscCode", event.target.value)}
-                className="mt-1 w-full rounded-md border border-[#F3D9E4] bg-[#FFFFFF] px-3 py-2.5 text-sm font-medium normal-case text-ink outline-none transition-all focus:border-[#F3D9E4] focus:ring-2 focus:ring-[#FF2D78]"
+                className="mt-1 w-full rounded-xl border border-pink-200 bg-[#fffafc] px-3 py-2.5 text-sm font-medium normal-case text-ink outline-none transition-all focus:border-pink-400 focus:ring-2 focus:ring-pink-100"
                 placeholder="IFSC code"
               />
             </label>
 
-            <label className="space-y-2 text-xs font-bold uppercase tracking-[0.08em] text-[#1A1A1E]">
+            <label className="space-y-2 text-xs font-black tracking-[0.08em] text-pink-600">
               <span>SWIFT code</span>
               <input
                 value={form.swiftCode}
                 onChange={(event) => handleChange("swiftCode", event.target.value)}
-                className="mt-1 w-full rounded-md border border-[#F3D9E4] bg-[#FFFFFF] px-3 py-2.5 text-sm font-medium normal-case text-ink outline-none transition-all focus:border-[#F3D9E4] focus:ring-2 focus:ring-[#FF2D78]"
+                className="mt-1 w-full rounded-xl border border-pink-200 bg-[#fffafc] px-3 py-2.5 text-sm font-medium normal-case text-ink outline-none transition-all focus:border-pink-400 focus:ring-2 focus:ring-pink-100"
                 placeholder="SWIFT code"
               />
             </label>
 
-            <label className="space-y-2 text-xs font-bold uppercase tracking-[0.08em] text-[#1A1A1E] md:col-span-2">
+            <label className="space-y-2 text-xs font-black tracking-[0.08em] text-pink-600 md:col-span-2">
               <span>IBAN</span>
               <input
                 value={form.iban}
                 onChange={(event) => handleChange("iban", event.target.value)}
-                className="mt-1 w-full rounded-md border border-[#F3D9E4] bg-[#FFFFFF] px-3 py-2.5 text-sm font-medium normal-case text-ink outline-none transition-all focus:border-[#F3D9E4] focus:ring-2 focus:ring-[#FF2D78]"
+                className="mt-1 w-full rounded-xl border border-pink-200 bg-[#fffafc] px-3 py-2.5 text-sm font-medium normal-case text-ink outline-none transition-all focus:border-pink-400 focus:ring-2 focus:ring-pink-100"
                 placeholder="IBAN (optional)"
               />
             </label>
 
-            <label className="space-y-2 text-xs font-bold uppercase tracking-[0.08em] text-[#1A1A1E] md:col-span-2">
+            <label className="space-y-2 text-xs font-black tracking-[0.08em] text-pink-600 md:col-span-2">
               <span>Routing number</span>
               <input
                 value={form.routingNumber}
                 onChange={(event) => handleChange("routingNumber", event.target.value)}
-                className="mt-1 w-full rounded-md border border-[#F3D9E4] bg-[#FFFFFF] px-3 py-2.5 text-sm font-medium normal-case text-ink outline-none transition-all focus:border-[#F3D9E4] focus:ring-2 focus:ring-[#FF2D78]"
+                className="mt-1 w-full rounded-xl border border-pink-200 bg-[#fffafc] px-3 py-2.5 text-sm font-medium normal-case text-ink outline-none transition-all focus:border-pink-400 focus:ring-2 focus:ring-pink-100"
                 placeholder="Routing number (optional)"
               />
             </label>
 
-            <label className="mt-1 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.08em] text-[#1A1A1E] md:col-span-2">
+            <label className="mt-1 flex items-center gap-3 text-xs font-black tracking-[0.08em] text-pink-600 md:col-span-2">
               <input
                 type="checkbox"
                 checked={form.isDefault}
                 onChange={(event) => handleChange("isDefault", event.target.checked)}
-                className="h-4 w-4 rounded border-[#F3D9E4] accent-[#FF2D78]"
+                className="h-4 w-4 rounded-2xl border-pink-300 accent-[#FF2D78]"
               />
               Set as default bank account
             </label>
@@ -306,22 +306,22 @@ export default function BankAccountsTab() {
               type="button"
               onClick={submitBankAccount}
               disabled={saving}
-              className="w-full rounded-[14px] border border-[#F3D9E4] bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] px-5 py-3 text-sm font-bold uppercase tracking-[0.08em] text-white shadow-[0_12px_32px_rgba(255,45,120,0.10)] transition-all duration-200 hover:translate-y-[-1px] hover:shadow-[0_12px_32px_rgba(255,45,120,0.10)] disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto"
+              className="w-full rounded-[14px] border border-[#F3D9E4] bg-gradient-to-r from-[#FF7AB6] to-[#FF2D78] px-5 py-3 text-sm font-black tracking-[0.08em] text-white shadow-[0_10px_30px_rgba(255,45,120,0.12)] transition-all duration-200 hover:translate-y-[-1px] hover:shadow-[0_10px_30px_rgba(255,45,120,0.12)] disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto"
             >
               {saving ? (editingId ? "Updating..." : "Saving...") : editingId ? "Update bank account" : "Save bank account"}
             </button>
           </div>
         </div>
 
-        <div className="rounded-[20px] border border-[#FFE7F0] bg-white p-5 shadow-[0_8px_18px_rgba(255,45,120,0.06)]">
-          <h3 className="font-display text-[1.5rem] font-bold text-[#1A1A1E]">
+        <div className="rounded-[20px] border border-[#ffe7ec] bg-white p-5 shadow-[0_8px_18px_rgba(255,93,160,0.06)]">
+          <h3 className="font-display text-[1.5rem] font-black text-pink-600">
             Saved accounts
           </h3>
 
           {loading ? (
             <div className="mt-4 text-sm text-ink/70">Loading bank accounts...</div>
           ) : accounts.length === 0 ? (
-            <div className="mt-4 rounded-2xl border border-dashed border-[#F3D9E4] bg-[#FFFFFF] p-4 text-sm text-ink/70">
+            <div className="mt-4 rounded-2xl border border-dashed border-[#F3D9E4]/40 bg-[#fffaf2] p-4 text-sm text-ink/70">
               No bank accounts saved yet.
             </div>
           ) : (
@@ -331,19 +331,19 @@ export default function BankAccountsTab() {
                   key={account.id}
                   className={`rounded-[18px] border p-4 ${
                     account.isDefault
-                      ? "border-[#F3D9E4] bg-[#fff0f6]"
-                      : "border-[#FFE7F0] bg-[#FFFFFF]"
+                      ? "border-pink-300 bg-[#fff0f6]"
+                      : "border-[#ffe7ec] bg-[#fffafc]"
                   }`}
                 >
                   <div className="flex items-start justify-between gap-3">
                     <div>
-                      <p className="font-bold uppercase tracking-[0.08em] text-ink">
+                      <p className="font-black tracking-[0.08em] text-ink">
                         {account.accountHolderName}
                       </p>
                       <p className="mt-1 text-sm text-ink/70">{account.bankName}</p>
                     </div>
                     {account.isDefault ? (
-                      <span className="rounded-full border border-[#FF2D78] bg-white px-2 py-1 text-[10px] font-bold uppercase tracking-[0.08em] text-[#FF2D78]">
+                      <span className="rounded-full border border-[#FF2D78] bg-white px-2 py-1 text-[10px] font-black tracking-[0.08em] text-[#FF2D78]">
                         Default
                       </span>
                     ) : null}
@@ -379,7 +379,7 @@ export default function BankAccountsTab() {
                     <button
                       type="button"
                       onClick={() => startEditing(account)}
-                      className="rounded-md border border-[#F3D9E4] bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] px-3 py-2 text-xs font-bold uppercase tracking-[0.08em] text-[#1A1A1E]"
+                      className="rounded-xl border border-pink-200 bg-pink-50 px-3 py-2 text-xs font-black tracking-[0.08em] text-pink-700"
                     >
                       Edit
                     </button>
@@ -421,7 +421,7 @@ export default function BankAccountsTab() {
                             setError(err?.message || "Unable to set default bank account.");
                           }
                         }}
-                        className="rounded-md bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] px-3 py-2 text-xs font-bold uppercase tracking-[0.08em] text-white shadow-sm"
+                        className="rounded-xl bg-gradient-to-r from-[#FF7AB6] to-[#FF2D78] px-3 py-2 text-xs font-black tracking-[0.08em] text-white shadow-sm"
                       >
                         Set default
                       </button>

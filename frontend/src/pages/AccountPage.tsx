@@ -76,10 +76,10 @@ function AccountPage({ role }: AccountPageProps) {
           key={item.key}
           type="button"
           onClick={() => navigate(item.link)}
-          className={`flex w-full items-center justify-between rounded-[14px] border px-3 py-3 text-left text-sm font-bold uppercase tracking-[0.08em] transition-all ${
+          className={`flex w-full items-center justify-between rounded-[14px] border px-3 py-3 text-left text-sm font-black tracking-[0.08em] transition-all ${
             currentTab === item.key
-              ? "border-[#F3D9E4] bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] text-white shadow-[0_12px_32px_rgba(255,45,120,0.10)]"
-              : "border-[#F3D9E4] bg-white text-ink shadow-[0_12px_32px_rgba(255,45,120,0.10)]"
+              ? "border-[#F3D9E4] bg-[#FF2D78] text-white shadow-[0_10px_30px_rgba(255,45,120,0.12)]"
+              : "border-[#F3D9E4] bg-white text-ink shadow-[0_10px_30px_rgba(255,45,120,0.12)]"
           }`}
         >
           <span>{item.label}</span>
@@ -104,7 +104,7 @@ function AccountPage({ role }: AccountPageProps) {
           return <AdminSupportTab />;
         case "payments":
           return (
-            <div className="rounded-[24px] border border-[#F3D9E4] bg-[#FFD6E8] p-6 shadow-[0_12px_32px_rgba(255,45,120,0.10)]">
+            <div className="rounded-[24px] border border-[#F3D9E4] bg-[#FFF0F6] p-6 shadow-[0_10px_30px_rgba(255,45,120,0.12)]">
               <h2 className="font-display text-[2rem] leading-none tracking-[-0.05em] text-ink">
                 Payments
               </h2>
@@ -115,7 +115,7 @@ function AccountPage({ role }: AccountPageProps) {
           );
         case "settings":
           return (
-            <div className="rounded-[24px] border border-[#F3D9E4] bg-[#FFFFFF] p-6 shadow-[0_12px_32px_rgba(255,45,120,0.10)]">
+            <div className="rounded-[24px] border border-[#F3D9E4] bg-[#fff0f3] p-6 shadow-[0_10px_30px_rgba(255,45,120,0.12)]">
               <h2 className="font-display text-[2rem] leading-none tracking-[-0.05em] text-ink">
                 Settings
               </h2>

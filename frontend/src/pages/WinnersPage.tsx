@@ -48,14 +48,14 @@ function WinnersPage() {
           <SiteHeader
             brand={
               <>
-                Lucky<span className="text-red">Strike</span>
+                Lucky<span className="text-pink">Strike</span>
               </>
             }
           />
 
           <section className="mx-auto max-w-4xl px-4 py-16 sm:px-6 lg:px-8">
-            <div className="rounded-[28px] border border-[#F3D9E4] bg-[#FFFFFF] p-8 text-center shadow-[0_12px_32px_rgba(255,45,120,0.10)] sm:p-12">
-              <span className="mb-4 inline-flex border border-[#F3D9E4] bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] px-3 py-1 font-display text-sm tracking-[0.12em] text-ink shadow-[0_12px_32px_rgba(255,45,120,0.10)]">
+            <div className="rounded-[28px] border border-[#F3D9E4] bg-[#fffaf2] p-8 text-center shadow-[0_10px_30px_rgba(255,45,120,0.12)] sm:p-12">
+              <span className="mb-4 inline-flex border border-[#F3D9E4] bg-[#FFB3D1] px-3 py-1 font-display text-sm tracking-[0.12em] text-ink shadow-[0_10px_30px_rgba(255,45,120,0.12)]">
                 Hall of fame
               </span>
               <h1 className="font-display text-4xl leading-none tracking-[-0.06em] text-ink sm:text-5xl">
@@ -83,7 +83,7 @@ function WinnersPage() {
         <SiteHeader
           brand={
             <>
-              Lucky<span className="text-red">Strike</span>
+              Lucky<span className="text-pink">Strike</span>
             </>
           }
         />
@@ -91,7 +91,7 @@ function WinnersPage() {
         <section className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8 lg:py-12">
           <div className="mb-8 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <span className="mb-3 inline-flex border border-[#F3D9E4] bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] px-3 py-1 font-display text-sm tracking-[0.12em] text-ink shadow-[0_12px_32px_rgba(255,45,120,0.10)]">
+              <span className="mb-3 inline-flex border border-[#F3D9E4] bg-[#FFB3D1] px-3 py-1 font-display text-sm tracking-[0.12em] text-ink shadow-[0_10px_30px_rgba(255,45,120,0.12)]">
                 Hall of fame
               </span>
               <h1 className="font-display text-4xl leading-none tracking-[-0.06em] text-ink sm:text-5xl lg:text-6xl">

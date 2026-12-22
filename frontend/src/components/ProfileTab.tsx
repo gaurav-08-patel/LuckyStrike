@@ -196,7 +196,7 @@ export default function ProfileTab() {
           <button
             type="button"
             onClick={() => setEditing(true)}
-            className="w-full rounded-md border border-[#F3D9E4] bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] px-3 py-2 text-sm font-bold text-white shadow-sm transition-all duration-200 hover:translate-y-[-1px] hover:shadow-md sm:w-auto"
+            className="w-full rounded-xl border border-pink-200 bg-gradient-to-r from-[#FF7AB6] to-[#FF2D78] px-3 py-2 text-sm font-black text-white shadow-sm transition-all duration-200 hover:translate-y-[-1px] hover:shadow-md sm:w-auto"
           >
             Edit
           </button>
@@ -217,7 +217,7 @@ export default function ProfileTab() {
                 setAvatarFile(null);
                 setEditing(false);
               }}
-              className="rounded-md border px-3 py-2 text-sm font-bold"
+              className="rounded-xl border px-3 py-2 text-sm font-black"
             >
               Cancel
             </button>
@@ -226,7 +226,7 @@ export default function ProfileTab() {
               type="button"
               onClick={updateProfile}
               disabled={loading}
-              className="rounded-md bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] px-4 py-2 text-sm font-bold text-white"
+              className="rounded-xl bg-gradient-to-r from-[#FF7AB6] to-[#FF2D78] px-4 py-2 text-sm font-black text-white"
             >
               {loading ? "Saving..." : "Save changes"}
             </button>
@@ -237,10 +237,10 @@ export default function ProfileTab() {
   };
 
   return (
-    <div className="rounded-lg bg-white p-6 shadow-md border border-[#FFE7F0]">
+    <div className="rounded-lg bg-gradient-to-br from-[#fff7f8] to-[#fffdfa] p-6 shadow-md border border-[#ffe7ec]">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div className="min-w-0">
-          <h2 className="font-display text-2xl font-bold text-[#1A1A1E]">
+          <h2 className="font-display text-2xl font-black text-pink-600">
             Profile
           </h2>
           <p className="mt-1 text-sm text-ink/70">
@@ -254,7 +254,7 @@ export default function ProfileTab() {
         <div className="order-2 grid gap-4 lg:order-1 lg:col-span-2">
           <div className="grid gap-3 sm:grid-cols-2">
             <label className="flex flex-col">
-              <span className="text-xs font-bold uppercase text-[#1A1A1E]">
+              <span className="text-xs font-black text-pink-600">
                 First name
               </span>
               <input
@@ -262,13 +262,13 @@ export default function ProfileTab() {
                 onChange={(e) =>
                   setForm((s) => ({ ...s, firstName: e.target.value }))
                 }
-                className="mt-1 rounded-md border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-pink"
+                className="mt-1 rounded-xl border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-pink"
                 disabled={!editing}
               />
             </label>
 
             <label className="flex flex-col">
-              <span className="text-xs font-bold uppercase text-[#1A1A1E]">
+              <span className="text-xs font-black text-pink-600">
                 Last name
               </span>
               <input
@@ -276,13 +276,13 @@ export default function ProfileTab() {
                 onChange={(e) =>
                   setForm((s) => ({ ...s, lastName: e.target.value }))
                 }
-                className="mt-1 rounded-md border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-pink"
+                className="mt-1 rounded-xl border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-pink"
                 disabled={!editing}
               />
             </label>
 
             <label className="flex flex-col sm:col-span-2">
-              <span className="text-xs font-bold uppercase text-[#1A1A1E]">
+              <span className="text-xs font-black text-pink-600">
                 Email
               </span>
               <input
@@ -290,13 +290,13 @@ export default function ProfileTab() {
                 onChange={(e) =>
                   setForm((s) => ({ ...s, email: e.target.value }))
                 }
-                className="mt-1 rounded-md border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-pink"
+                className="mt-1 rounded-xl border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-pink"
                 disabled={!editing}
               />
             </label>
 
             <label className="flex flex-col">
-              <span className="text-xs font-bold uppercase text-[#1A1A1E]">
+              <span className="text-xs font-black text-pink-600">
                 Gender
               </span>
               <select
@@ -304,7 +304,7 @@ export default function ProfileTab() {
                 onChange={(e) =>
                   setForm((s) => ({ ...s, gender: e.target.value }))
                 }
-                className="mt-1 rounded-md border px-3 py-2"
+                className="mt-1 rounded-xl border px-3 py-2"
                 disabled={!editing}
               >
                 <option value="">Select</option>
@@ -315,7 +315,7 @@ export default function ProfileTab() {
             </label>
 
             <label className="flex flex-col sm:col-span-2">
-              <span className="text-xs font-bold uppercase text-[#1A1A1E]">
+              <span className="text-xs font-black text-pink-600">
                 Nationality
               </span>
               <select
@@ -323,7 +323,7 @@ export default function ProfileTab() {
                 onChange={(e) =>
                   setForm((s) => ({ ...s, nationality: e.target.value }))
                 }
-                className="mt-1 rounded-md border px-3 py-2"
+                className="mt-1 rounded-xl border px-3 py-2"
                 disabled={!editing}
               >
                 <option value="">Select nationality</option>
@@ -336,7 +336,7 @@ export default function ProfileTab() {
             </label>
 
             <label className="flex flex-col sm:col-span-2">
-              <span className="text-xs font-bold uppercase text-[#1A1A1E]">
+              <span className="text-xs font-black text-pink-600">
                 Country of residence
               </span>
               <select
@@ -344,7 +344,7 @@ export default function ProfileTab() {
                 onChange={(e) =>
                   setForm((s) => ({ ...s, countryOfResidence: e.target.value }))
                 }
-                className="mt-1 rounded-md border px-3 py-2"
+                className="mt-1 rounded-xl border px-3 py-2"
                 disabled={!editing}
               >
                 <option value="">Select country</option>
@@ -360,11 +360,11 @@ export default function ProfileTab() {
 
         <div className="order-1 col-span-1 lg:order-2 lg:col-span-1">
           <div className="rounded-lg border bg-white p-4 text-center">
-            <div className="relative mx-auto h-36 w-36 overflow-hidden rounded-full border border-[#F3D9E4] bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] shadow-[0_10px_20px_rgba(255,45,120,0.1)]">
+            <div className="relative mx-auto h-36 w-36 overflow-hidden rounded-full border border-pink-100 bg-gradient-to-br from-[#fff0f3] to-[#fffaf0] shadow-[0_10px_20px_rgba(255,93,160,0.1)]">
               {avatarSource && !avatarImageError ? (
                 <>
                   {!avatarImageLoaded && (
-                    <div className="absolute inset-0 animate-pulse bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)]" />
+                    <div className="absolute inset-0 animate-pulse bg-gradient-to-br from-[#ffe4ea] to-[#fffaf0]" />
                   )}
                   <img
                     src={avatarSource}
@@ -380,14 +380,14 @@ export default function ProfileTab() {
                   />
                 </>
               ) : (
-                <div className="flex h-full w-full items-center justify-center text-3xl font-bold text-[#1A1A1E]">
+                <div className="flex h-full w-full items-center justify-center text-3xl font-black text-pink-600">
                   {avatarInitials || "U"}
                 </div>
               )}
             </div>
 
             <div className="mt-3">
-              <div className="text-sm font-bold text-ink">
+              <div className="text-sm font-black text-ink">
                 {(user?.firstName || "") +
                   (user?.lastName ? ` ${user.lastName}` : "")}
               </div>
@@ -409,7 +409,7 @@ export default function ProfileTab() {
               <button
                 type="button"
                 onClick={() => fileInputRef.current?.click()}
-                className="w-full rounded-md border border-[#F3D9E4] bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] px-3 py-2 text-sm font-bold text-[#1A1A1E]"
+                className="w-full rounded-xl border border-pink-200 bg-pink-50 px-3 py-2 text-sm font-black text-pink-700"
               >
                 {avatarFile ? "Choose another photo" : "Upload avatar"}
               </button>
@@ -419,7 +419,7 @@ export default function ProfileTab() {
                   type="button"
                   onClick={uploadAvatar}
                   disabled={uploadingAvatar}
-                  className="w-full rounded-md bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] px-3 py-2 text-sm font-bold text-white disabled:opacity-70"
+                  className="w-full rounded-xl bg-gradient-to-r from-[#FF7AB6] to-[#FF2D78] px-3 py-2 text-sm font-black text-white disabled:opacity-70"
                 >
                   {uploadingAvatar ? "Uploading..." : "Update avatar"}
                 </button>
@@ -433,7 +433,7 @@ export default function ProfileTab() {
 
       <div className="mt-4 flex items-center gap-3">
         {saved && <span className="text-sm text-ink/70">Saved</span>}
-        {error && <span className="text-sm text-red-600">{error}</span>}
+        {error && <span className="text-sm text-pink-600">{error}</span>}
       </div>
     </div>
   );

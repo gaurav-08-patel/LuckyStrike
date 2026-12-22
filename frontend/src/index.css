@@ -1,48 +1,180 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800;900&display=swap");
 @import "tailwindcss";
-@theme{
- --font-display:"DM Sans",system-ui,sans-serif;
- --font-sans:"DM Sans",system-ui,sans-serif;
- --color-paper:#FFF9FB; --color-warm:#FFF0F6; --color-ink:#1A1A1E;
- --color-red:#FF2D78; --color-pink:#FF2D78; --color-yellow:#FF7AB6;
- --color-pink-tint:#FFE7F0; --color-yellow-tint:#FFD6E8;
- --color-forest:#1A1A1E; --color-gold:#FF7AB6; --color-coral:#FF2D78; --color-ivory:#FFF9FB;
+
+@theme {
+  --font-display: "DM Sans", sans-serif;
+  --font-sans: "DM Sans", sans-serif;
+
+  --color-paper: #ffffff;
+  --color-warm: #fff9fb;
+  --color-ink: #1a1a1e;
+  --color-red: #ff2d78;
+  --color-pink: #ff2d78;
+  --color-yellow: #ffd6e8;
+  --color-pink-tint: #fff0f6;
+  --color-yellow-tint: #fff0f6;
 }
-@layer base{
- html{@apply scroll-smooth antialiased}
- body{@apply min-h-screen font-sans; background:#FFF9FB;color:#1A1A1E;overflow-x:hidden}
- #root{@apply min-h-screen} *{box-sizing:border-box}
- a{color:inherit;text-decoration:none} img{display:block;max-width:100%}
- button,input,textarea,select{font:inherit}
- button,a[href],[role="button"]{cursor:pointer}
- button:disabled,[disabled]{cursor:not-allowed}
- input,textarea,select{background:#fff;border:1px solid #F3D9E4;border-radius:16px}
- input:focus,textarea:focus,select:focus{outline:2px solid #FF7AB6;outline-offset:1px}
- table{border-collapse:separate;border-spacing:0}
+
+@layer base {
+  html {
+    @apply scroll-smooth antialiased;
+  }
+
+  body {
+    @apply min-h-screen bg-paper font-sans text-ink;
+    overflow-x: hidden;
+  }
+
+  #root {
+    @apply min-h-screen;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+
+  button,
+  a[href],
+  [role="button"] {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  [disabled] {
+    cursor: not-allowed;
+  }
 }
-@layer components{
- .page-wrap{width:min(1160px,calc(100% - 40px));margin-inline:auto}
- @media(min-width:480px){.page-wrap{width:min(1160px,calc(100% - 64px))}}
- .font-display{font-family:var(--font-display);font-weight:700;letter-spacing:-0.02em;text-transform:none}
- .pink-gradient{background:linear-gradient(135deg,#FF2D78 0%,#FF7AB6 100%)}
- .pink-wash{background:linear-gradient(180deg,#FFD6E8 0%,#FFF0F6 55%,#FFF9FB 100%)}
- .pink-text{background:linear-gradient(135deg,#FF2D78,#FF7AB6);-webkit-background-clip:text;background-clip:text;color:transparent}
- .stamped-panel,.stamped{background:#fff;border:1px solid #F3D9E4;border-radius:24px;box-shadow:0 12px 32px rgba(255,45,120,.08)}
- .ticket-chip{display:inline-flex;align-items:center;justify-content:center;gap:.35rem;border:1px solid #FFD6E8;background:#FFF0F6;border-radius:999px;color:#D81B60;font-size:.8rem;font-weight:600}
- .ticket-button{display:inline-flex;align-items:center;justify-content:center;border:1px solid transparent;border-radius:999px;box-shadow:0 10px 24px rgba(255,45,120,.22);padding:15px 32px;font-weight:600;transition:transform .15s ease,box-shadow .15s ease}
- .ticket-button:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(255,45,120,.28)}
- .ticket-button--red{background:linear-gradient(135deg,#FF2D78 0%,#FF7AB6 100%);color:#fff}
- .ticket-button--yellow{background:linear-gradient(135deg,#FF7AB6 0%,#FFD6E8 100%);color:#1A1A1E}
- .ticket-button--outline{background:#fff;color:#1A1A1E;border-color:#F3D9E4;box-shadow:0 8px 20px rgba(255,45,120,.08)}
- .ticket-button--nav{padding:11px 24px;font-size:.9rem}
- .perforation{border-top:2px dashed #FFD6E8}
- .eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#FF2D78}
- .real-ticket{position:relative;background:#fff;border:1px solid #F3D9E4;border-radius:24px;box-shadow:0 14px 36px rgba(255,45,120,.10)}
- .real-ticket::before,.real-ticket::after{content:"";position:absolute;top:62%;width:26px;height:26px;border-radius:999px;background:#FFF9FB;border:1px solid #F3D9E4;z-index:5}
- .real-ticket::before{left:-14px}.real-ticket::after{right:-14px}
- .ticket-stub{border-top:2px dashed #FFD6E8;background:linear-gradient(135deg,#FFF0F6 0%,#FFD6E8 100%);border-radius:0 0 24px 24px}
- .barcode{height:34px;background:repeating-linear-gradient(90deg,#1A1A1E 0 2px,transparent 2px 5px,#1A1A1E 5px 8px,transparent 8px 11px,#1A1A1E 11px 12px,transparent 12px 16px)}
- .stub-code{writing-mode:vertical-rl;transform:rotate(180deg);letter-spacing:.22em}
+
+@layer components {
+  .page-wrap {
+    width: min(1180px, calc(100% - 40px));
+    margin-inline: auto;
+  }
+
+  @media (min-width: 480px) {
+    .page-wrap {
+      width: min(1180px, calc(100% - 64px));
+    }
+  }
+
+  .font-display {
+    font-family: var(--font-display);
+    font-weight: 800;
+    letter-spacing: -0.01em;
+  }
+
+  .stamped-panel {
+    border: 1px solid #f3d9e4;
+    border-radius: 1.5rem;
+    background: #ffffff;
+    box-shadow: 0 10px 30px rgba(255, 45, 120, 0.1);
+  }
+
+  .ticket-chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    border: 1px solid #f3d9e4;
+    background: linear-gradient(135deg, #ff2d78, #ff7ab6);
+    box-shadow: 0 6px 18px rgba(255, 45, 120, 0.22);
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: 700;
+  }
+
+  .ticket-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #f3d9e4;
+    border-radius: 999px;
+    box-shadow: 0 8px 22px rgba(255, 45, 120, 0.16);
+    padding: 16px 30px;
+    font-size: 1rem;
+    font-weight: 700;
+    transition:
+      transform 0.12s ease,
+      box-shadow 0.12s ease,
+      background-color 0.12s ease,
+      color 0.12s ease;
+  }
+
+  .ticket-button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 12px 26px rgba(255, 45, 120, 0.22);
+  }
+
+  .ticket-button--red {
+    background: linear-gradient(135deg, #ff2d78, #ff7ab6);
+    color: #ffffff;
+  }
+
+  .ticket-button--yellow {
+    background: #fff0f6;
+    color: #ff2d78;
+  }
+
+  .ticket-button--outline {
+    background: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  .ticket-button--nav {
+    padding: 11px 24px;
+    font-size: 0.9rem;
+  }
 }
-@keyframes toast-in-top{0%{opacity:0;transform:translateY(-18px) scale(.96)}100%{opacity:1;transform:translateY(0) scale(1)}}
-@keyframes shine{0%{transform:translateX(-220%) skewX(-12deg);opacity:0}50%{opacity:.7}100%{transform:translateX(320%) skewX(-12deg);opacity:0}}
+
+@keyframes shine {
+  0% {
+    transform: translateX(-220%) skewX(-12deg);
+    opacity: 0;
+  }
+
+  15% {
+    opacity: 0.9;
+  }
+
+  45% {
+    opacity: 1;
+  }
+
+  70% {
+    opacity: 0.85;
+  }
+
+  100% {
+    transform: translateX(320%) skewX(-12deg);
+    opacity: 0;
+  }
+}
+
+@keyframes toast-in-top {
+  0% {
+    opacity: 0;
+    transform: translateY(-18px) scale(0.96);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}

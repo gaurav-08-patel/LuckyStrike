@@ -104,13 +104,13 @@ function getStatusBadgeClass(status: string) {
   const normalized = status.trim().toLowerCase();
 
   if (["active", "received", "in_review"].includes(normalized)) {
-    return "border border-[#F3D9E4] bg-[#FFD6E8] text-ink";
+    return "border border-[#F3D9E4] bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] text-ink";
   }
   if (["completed", "resolved", "closed"].includes(normalized)) {
-    return "border border-[#F3D9E4] bg-pink text-white";
+    return "border border-[#F3D9E4] bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] text-white";
   }
   if (["lost", "expired"].includes(normalized)) {
-    return "border border-[#F3D9E4] bg-red text-white";
+    return "border border-[#F3D9E4] bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] text-white";
   }
 
   return "border border-[#F3D9E4] bg-paper text-ink";
@@ -134,7 +134,7 @@ export default function AdminOverviewTab() {
       {
         label: "Total users",
         value: summary.totalUsers.toLocaleString("en-IN"),
-        tone: "bg-[#FFD6E8]-tint",
+        tone: "bg-pink-tint",
       },
       {
         label: "Active draws",
@@ -144,7 +144,7 @@ export default function AdminOverviewTab() {
       {
         label: "Tickets sold (7 days)",
         value: summary.ticketsSoldLast7Days.toLocaleString("en-IN"),
-        tone: "bg-warm",
+        tone: "bg-[#FFF9FB]",
       },
       {
         label: "Open support",
@@ -220,8 +220,8 @@ export default function AdminOverviewTab() {
   }, []);
 
   return (
-    <div className="rounded-[24px] border border-[#F3D9E4] bg-warm p-5 shadow-[0_12px_32px_rgba(255,45,120,0.10)] sm:p-6">
-      <div className="mb-5 rounded-[18px] border border-[#F3D9E4] bg-paper px-4 py-4 shadow-[0_12px_32px_rgba(255,45,120,0.10)]">
+    <div className="rounded-[24px] border border-[#F3D9E4] bg-[#FFF9FB] p-5 shadow-[0_10px_30px_rgba(255,45,120,0.12)] sm:p-6">
+      <div className="mb-5 rounded-[18px] border border-[#F3D9E4] bg-paper px-4 py-4 shadow-[0_10px_30px_rgba(255,45,120,0.12)]">
         <p className="text-sm font-bold text-pink">
           Admin dashboard
         </p>
@@ -235,13 +235,13 @@ export default function AdminOverviewTab() {
       </div>
 
       {isLoading ? (
-        <div className="rounded-[18px] border border-[#F3D9E4] bg-paper p-5 text-sm text-ink/60 shadow-[0_12px_32px_rgba(255,45,120,0.10)]">
+        <div className="rounded-[18px] border border-[#F3D9E4] bg-paper p-5 text-sm text-ink/60 shadow-[0_10px_30px_rgba(255,45,120,0.12)]">
           Loading overview...
         </div>
       ) : null}
 
       {!isLoading && errorMessage ? (
-        <div className="rounded-[18px] border border-[#F3D9E4] bg-[#FFE7F0] p-4 text-sm text-[#C2185B] shadow-[0_12px_32px_rgba(255,45,120,0.10)]">
+        <div className="rounded-[18px] border border-[#F3D9E4] bg-[#ffe8e8] p-4 text-sm text-[#C2185B] shadow-[0_10px_30px_rgba(255,45,120,0.12)]">
           {errorMessage}
         </div>
       ) : null}
@@ -255,9 +255,9 @@ export default function AdminOverviewTab() {
               return (
                 <div
                   key={item.label}
-                  className={`rounded-[16px] border border-[#F3D9E4] px-2.5 py-3 shadow-[0_12px_32px_rgba(255,45,120,0.10)] ${item.tone} ${isLastCard ? "col-span-2 sm:col-span-2 xl:col-span-1" : ""}`}
+                  className={`rounded-[16px] border border-[#F3D9E4] px-2.5 py-3 shadow-[0_10px_30px_rgba(255,45,120,0.12)] ${item.tone} ${isLastCard ? "col-span-2 sm:col-span-2 xl:col-span-1" : ""}`}
                 >
-                  <p className="text-[0.62rem] font-bold uppercase tracking-[0.08em] text-ink/70 sm:text-[0.78rem] sm:normal-case sm:tracking-normal">
+                  <p className="text-[0.62rem] font-bold tracking-[0.08em] text-ink/70 sm:text-[0.78rem] sm:normal-case sm:tracking-normal">
                     {item.label}
                   </p>
                   <p className="mt-2 font-display text-[1.2rem] leading-none text-ink sm:text-[1.8rem]">
@@ -268,7 +268,7 @@ export default function AdminOverviewTab() {
             })}
           </div>
 
-          <section className="rounded-[18px] border border-[#F3D9E4] bg-paper p-4 shadow-[0_12px_32px_rgba(255,45,120,0.10)]">
+          <section className="rounded-[18px] border border-[#F3D9E4] bg-paper p-4 shadow-[0_10px_30px_rgba(255,45,120,0.12)]">
             <h3 className="font-display text-[1.5rem] leading-none text-ink">
               Active draws
             </h3>
@@ -295,7 +295,7 @@ export default function AdminOverviewTab() {
                         className={
                           index === activeDraws.length - 1
                             ? ""
-                            : "border-b border-[#F3D9E4]"
+                            : "border-b border-[#F3D9E4]/20"
                         }
                       >
                         <td className="px-2 py-2.5">
@@ -327,7 +327,7 @@ export default function AdminOverviewTab() {
           </section>
 
           <div className="grid gap-5 xl:grid-cols-2">
-            <section className="rounded-[18px] border border-[#F3D9E4] bg-pink-tint p-4 shadow-[0_12px_32px_rgba(255,45,120,0.10)]">
+            <section className="rounded-[18px] border border-[#F3D9E4] bg-pink-tint p-4 shadow-[0_10px_30px_rgba(255,45,120,0.12)]">
               <h3 className="font-display text-[1.5rem] leading-none text-ink">
                 Recent ticket purchases
               </h3>
@@ -359,7 +359,7 @@ export default function AdminOverviewTab() {
               )}
             </section>
 
-            <section className="rounded-[18px] border border-[#F3D9E4] bg-[#FFD6E8]-tint p-4 shadow-[0_12px_32px_rgba(255,45,120,0.10)]">
+            <section className="rounded-[18px] border border-[#F3D9E4] bg-pink-tint p-4 shadow-[0_10px_30px_rgba(255,45,120,0.12)]">
               <h3 className="font-display text-[1.5rem] leading-none text-ink">
                 Recent winners
               </h3>
@@ -378,7 +378,7 @@ export default function AdminOverviewTab() {
                         <p className="text-sm font-semibold text-ink">
                           {item.winnerName}
                         </p>
-                        <p className="text-xs font-semibold text-red">
+                        <p className="text-xs font-semibold text-pink">
                           {formatCurrency(item.prizeAmount)}
                         </p>
                       </div>
@@ -395,7 +395,7 @@ export default function AdminOverviewTab() {
             </section>
           </div>
 
-          <section className="rounded-[18px] border border-[#F3D9E4] bg-[#FFFFFF] p-4 shadow-[0_12px_32px_rgba(255,45,120,0.10)]">
+          <section className="rounded-[18px] border border-[#F3D9E4] bg-[#fff1f6] p-4 shadow-[0_10px_30px_rgba(255,45,120,0.12)]">
             <h3 className="font-display text-[1.5rem] leading-none text-ink">
               Support queue
             </h3>
@@ -422,7 +422,7 @@ export default function AdminOverviewTab() {
                         className={
                           index === recentSupportRequests.length - 1
                             ? ""
-                            : "border-b border-[#F3D9E4]"
+                            : "border-b border-[#F3D9E4]/20"
                         }
                       >
                         <td className="px-2 py-2.5 text-ink">{item.userName}</td>

@@ -92,37 +92,37 @@ function WhatsAppVerifyPage() {
   };
 
   return (
-    <main className="min-h-screen bg-white text-ink">
+    <main className="min-h-screen bg-[radial-gradient(circle_at_top,_rgba(255,94,188,0.38)_0%,_rgba(255,169,210,0.26)_18%,_rgba(255,232,242,0.9)_42%,_rgba(245,244,244,0.98)_65%,_rgba(239,236,233,1)_100%)] text-ink">
       <SiteHeader
         brand={
           <>
-            Lucky<span className="text-red">Strike</span>
+            Lucky<span className="text-pink">Strike</span>
           </>
         }
       />
 
       <section className="flex min-h-[calc(100vh-80px)] items-start justify-center px-4 py-8 sm:px-6">
         <div className="w-full max-w-[440px]">
-          <div className="mx-auto rounded-[28px] border border-[#F3D9E4] bg-white px-5 py-5 text-center shadow-[0_12px_32px_rgba(255,45,120,0.10)] sm:px-6">
-            <p className="font-display text-[2.4rem] leading-[0.9] tracking-[-0.05em] text-[#1A1A1E] sm:text-[3.3rem]">
+          <div className="mx-auto rounded-[28px] border border-[#F3D9E4] bg-gradient-to-br from-[#ff2d78] via-[#FF2D78] to-[#ff5d7d] px-5 py-5 text-center shadow-[0_10px_30px_rgba(255,45,120,0.12)] sm:px-6">
+            <p className="font-display text-[2.4rem] leading-[0.9] tracking-[-0.05em] text-white sm:text-[3.3rem]">
               SIGN-UP NOW
             </p>
-            <p className="mt-2 font-display text-[1.2rem] leading-none tracking-[-0.02em] text-[#6E6E76] sm:text-[1.75rem]">
+            <p className="mt-2 font-display text-[1.2rem] leading-none tracking-[-0.02em] text-white/95 sm:text-[1.75rem]">
               GET A ENTRY TO
             </p>
-            <div className="mx-auto mt-3 inline-block rounded-[18px] border border-[#F3D9E4] bg-[#FFF9FB] px-4 py-2 shadow-[0_12px_32px_rgba(255,45,120,0.10)]">
-              <p className="font-display text-[1.75rem] leading-none tracking-[-0.04em] text-[#1A1A1E] sm:text-[2.75rem]">
+            <div className="mx-auto mt-3 inline-block rounded-[18px] border border-[#F3D9E4] bg-[#1A1A1E] px-4 py-2 shadow-[0_10px_30px_rgba(255,45,120,0.12)]">
+              <p className="font-display text-[1.75rem] leading-none tracking-[-0.04em] text-white sm:text-[2.75rem]">
                 WIN ₹10,000
               </p>
             </div>
-            <p className="mt-4 font-display text-[0.95rem] leading-none tracking-[0.08em] text-[#1A1A1E] sm:text-[1.3rem]">
+            <p className="mt-4 font-display text-[0.95rem] leading-none tracking-[0.08em] text-white sm:text-[1.3rem]">
               LIMITED TIME OFFER
             </p>
           </div>
 
           <form
             onSubmit={handleSubmit}
-            className="mt-6 rounded-[24px] border border-[#F3D9E4] bg-[#f1f1f1] p-4 shadow-[0_12px_32px_rgba(255,45,120,0.10)] sm:p-5"
+            className="mt-6 rounded-[24px] border border-[#F3D9E4] bg-[#f1f1f1] p-4 shadow-[0_10px_30px_rgba(255,45,120,0.12)] sm:p-5"
           >
             <div className="space-y-3">
               <label className="block">
@@ -133,7 +133,7 @@ function WhatsAppVerifyPage() {
                   name="firstName"
                   value={form.firstName}
                   onChange={handleChange}
-                  className="h-[52px] w-full rounded-[14px] border border-[#F3D9E4] bg-[#FFFFFF] px-3 text-base font-medium text-ink outline-none placeholder:text-ink/45"
+                  className="h-[52px] w-full rounded-[14px] border border-[#F3D9E4] bg-[#f7f7f7] px-3 text-base font-medium text-ink outline-none placeholder:text-ink/45"
                   placeholder="First Name"
                 />
               </label>
@@ -146,7 +146,7 @@ function WhatsAppVerifyPage() {
                   name="lastName"
                   value={form.lastName}
                   onChange={handleChange}
-                  className="h-[52px] w-full rounded-[14px] border border-[#F3D9E4] bg-[#FFFFFF] px-3 text-base font-medium text-ink outline-none placeholder:text-ink/45"
+                  className="h-[52px] w-full rounded-[14px] border border-[#F3D9E4] bg-[#f7f7f7] px-3 text-base font-medium text-ink outline-none placeholder:text-ink/45"
                   placeholder="Last Name"
                 />
               </label>
@@ -160,7 +160,7 @@ function WhatsAppVerifyPage() {
                   name="email"
                   value={form.email}
                   onChange={handleChange}
-                  className="h-[52px] w-full rounded-[14px] border border-[#F3D9E4] bg-[#FFFFFF] px-3 text-base font-medium text-ink outline-none placeholder:text-ink/45"
+                  className="h-[52px] w-full rounded-[14px] border border-[#F3D9E4] bg-[#f7f7f7] px-3 text-base font-medium text-ink outline-none placeholder:text-ink/45"
                   placeholder="Email"
                 />
               </label>
@@ -173,7 +173,7 @@ function WhatsAppVerifyPage() {
                   name="invitationCode"
                   value={form.invitationCode}
                   onChange={handleChange}
-                  className="h-[52px] w-full rounded-[14px] border border-[#F3D9E4] bg-[#FFFFFF] px-3 text-base font-medium text-ink outline-none placeholder:text-ink/45"
+                  className="h-[52px] w-full rounded-[14px] border border-[#F3D9E4] bg-[#f7f7f7] px-3 text-base font-medium text-ink outline-none placeholder:text-ink/45"
                   placeholder="Invitation Code"
                 />
               </label>
@@ -182,7 +182,7 @@ function WhatsAppVerifyPage() {
                 <span className="mb-1 block text-sm font-semibold text-ink">
                   Registered WhatsApp Number:
                 </span>
-                <div className="flex h-[52px] items-center rounded-[14px] border border-[#F3D9E4] bg-[#FFFFFF] px-3 text-base font-bold text-ink">
+                <div className="flex h-[52px] items-center rounded-[14px] border border-[#F3D9E4] bg-[#f7f7f7] px-3 text-base font-bold text-ink">
                   +{String(user.phoneNumber || "").replace(/\D/g, "")}
                 </div>
               </div>
@@ -197,7 +197,7 @@ function WhatsAppVerifyPage() {
                 type="checkbox"
                 checked={agreed}
                 onChange={(event) => setAgreed(event.target.checked)}
-                className="mt-0.5 h-4 w-4 rounded border border-[#F3D9E4] accent-[#FF2D78]"
+                className="mt-0.5 h-4 w-4 rounded-2xl border border-[#F3D9E4] accent-[#FF2D78]"
               />
               <span>
                 I agree to the{" "}
@@ -228,7 +228,7 @@ function WhatsAppVerifyPage() {
             <button
               type="submit"
               disabled={loading}
-              className="mt-5 flex h-[58px] w-full items-center justify-center rounded-[16px] border border-[#F3D9E4] bg-[#3f57d8] text-center font-display text-[1.6rem] leading-none tracking-[0.04em] text-[#1A1A1E] shadow-[0_12px_32px_rgba(255,45,120,0.10)] transition-transform duration-150 hover:-translate-y-0.5 hover:shadow-[0_12px_32px_rgba(255,45,120,0.10)] disabled:opacity-75"
+              className="mt-5 flex h-[58px] w-full items-center justify-center rounded-[16px] border border-[#F3D9E4] bg-[#3f57d8] text-center font-display text-[1.6rem] leading-none tracking-[0.04em] text-white shadow-[0_10px_30px_rgba(255,45,120,0.12)] transition-transform duration-150 hover:-translate-y-0.5 hover:shadow-[0_10px_30px_rgba(255,45,120,0.12)] disabled:opacity-75"
             >
               {loading ? "SIGNING UP..." : "SIGN-UP"}
             </button>

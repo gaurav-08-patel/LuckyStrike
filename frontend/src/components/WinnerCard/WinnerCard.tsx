@@ -34,10 +34,10 @@ export function WinnerCard({
       className={`min-w-0 shrink-0 ${className}`.trim()}
       style={{ width, flexBasis: width }}
     >
-      <div className="real-ticket flex h-full flex-col overflow-hidden">
-        <div className="ticket-stub p-3">
+      <div className="flex h-full flex-col overflow-hidden rounded-[22px] border border-[#F3D9E4] bg-paper shadow-[0_10px_30px_rgba(255,45,120,0.12)]">
+        <div className="border-b-2 border-[#F3D9E4] bg-[#fff0f5] p-3">
           <div className="mb-3 flex items-center justify-between gap-2">
-            <span className="inline-flex border-2 border-[#F3D9E4] bg-[#FFD6E8] px-2 py-1 text-[10px] font-bold uppercase tracking-[0.12em] text-ink">
+            <span className="inline-flex border border-[#F3D9E4] bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] px-2 py-1 text-[10px] font-black tracking-[0.12em] text-ink">
               Winner
             </span>
             <span className="font-display text-lg text-ink">
@@ -48,23 +48,24 @@ export function WinnerCard({
           <img
             src={winner.image}
             alt={winner.name}
-            className="h-56 w-full rounded-[18px] border-2 border-[#F3D9E4] object-cover select-none"
+            className="h-56 w-full rounded-[18px] border border-[#F3D9E4] object-cover select-none"
           />
         </div>
 
-        <div className="flex flex-1 flex-col justify-between space-y-3 bg-white p-4">
+        <div className="flex flex-1 flex-col justify-between space-y-3 bg-paper p-4">
           <div className="flex min-h-[3.75rem] items-center justify-between gap-3 border-b-2 border-[#F3D9E4] pb-2">
             <span className="font-display text-xl leading-none text-ink">
               {winner.name}
             </span>
-            <span className="font-display text-xl leading-none text-red">
+            <span className="font-display text-xl leading-none text-pink">
               {moneyFormatter.format(winner.cash)}
             </span>
           </div>
 
           <div className="space-y-1 text-[0.8rem] font-bold text-ink/80">
             <p>Entry no: {winner.entry_no}</p>
-            <p>Announced: {formatDate(winner.announced_on)}</p></div><div className="ticket-stub -mx-4 -mb-4 flex items-center gap-3 px-4 py-3"><span className="stub-code text-[0.58rem] font-bold uppercase">{winner.entry_no}</span><div className="barcode h-7 flex-1" aria-hidden="true" /><span className="text-[0.6rem] font-bold uppercase tracking-[0.18em]">Winner</span></div>
+            <p>Announced: {formatDate(winner.announced_on)}</p>
+          </div>
         </div>
       </div>
     </article>

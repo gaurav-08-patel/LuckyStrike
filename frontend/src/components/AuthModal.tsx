@@ -169,25 +169,25 @@ function AuthModal({ isOpen, onClose, redirectAfterLogin }: AuthModalProps) {
           type="button"
           onClick={onClose}
           aria-label="Close authentication modal"
-          className="absolute -right-2 -top-2 z-20 flex h-11 w-11 items-center justify-center rounded-full border border-[#F3D9E4] bg-[#FFFFFF] text-2xl font-bold leading-none text-ink shadow-[0_12px_32px_rgba(255,45,120,0.10)] transition-transform duration-150 hover:-translate-y-0.5 sm:-right-3 sm:-top-3"
+          className="absolute -right-2 -top-2 z-20 flex h-11 w-11 items-center justify-center rounded-full border border-[#F3D9E4] bg-[#f7f7f7] text-2xl font-black leading-none text-ink shadow-[0_10px_30px_rgba(255,45,120,0.12)] transition-transform duration-150 hover:-translate-y-0.5 sm:-right-3 sm:-top-3"
         >
           ×
         </button>
 
-        <div className="max-h-[90vh] overflow-y-auto rounded-[30px] border border-[#F3D9E4] bg-[#e8e8e8] p-3 shadow-[0_12px_32px_rgba(255,45,120,0.10)] sm:p-5">
-          <div className="rounded-[30px] border border-[#F3D9E4] bg-white px-4 py-5 text-center shadow-[0_12px_32px_rgba(255,45,120,0.10)] sm:px-5 sm:py-6">
-            <p className="font-display text-[2.1rem] leading-[0.9] tracking-[-0.04em] text-[#1A1A1E] sm:text-[4.1rem]">
+        <div className="max-h-[90vh] overflow-y-auto rounded-[30px] border border-[#F3D9E4] bg-[#e8e8e8] p-3 shadow-[0_10px_30px_rgba(255,45,120,0.12)] sm:p-5">
+          <div className="rounded-[30px] border border-[#F3D9E4] bg-gradient-to-r from-[#ff2d78] via-[#FF2D78] to-[#ff5d7d] px-4 py-5 text-center shadow-[0_10px_30px_rgba(255,45,120,0.12)] sm:px-5 sm:py-6">
+            <p className="font-display text-[2.1rem] leading-[0.9] tracking-[-0.04em] text-white sm:text-[4.1rem]">
               SIGN-UP NOW
             </p>
-            <p className="mt-2 font-display text-[1.15rem] leading-none text-[#6E6E76] sm:text-[2.4rem]">
+            <p className="mt-2 font-display text-[1.15rem] leading-none text-white/95 sm:text-[2.4rem]">
               GET A ENTRY TO
             </p>
-            <div className="mx-auto mt-3 inline-block rounded-[18px] border border-[#F3D9E4] bg-[#FFF9FB] px-4 py-2 shadow-[0_12px_32px_rgba(255,45,120,0.10)]">
-              <p className="font-display text-[1.8rem] leading-none tracking-[-0.04em] text-[#1A1A1E] sm:text-[3.2rem]">
+            <div className="mx-auto mt-3 inline-block rounded-[18px] border border-[#F3D9E4] bg-[#1A1A1E] px-4 py-2 shadow-[0_10px_30px_rgba(255,45,120,0.12)]">
+              <p className="font-display text-[1.8rem] leading-none tracking-[-0.04em] text-white sm:text-[3.2rem]">
                 WIN ₹10,000
               </p>
             </div>
-            <p className="mt-5 font-display text-[0.95rem] leading-none tracking-[0.08em] text-[#1A1A1E] sm:text-[1.8rem]">
+            <p className="mt-5 font-display text-[0.95rem] leading-none tracking-[0.08em] text-white sm:text-[1.8rem]">
               LIMITED TIME OFFER
             </p>
           </div>
@@ -202,7 +202,7 @@ function AuthModal({ isOpen, onClose, redirectAfterLogin }: AuthModalProps) {
                 <select
                   value={countryCode}
                   onChange={(event) => setCountryCode(event.target.value)}
-                  className="h-[56px] rounded-[16px] border border-[#F3D9E4] bg-[#FFFFFF] px-3 text-base font-bold text-ink outline-none sm:h-[62px] sm:text-lg"
+                  className="h-[56px] rounded-[16px] border border-[#F3D9E4] bg-[#f7f7f7] px-3 text-base font-bold text-ink outline-none sm:h-[62px] sm:text-lg"
                 >
                   {countryCodes.map((country) => (
                     <option key={country.value} value={country.value}>
@@ -215,7 +215,7 @@ function AuthModal({ isOpen, onClose, redirectAfterLogin }: AuthModalProps) {
                   value={phoneNumber}
                   onChange={(event) => setPhoneNumber(event.target.value)}
                   placeholder="Mobile Number"
-                  className="h-[56px] rounded-[16px] border border-[#F3D9E4] bg-[#FFFFFF] px-4 text-base font-medium text-ink outline-none placeholder:text-ink/45 sm:h-[62px] sm:text-lg"
+                  className="h-[56px] rounded-[16px] border border-[#F3D9E4] bg-[#f7f7f7] px-4 text-base font-medium text-ink outline-none placeholder:text-ink/45 sm:h-[62px] sm:text-lg"
                 />
               </div>
 
@@ -227,7 +227,7 @@ function AuthModal({ isOpen, onClose, redirectAfterLogin }: AuthModalProps) {
                 type="button"
                 disabled={loading}
                 onClick={requestOtp}
-                className="mt-5 flex h-[62px] w-full items-center justify-center rounded-[16px] border border-[#F3D9E4] bg-[#F3D9E4] text-center font-display text-[1.7rem] leading-none tracking-[0.06em] text-ink shadow-[0_12px_32px_rgba(255,45,120,0.10)] transition-transform duration-150 hover:-translate-y-0.5 hover:shadow-[0_12px_32px_rgba(255,45,120,0.10)] disabled:opacity-70"
+                className="mt-5 flex h-[62px] w-full items-center justify-center rounded-[16px] border border-[#F3D9E4] bg-[#F3D9E4] text-center font-display text-[1.7rem] leading-none tracking-[0.06em] text-ink shadow-[0_10px_30px_rgba(255,45,120,0.12)] transition-transform duration-150 hover:-translate-y-0.5 hover:shadow-[0_10px_30px_rgba(255,45,120,0.12)] disabled:opacity-70"
               >
                 {loading ? "SENDING..." : "SEND OTP"}
               </button>
@@ -242,7 +242,7 @@ function AuthModal({ isOpen, onClose, redirectAfterLogin }: AuthModalProps) {
               <p className="text-center text-[0.95rem] font-bold text-ink sm:text-[1.3rem]">
                 Enter the 8 digit OTP sent to
               </p>
-              <p className="mt-2 break-all text-center text-[1.5rem] font-bold leading-none text-[#4a4ae6] sm:text-[2.6rem]">
+              <p className="mt-2 break-all text-center text-[1.5rem] font-black leading-none text-[#4a4ae6] sm:text-[2.6rem]">
                 +{fullPhone.replace(/\D/g, "")}
               </p>
 
@@ -251,7 +251,7 @@ function AuthModal({ isOpen, onClose, redirectAfterLogin }: AuthModalProps) {
                   <p className="text-sm font-bold text-ink">
                     DEV OTP (preview)
                   </p>
-                  <p className="mt-1 text-2xl font-bold tracking-[0.18em] text-ink">
+                  <p className="mt-1 text-2xl font-black tracking-[0.18em] text-ink">
                     {previewOtp}
                   </p>
                 </div>
@@ -264,7 +264,7 @@ function AuthModal({ isOpen, onClose, redirectAfterLogin }: AuthModalProps) {
                 }
                 maxLength={6}
                 placeholder="Enter OTP"
-                className="mt-5 h-[56px] w-full rounded-[16px] border border-[#F3D9E4] bg-[#FFFFFF] px-4 text-center text-xl font-bold tracking-[0.2em] text-ink outline-none placeholder:text-ink/40 sm:h-[62px] sm:text-2xl sm:tracking-[0.25em]"
+                className="mt-5 h-[56px] w-full rounded-[16px] border border-[#F3D9E4] bg-[#f7f7f7] px-4 text-center text-xl font-black tracking-[0.2em] text-ink outline-none placeholder:text-ink/40 sm:h-[62px] sm:text-2xl sm:tracking-[0.25em]"
               />
 
               {error ? (
@@ -275,7 +275,7 @@ function AuthModal({ isOpen, onClose, redirectAfterLogin }: AuthModalProps) {
                 type="button"
                 disabled={loading}
                 onClick={verifyOtp}
-                className="mt-5 flex h-[62px] w-full items-center justify-center rounded-[16px] border border-[#F3D9E4] bg-[#F3D9E4] text-center font-display text-[1.7rem] leading-none tracking-[0.06em] text-ink shadow-[0_12px_32px_rgba(255,45,120,0.10)] transition-transform duration-150 hover:-translate-y-0.5 hover:shadow-[0_12px_32px_rgba(255,45,120,0.10)] disabled:opacity-70"
+                className="mt-5 flex h-[62px] w-full items-center justify-center rounded-[16px] border border-[#F3D9E4] bg-[#F3D9E4] text-center font-display text-[1.7rem] leading-none tracking-[0.06em] text-ink shadow-[0_10px_30px_rgba(255,45,120,0.12)] transition-transform duration-150 hover:-translate-y-0.5 hover:shadow-[0_10px_30px_rgba(255,45,120,0.12)] disabled:opacity-70"
               >
                 {loading ? "VERIFYING..." : "VERIFY"}
               </button>
@@ -289,13 +289,13 @@ function AuthModal({ isOpen, onClose, redirectAfterLogin }: AuthModalProps) {
                 {resendCountdown > 0 ? (
                   <>
                     Resend OTP in{" "}
-                    <span className="font-bold">
+                    <span className="font-black">
                       00:{String(resendCountdown).padStart(2, "0")}
                     </span>{" "}
                     seconds
                   </>
                 ) : (
-                  <span className="font-bold">Resend OTP</span>
+                  <span className="font-black">Resend OTP</span>
                 )}
               </button>
             </div>

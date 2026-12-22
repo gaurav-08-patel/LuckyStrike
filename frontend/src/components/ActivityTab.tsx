@@ -132,7 +132,7 @@ function ActivityTab() {
   }, []);
 
   return (
-    <div className="rounded-[24px] border border-[#F3D9E4] bg-[#f4fef7] p-6 shadow-[0_12px_32px_rgba(255,45,120,0.10)]">
+    <div className="rounded-[24px] border border-[#F3D9E4] bg-[#f4fef7] p-6 shadow-[0_10px_30px_rgba(255,45,120,0.12)]">
       <div className="mb-6 flex items-center justify-between gap-3">
         <div>
           <h2 className="font-display text-[2rem] leading-none tracking-[-0.05em] text-ink">
@@ -145,26 +145,26 @@ function ActivityTab() {
       </div>
 
       {isLoadingActivity ? (
-        <div className="rounded-[18px] border border-dashed border-[#F3D9E4] bg-white/60 p-5 text-sm text-ink/60">
+        <div className="rounded-[18px] border border-dashed border-[#F3D9E4]/25 bg-white/60 p-5 text-sm text-ink/60">
           Loading recent activity...
         </div>
       ) : (
         <div className="grid gap-4 xl:grid-cols-3">
-          <div className="rounded-[20px] border border-[#F3D9E4] bg-white p-4 shadow-[0_12px_32px_rgba(255,45,120,0.10)]">
+          <div className="rounded-[20px] border border-[#F3D9E4] bg-white p-4 shadow-[0_10px_30px_rgba(255,45,120,0.12)]">
             <div className="mb-3 flex items-center justify-between gap-3">
-              <h3 className="text-base font-bold uppercase tracking-[0.08em] text-ink">
+              <h3 className="text-base font-black tracking-[0.08em] text-ink">
                 Transactions
               </h3>
               <Link
                 to="/wallet"
-                className="rounded-full border border-[#F3D9E4] bg-[linear-gradient(135deg,#FF2D78,#FF7AB6)] px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.08em] text-white shadow-[0_12px_32px_rgba(255,45,120,0.10)] transition hover:-translate-y-0.5"
+                className="rounded-full border border-[#F3D9E4] bg-[#FF2D78] px-3 py-1.5 text-[10px] font-black tracking-[0.08em] text-white shadow-[0_10px_30px_rgba(255,45,120,0.12)] transition hover:-translate-y-0.5"
               >
                 View all
               </Link>
             </div>
 
             {recentTransactions.length === 0 ? (
-              <div className="rounded-[14px] border border-dashed border-[#F3D9E4] bg-[#FFF9FB] p-4 text-sm text-ink/60">
+              <div className="rounded-[14px] border border-dashed border-[#F3D9E4]/25 bg-[#fffaf7] p-4 text-sm text-ink/60">
                 No transaction history yet.
               </div>
             ) : (
@@ -176,13 +176,13 @@ function ActivityTab() {
                   return (
                     <div
                       key={item.id}
-                      className="rounded-[14px] border border-[#F3D9E4] bg-[#FFF9FB] p-3"
+                      className="rounded-[14px] border border-[#F3D9E4]/10 bg-[#fffaf7] p-3"
                     >
-                      <div className="flex items-center justify-between gap-3 text-xs font-bold uppercase tracking-[0.06em] text-ink/70">
+                      <div className="flex items-center justify-between gap-3 text-xs font-bold tracking-[0.06em] text-ink/70">
                         <span>{item.type || "Transaction"}</span>
                         <span
                           className={
-                            isCredit ? "text-[#D81B60]" : "text-[#a92525]"
+                            isCredit ? "text-[#16714a]" : "text-[#a92525]"
                           }
                         >
                           {isCredit ? "+" : "-"}
@@ -199,21 +199,21 @@ function ActivityTab() {
             )}
           </div>
 
-          <div className="rounded-[20px] border border-[#F3D9E4] bg-white p-4 shadow-[0_12px_32px_rgba(255,45,120,0.10)]">
+          <div className="rounded-[20px] border border-[#F3D9E4] bg-white p-4 shadow-[0_10px_30px_rgba(255,45,120,0.12)]">
             <div className="mb-3 flex items-center justify-between gap-3">
-              <h3 className="text-base font-bold uppercase tracking-[0.08em] text-ink">
+              <h3 className="text-base font-black tracking-[0.08em] text-ink">
                 Recent tickets
               </h3>
               <Link
                 to="/my-tickets"
-                className="rounded-full border border-[#F3D9E4] bg-[#1A1A1E] px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.08em] text-white shadow-[0_12px_32px_rgba(255,45,120,0.10)] transition hover:-translate-y-0.5"
+                className="rounded-full border border-[#F3D9E4] bg-[#2d6df6] px-3 py-1.5 text-[10px] font-black tracking-[0.08em] text-white shadow-[0_10px_30px_rgba(255,45,120,0.12)] transition hover:-translate-y-0.5"
               >
                 View all
               </Link>
             </div>
 
             {recentTickets.length === 0 ? (
-              <div className="rounded-[14px] border border-dashed border-[#F3D9E4] bg-[#f4f9ff] p-4 text-sm text-ink/60">
+              <div className="rounded-[14px] border border-dashed border-[#F3D9E4]/25 bg-[#f4f9ff] p-4 text-sm text-ink/60">
                 No recent ticket purchases yet.
               </div>
             ) : (
@@ -221,11 +221,11 @@ function ActivityTab() {
                 {recentTickets.map((item) => (
                   <div
                     key={item.id}
-                    className="rounded-[14px] border border-[#F3D9E4] bg-[#f4f9ff] p-3"
+                    className="rounded-[14px] border border-[#F3D9E4]/10 bg-[#f4f9ff] p-3"
                   >
-                    <div className="flex items-center justify-between gap-3 text-xs font-bold uppercase tracking-[0.06em] text-ink/70">
+                    <div className="flex items-center justify-between gap-3 text-xs font-bold tracking-[0.06em] text-ink/70">
                       <span>{item.ticketCode}</span>
-                      <span className="rounded-full border border-[#FF2D78] bg-[#FFD6E8] px-2 py-0.5 text-[10px] text-[#FF2D78]">
+                      <span className="rounded-full border border-[#FF2D78] bg-[#FFE3EF] px-2 py-0.5 text-[10px] text-[#7d5600]">
                         {item.ticketStatus}
                       </span>
                     </div>
@@ -241,21 +241,21 @@ function ActivityTab() {
             )}
           </div>
 
-          <div className="rounded-[20px] border border-[#F3D9E4] bg-white p-4 shadow-[0_12px_32px_rgba(255,45,120,0.10)]">
+          <div className="rounded-[20px] border border-[#F3D9E4] bg-white p-4 shadow-[0_10px_30px_rgba(255,45,120,0.12)]">
             <div className="mb-3 flex items-center justify-between gap-3">
-              <h3 className="text-base font-bold uppercase tracking-[0.08em] text-ink">
+              <h3 className="text-base font-black tracking-[0.08em] text-ink">
                 Recent wins
               </h3>
               <Link
                 to="/my-tickets?status=won"
-                className="rounded-full border border-[#F3D9E4] bg-[#18a45b] px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.08em] text-white shadow-[0_12px_32px_rgba(255,45,120,0.10)] transition hover:-translate-y-0.5"
+                className="rounded-full border border-[#F3D9E4] bg-[#18a45b] px-3 py-1.5 text-[10px] font-black tracking-[0.08em] text-white shadow-[0_10px_30px_rgba(255,45,120,0.12)] transition hover:-translate-y-0.5"
               >
                 View all
               </Link>
             </div>
 
             {recentWins.length === 0 ? (
-              <div className="rounded-[14px] border border-dashed border-[#F3D9E4] bg-[#FFF0F6] p-4 text-sm text-ink/60">
+              <div className="rounded-[14px] border border-dashed border-[#F3D9E4]/25 bg-[#f3fff7] p-4 text-sm text-ink/60">
                 No recent wins yet.
               </div>
             ) : (
@@ -263,11 +263,11 @@ function ActivityTab() {
                 {recentWins.map((item) => (
                   <div
                     key={item.id}
-                    className="rounded-[14px] border border-[#F3D9E4] bg-[#FFF0F6] p-3"
+                    className="rounded-[14px] border border-[#F3D9E4]/10 bg-[#f3fff7] p-3"
                   >
-                    <div className="flex items-center justify-between gap-3 text-xs font-bold uppercase tracking-[0.06em] text-ink/70">
+                    <div className="flex items-center justify-between gap-3 text-xs font-bold tracking-[0.06em] text-ink/70">
                       <span>{item.ticketCode}</span>
-                      <span className="text-[#D81B60]">
+                      <span className="text-[#16714a]">
                         {formatCurrency(item.draw?.prizeAmount ?? 0)}
                       </span>
                     </div>
